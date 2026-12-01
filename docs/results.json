@@ -7,7 +7,7 @@
       "name": "Cisco Systems, Inc.",
       "price": 98.13,
       "intrinsic": 160.5700635955929,
-      "upside": 0.38886491166156995,
+      "upside": 0.3888649287667636,
       "confidence": "low",
       "range_low": 160.5700635955929,
       "range_high": 160.5700635955929,
@@ -3019,7 +3019,7 @@
           ],
           [
             "2026-11-02 15:30",
-            101.68
+            101.69
           ],
           [
             "2026-11-03 09:30",
@@ -5343,7 +5343,7 @@
         ],
         [
           "2023-09-07",
-          52.26
+          52.27
         ],
         [
           "2023-09-08",
@@ -8814,7 +8814,7 @@
       "name": "Accenture plc",
       "price": 238.35,
       "intrinsic": 254.73694664287478,
-      "upside": 0.0643288963726501,
+      "upside": 0.06432887241257791,
       "confidence": "medium",
       "range_low": 217.68465996,
       "range_high": 291.78923332574954,
@@ -10684,7 +10684,7 @@
           ],
           [
             "2026-11-23 15:45",
-            222.79
+            222.84
           ],
           [
             "2026-11-23 15:50",
@@ -12154,7 +12154,7 @@
           ],
           [
             "2026-11-18 15:30",
-            227.49
+            227.46
           ],
           [
             "2026-11-19 09:30",
@@ -13099,7 +13099,7 @@
         ],
         [
           "2022-08-23",
-          283.49
+          283.48
         ],
         [
           "2022-08-24",
@@ -13723,7 +13723,7 @@
         ],
         [
           "2023-04-06",
-          262.61
+          262.6
         ],
         [
           "2023-04-10",
@@ -14987,7 +14987,7 @@
         ],
         [
           "2024-07-11",
-          284.41
+          284.42
         ],
         [
           "2024-07-12",
@@ -17549,6 +17549,12 @@
       ],
       "news": [
         {
+          "title": "Accenture and Databricks launch Lakehouse Lab for federal agencies",
+          "publisher": "Verdict",
+          "date": "2026-12-01",
+          "link": "https://www.verdict.co.uk/accenture-databricks-lakehouse-lab/"
+        },
+        {
           "title": "Accenture (ACN) Stock Declines While Market Improves: Some Information for Investors",
           "publisher": "Zacks",
           "date": "2026-11-30",
@@ -17589,12 +17595,6 @@
           "publisher": "GuruFocus.com",
           "date": "2026-11-27",
           "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-accenture-acn-110302708.html"
-        },
-        {
-          "title": "Accenture PLC (ACN) is Attracting Investor Attention: Here is What You Should Know",
-          "publisher": "Zacks",
-          "date": "2026-11-26",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-plc-acn-attracting-investor-130003602.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.004</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.3% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>91.3% / 8.7%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 591M shares = <b>$291.79/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$330</td><td>$279</td><td>$241</td></tr><tr><td>growth 6.9%</td><td>$345</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$354</td><td>$299</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -17606,7 +17606,7 @@
       "name": "Eaton Corporation plc",
       "price": 330.46,
       "intrinsic": 349.30371162499995,
-      "upside": 0.05394649698205872,
+      "upside": 0.0539465214447872,
       "confidence": "low",
       "range_low": 349.30371162499995,
       "range_high": 349.30371162499995,
@@ -23654,7 +23654,7 @@
         ],
         [
           "2024-05-24",
-          330.7
+          330.69
         ],
         [
           "2024-05-28",
@@ -26338,6 +26338,12 @@
       ],
       "news": [
         {
+          "title": "Big Short\u2019s Steve Eisman: Vertiv Is Now Worth \u201c$70 Billion,\u201d the Same as Honeywell",
+          "publisher": "TIKR",
+          "date": "2026-12-01",
+          "link": "https://www.tikr.com/blog/big-shorts-steve-eisman-vertiv-is-now-worth-70-billion-the-same-as-honeywell?ref=yahoofinance&tlnk=yf-261201-22qcwr9h"
+        },
+        {
           "title": "Why Did Hedge Funds Add Eaton (ETN) While Power Stocks Sold Off?",
           "publisher": "Insider Monkey",
           "date": "2026-11-30",
@@ -26378,12 +26384,6 @@
           "publisher": "Zacks",
           "date": "2026-11-26",
           "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-eaton-corporation-130003285.html"
-        },
-        {
-          "title": "Eaton (ETN) Stock Trades Below Fair Value Even After Strong Demand",
-          "publisher": "Simply Wall St.",
-          "date": "2026-11-26",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-etn-stock-trades-below-011454397.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.139</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.4% / 7.6%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.4%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.094</td><td>$3.2B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.196</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.309</td><td>$3.0B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.431</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.566</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$61.4B</b> \u2192\n   PV <b>$39.2B</b></p>\n<p>Enterprise value <b>$53.8B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$43.9B</b><br>\n   \u00f7 388M shares = <b>$113.03/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.4%</th><th>WACC 9.4%</th><th>WACC 10.4%</th></tr><tr><td>growth 6.0%</td><td>$130</td><td>$107</td><td>$90</td></tr><tr><td>growth 8.0%</td><td>$137</td><td><b>$113</b></td><td>$95</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -32748,7 +32748,7 @@
           ],
           [
             "2026-11-30 14:55",
-            332.73
+            332.76
           ],
           [
             "2026-11-30 14:56",
@@ -33942,7 +33942,7 @@
           ],
           [
             "2026-11-25 15:55",
-            327.48
+            327.43
           ],
           [
             "2026-11-27 09:30",
@@ -34820,7 +34820,7 @@
           ],
           [
             "2026-11-20 11:30",
-            323.35
+            323.37
           ],
           [
             "2026-11-20 12:30",
@@ -34920,7 +34920,7 @@
           ],
           [
             "2026-11-25 15:30",
-            327.48
+            327.43
           ],
           [
             "2026-11-27 09:30",
@@ -36254,7 +36254,7 @@
         ],
         [
           "2023-03-02",
-          119.22
+          119.21
         ],
         [
           "2023-03-03",
@@ -41587,7 +41587,7 @@
           ],
           [
             "2026-11-23 09:35",
-            452.5
+            452.48
           ],
           [
             "2026-11-23 09:40",
@@ -48706,7 +48706,7 @@
           ],
           [
             "2026-11-30 09:56",
-            162.11
+            162.13
           ],
           [
             "2026-11-30 09:57",
@@ -54476,7 +54476,7 @@
         ],
         [
           "2024-03-25",
-          64.98
+          64.99
         ],
         [
           "2024-03-26",
@@ -55768,7 +55768,7 @@
         ],
         [
           "2025-07-10",
-          83.86
+          83.85
         ],
         [
           "2025-07-11",
@@ -57299,7 +57299,7 @@
           ],
           [
             "2026-11-30 10:01",
-            106.16
+            106.17
           ],
           [
             "2026-11-30 10:02",
@@ -64153,7 +64153,7 @@
         ],
         [
           "2025-05-01",
-          478.34
+          478.33
         ],
         [
           "2025-05-02",
@@ -64201,7 +64201,7 @@
         ],
         [
           "2025-05-19",
-          518.39
+          518.38
         ],
         [
           "2025-05-20",
@@ -65748,7 +65748,7 @@
         "day": [
           [
             "2026-11-30 09:30",
-            655.95
+            655.88
           ],
           [
             "2026-11-30 09:31",
@@ -66776,7 +66776,7 @@
           ],
           [
             "2026-11-30 13:47",
-            659.44
+            659.42
           ],
           [
             "2026-11-30 13:48",
@@ -67012,7 +67012,7 @@
           ],
           [
             "2026-11-30 14:46",
-            658.41
+            658.42
           ],
           [
             "2026-11-30 14:47",
@@ -67040,7 +67040,7 @@
           ],
           [
             "2026-11-30 14:53",
-            659.05
+            659.04
           ],
           [
             "2026-11-30 14:54",
@@ -67120,7 +67120,7 @@
           ],
           [
             "2026-11-30 15:13",
-            658.01
+            657.99
           ],
           [
             "2026-11-30 15:14",
@@ -67152,7 +67152,7 @@
           ],
           [
             "2026-11-30 15:21",
-            658.58
+            658.6
           ],
           [
             "2026-11-30 15:22",
@@ -67224,7 +67224,7 @@
           ],
           [
             "2026-11-30 15:39",
-            659.4
+            659.41
           ],
           [
             "2026-11-30 15:40",
@@ -67288,7 +67288,7 @@
           ],
           [
             "2026-11-30 15:55",
-            659.99
+            659.98
           ],
           [
             "2026-11-30 15:56",
@@ -67378,7 +67378,7 @@
           ],
           [
             "2026-11-23 10:55",
-            652.47
+            652.41
           ],
           [
             "2026-11-23 11:00",
@@ -68246,7 +68246,7 @@
           ],
           [
             "2026-11-27 09:30",
-            640.75
+            640.73
           ],
           [
             "2026-11-27 09:35",
@@ -68706,7 +68706,7 @@
           ],
           [
             "2026-11-30 15:35",
-            659.4
+            659.41
           ],
           [
             "2026-11-30 15:40",
@@ -68836,7 +68836,7 @@
           ],
           [
             "2026-11-05 15:30",
-            648.06
+            647.8
           ],
           [
             "2026-11-06 09:30",
@@ -68936,7 +68936,7 @@
           ],
           [
             "2026-11-11 12:30",
-            695.16
+            695.14
           ],
           [
             "2026-11-11 13:30",
@@ -68976,7 +68976,7 @@
           ],
           [
             "2026-11-12 15:30",
-            688.21
+            688.17
           ],
           [
             "2026-11-13 09:30",
@@ -69032,7 +69032,7 @@
           ],
           [
             "2026-11-16 15:30",
-            661.86
+            661.85
           ],
           [
             "2026-11-17 09:30",
@@ -69273,5 +69273,6 @@
         ]
       }
     }
-  ]
+  ],
+  "price_as_of": "2026-12-01 10:35Z"
 }
