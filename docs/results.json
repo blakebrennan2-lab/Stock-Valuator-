@@ -923,7 +923,7 @@
           ],
           [
             "2026-12-04 13:17",
-            108.74
+            108.73
           ],
           [
             "2026-12-04 13:18",
@@ -2797,7 +2797,7 @@
           ],
           [
             "2026-12-03 15:25",
-            109.89
+            109.88
           ],
           [
             "2026-12-03 15:30",
@@ -3675,7 +3675,7 @@
           ],
           [
             "2026-12-03 14:30",
-            109.89
+            109.88
           ],
           [
             "2026-12-03 15:30",
@@ -4139,7 +4139,7 @@
         ],
         [
           "2022-04-28",
-          44.72
+          44.71
         ],
         [
           "2022-04-29",
@@ -8927,6 +8927,24 @@
       ],
       "news": [
         {
+          "title": "When will AI break today\u2019s encryption? Analyst shares his forecast",
+          "publisher": "Investing.com",
+          "date": "2026-12-05",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-break-today-encryption-analyst-124446975.html"
+        },
+        {
+          "title": "Cisco Stock And AI Infrastructure Names Worth Watching Before the Fed Decision",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-05",
+          "link": "https://finance.yahoo.com/technology/ai/articles/cisco-stock-ai-infrastructure-names-091257898.html"
+        },
+        {
+          "title": "Cisco Soars 13% in a Week on NSA\u2019s Post-Quantum Warning: Jeetu Patel Calls Security \u201cThe Issue of Our Time\u201d",
+          "publisher": "TIKR",
+          "date": "2026-12-05",
+          "link": "https://www.tikr.com/blog/cisco-soars-13-in-a-week-on-nsas-post-quantum-warning-jeetu-patel-calls-security-the-issue-of-our-time?ref=yahoofinance&tlnk=yf-261205-mhcvvwrv"
+        },
+        {
           "title": "Learn Why The Bull Case For Cisco Stock Could Change Following Earnings Estimate Upgrades",
           "publisher": "Simply Wall St.",
           "date": "2026-12-04",
@@ -8955,24 +8973,6 @@
           "publisher": "Zacks",
           "date": "2026-12-04",
           "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-great-momentum-160005201.html"
-        },
-        {
-          "title": "ALAB Jumps 21% in a Month: Should You Buy, Sell or Hold the Stock?",
-          "publisher": "Zacks",
-          "date": "2026-12-04",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/alab-jumps-21-month-buy-133300150.html"
-        },
-        {
-          "title": "Cisco Systems (CSCO) Just Overtook the 50-Day Moving Average",
-          "publisher": "Zacks",
-          "date": "2026-12-04",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-just-overtook-133002365.html"
-        },
-        {
-          "title": "Cisco Systems (CSCO) Recently Broke Out Above the 200-Day Moving Average",
-          "publisher": "Zacks",
-          "date": "2026-12-04",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-recently-broke-133001219.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$13.0B</b> \u00b7\n   growth applied <b>-3.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.014</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>4.1%</td></tr>\n<tr><td>Weights (E/D)</td><td>93.6% / 6.4%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>-3.9%</td><td>$12.5B</td><td>1.090</td><td>$11.5B</td></tr><tr><td>Y2</td><td>-2.9%</td><td>$12.1B</td><td>1.189</td><td>$10.2B</td></tr><tr><td>Y3</td><td>-2.0%</td><td>$11.9B</td><td>1.296</td><td>$9.2B</td></tr><tr><td>Y4</td><td>-1.0%</td><td>$11.8B</td><td>1.413</td><td>$8.3B</td></tr><tr><td>Y5</td><td>0.0%</td><td>$11.8B</td><td>1.541</td><td>$7.7B</td></tr></table>\n<p>Sum of PV (explicit): <b>$46.9B</b> \u00b7\n   terminal value <b>$130.5B</b> \u2192\n   PV <b>$84.7B</b></p>\n<p>Enterprise value <b>$131.6B</b> \u2212 debt $29.5B\n   + cash $7.2B = equity <b>$109.3B</b><br>\n   \u00f7 3,942M shares = <b>$27.72/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth -5.0%</td><td>$31</td><td>$27</td><td>$24</td></tr><tr><td>growth -3.9%</td><td>$32</td><td><b>$28</b></td><td>$24</td></tr><tr><td>growth -1.9%</td><td>$34</td><td>$29</td><td>$26</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -9348,7 +9348,7 @@
           ],
           [
             "2026-12-04 10:59",
-            164.49
+            164.41
           ],
           [
             "2026-12-04 11:00",
@@ -10504,7 +10504,7 @@
           ],
           [
             "2026-12-04 15:49",
-            162.89
+            162.86
           ],
           [
             "2026-12-04 15:50",
@@ -10858,7 +10858,7 @@
           ],
           [
             "2026-11-30 15:55",
-            170.74
+            170.76
           ],
           [
             "2026-12-01 09:30",
@@ -11482,7 +11482,7 @@
           ],
           [
             "2026-12-02 15:55",
-            166.47
+            166.48
           ],
           [
             "2026-12-03 09:30",
@@ -11866,7 +11866,7 @@
           ],
           [
             "2026-12-04 10:55",
-            164.49
+            164.41
           ],
           [
             "2026-12-04 11:00",
@@ -12098,7 +12098,7 @@
           ],
           [
             "2026-12-04 15:45",
-            162.89
+            162.86
           ],
           [
             "2026-12-04 15:50",
@@ -12164,7 +12164,7 @@
           ],
           [
             "2026-11-06 15:30",
-            165.64
+            165.59
           ],
           [
             "2026-11-09 09:30",
@@ -12444,7 +12444,7 @@
           ],
           [
             "2026-11-20 15:30",
-            150.01
+            149.95
           ],
           [
             "2026-11-23 09:30",
@@ -12472,7 +12472,7 @@
           ],
           [
             "2026-11-23 15:30",
-            165.37
+            165.5
           ],
           [
             "2026-11-24 09:30",
@@ -12568,7 +12568,7 @@
           ],
           [
             "2026-11-30 15:30",
-            170.74
+            170.76
           ],
           [
             "2026-12-01 09:30",
@@ -12624,7 +12624,7 @@
           ],
           [
             "2026-12-02 15:30",
-            166.47
+            166.48
           ],
           [
             "2026-12-03 09:30",
@@ -17897,6 +17897,12 @@
       ],
       "news": [
         {
+          "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-05",
+          "link": "https://247wallst.com/investing/2026/12/05/trump-said-365-billion-tsmc-says-its-arizona-investment-is-still-265-billion/"
+        },
+        {
           "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
           "publisher": "Barchart",
           "date": "2026-12-04",
@@ -17937,12 +17943,6 @@
           "publisher": "Zacks",
           "date": "2026-12-04",
           "link": "https://finance.yahoo.com/markets/stocks/articles/qcom-plummets-22-past-six-150300620.html"
-        },
-        {
-          "title": "Is Qualcomm's Next Big Thing Already Shipping?",
-          "publisher": "Trefis",
-          "date": "2026-12-03",
-          "link": "https://www.trefis.com/stock/qcom/articles/630947/is-qualcomm-s-next-big-thing-already-shipping/2026-12-03"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$10.5B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.728</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>12.9% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.6%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.0% / 8.0%</td></tr>\n<tr><td><b>WACC</b></td><td><b>12.2%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$11.3B</td><td>1.122</td><td>$10.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$12.1B</td><td>1.259</td><td>$9.6B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$12.7B</td><td>1.412</td><td>$9.0B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$13.2B</td><td>1.584</td><td>$8.3B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$13.6B</td><td>1.777</td><td>$7.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$44.7B</b> \u00b7\n   terminal value <b>$143.4B</b> \u2192\n   PV <b>$80.7B</b></p>\n<p>Enterprise value <b>$125.4B</b> \u2212 debt $15.1B\n   + cash $4.6B = equity <b>$114.9B</b><br>\n   \u00f7 1,070M shares = <b>$107.39/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 11.2%</th><th>WACC 12.2%</th><th>WACC 13.2%</th></tr><tr><td>growth 6.0%</td><td>$115</td><td>$102</td><td>$92</td></tr><tr><td>growth 8.0%</td><td>$121</td><td><b>$107</b></td><td>$96</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -21362,7 +21362,7 @@
           ],
           [
             "2026-11-18 15:30",
-            227.49
+            227.46
           ],
           [
             "2026-11-19 09:30",
@@ -22406,7 +22406,7 @@
         ],
         [
           "2022-08-23",
-          283.49
+          283.48
         ],
         [
           "2022-08-24",
@@ -33303,7 +33303,7 @@
           ],
           [
             "2026-12-04 15:00",
-            443.92
+            443.94
           ],
           [
             "2026-12-04 15:01",
@@ -40972,7 +40972,7 @@
           ],
           [
             "2026-12-04 10:28",
-            340.31
+            340.29
           ],
           [
             "2026-12-04 10:29",
@@ -41552,7 +41552,7 @@
           ],
           [
             "2026-12-04 12:53",
-            344.73
+            344.74
           ],
           [
             "2026-12-04 12:54",
@@ -41944,7 +41944,7 @@
           ],
           [
             "2026-12-04 14:31",
-            346.59
+            346.57
           ],
           [
             "2026-12-04 14:32",
@@ -42970,7 +42970,7 @@
           ],
           [
             "2026-12-02 10:25",
-            333.44
+            333.43
           ],
           [
             "2026-12-02 10:30",
@@ -44180,7 +44180,7 @@
           ],
           [
             "2026-11-20 11:30",
-            323.35
+            323.37
           ],
           [
             "2026-11-20 12:30",
@@ -44280,7 +44280,7 @@
           ],
           [
             "2026-11-25 15:30",
-            327.48
+            327.43
           ],
           [
             "2026-11-27 09:30",
@@ -44352,7 +44352,7 @@
           ],
           [
             "2026-12-02 09:30",
-            333.44
+            333.43
           ],
           [
             "2026-12-02 10:30",
@@ -49993,7 +49993,7 @@
           ],
           [
             "2026-12-04 11:34",
-            161.59
+            161.6
           ],
           [
             "2026-12-04 11:35",
@@ -52091,7 +52091,7 @@
           ],
           [
             "2026-12-03 11:30",
-            167.28
+            167.29
           ],
           [
             "2026-12-03 11:35",
@@ -52403,7 +52403,7 @@
           ],
           [
             "2026-12-04 11:30",
-            161.59
+            161.6
           ],
           [
             "2026-12-04 11:35",
@@ -54803,7 +54803,7 @@
         ],
         [
           "2023-06-30",
-          54.28
+          54.27
         ],
         [
           "2023-07-03",
@@ -55539,7 +55539,7 @@
         ],
         [
           "2024-03-25",
-          64.99
+          64.98
         ],
         [
           "2024-03-26",
@@ -56831,7 +56831,7 @@
         ],
         [
           "2025-07-10",
-          83.85
+          83.86
         ],
         [
           "2025-07-11",
@@ -62696,7 +62696,7 @@
         ],
         [
           "2022-08-19",
-          314.74
+          314.75
         ],
         [
           "2022-08-22",
@@ -67075,7 +67075,7 @@
           ],
           [
             "2026-12-04 09:46",
-            659.27
+            659.32
           ],
           [
             "2026-12-04 09:47",
@@ -67467,7 +67467,7 @@
           ],
           [
             "2026-12-04 11:24",
-            657.82
+            657.81
           ],
           [
             "2026-12-04 11:25",
@@ -67479,7 +67479,7 @@
           ],
           [
             "2026-12-04 11:27",
-            658.45
+            658.46
           ],
           [
             "2026-12-04 11:28",
@@ -68355,7 +68355,7 @@
           ],
           [
             "2026-12-04 15:06",
-            653.65
+            653.67
           ],
           [
             "2026-12-04 15:07",
@@ -68399,7 +68399,7 @@
           ],
           [
             "2026-12-04 15:17",
-            654.98
+            654.97
           ],
           [
             "2026-12-04 15:18",
@@ -68451,7 +68451,7 @@
           ],
           [
             "2026-12-04 15:30",
-            653.88
+            653.91
           ],
           [
             "2026-12-04 15:31",
@@ -68475,7 +68475,7 @@
           ],
           [
             "2026-12-04 15:36",
-            654.28
+            654.29
           ],
           [
             "2026-12-04 15:37",
@@ -68865,7 +68865,7 @@
           ],
           [
             "2026-11-30 15:35",
-            659.4
+            659.41
           ],
           [
             "2026-11-30 15:40",
@@ -69001,7 +69001,7 @@
           ],
           [
             "2026-12-01 11:55",
-            666.86
+            666.84
           ],
           [
             "2026-12-01 12:00",
@@ -69177,7 +69177,7 @@
           ],
           [
             "2026-12-01 15:35",
-            670.65
+            670.64
           ],
           [
             "2026-12-01 15:40",
@@ -69505,7 +69505,7 @@
           ],
           [
             "2026-12-02 15:55",
-            666.23
+            666.24
           ],
           [
             "2026-12-03 09:30",
@@ -69601,7 +69601,7 @@
           ],
           [
             "2026-12-03 11:25",
-            672.76
+            672.78
           ],
           [
             "2026-12-03 11:30",
@@ -69909,7 +69909,7 @@
           ],
           [
             "2026-12-04 11:20",
-            657.82
+            657.81
           ],
           [
             "2026-12-04 11:25",
@@ -70159,7 +70159,7 @@
           ],
           [
             "2026-11-05 15:30",
-            648.06
+            647.8
           ],
           [
             "2026-11-06 09:30",
@@ -70259,7 +70259,7 @@
           ],
           [
             "2026-11-11 12:30",
-            695.16
+            695.14
           ],
           [
             "2026-11-11 13:30",
@@ -70299,7 +70299,7 @@
           ],
           [
             "2026-11-12 15:30",
-            688.21
+            688.17
           ],
           [
             "2026-11-13 09:30",
@@ -70355,7 +70355,7 @@
           ],
           [
             "2026-11-16 15:30",
-            661.86
+            661.85
           ],
           [
             "2026-11-17 09:30",
@@ -70647,7 +70647,7 @@
           ],
           [
             "2026-12-02 15:30",
-            666.23
+            666.24
           ],
           [
             "2026-12-03 09:30",
@@ -70655,7 +70655,7 @@
           ],
           [
             "2026-12-03 10:30",
-            672.76
+            672.78
           ],
           [
             "2026-12-03 11:30",
@@ -70709,5 +70709,5 @@
       }
     }
   ],
-  "price_as_of": "2026-12-05 07:16Z"
+  "price_as_of": "2026-12-05 16:59Z"
 }
