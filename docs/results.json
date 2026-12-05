@@ -4139,7 +4139,7 @@
         ],
         [
           "2022-04-28",
-          44.71
+          44.72
         ],
         [
           "2022-04-29",
@@ -5503,7 +5503,7 @@
         ],
         [
           "2023-09-07",
-          52.26
+          52.27
         ],
         [
           "2023-09-08",
@@ -6083,7 +6083,7 @@
         ],
         [
           "2024-04-05",
-          45.72
+          45.73
         ],
         [
           "2024-04-08",
@@ -17897,6 +17897,12 @@
       ],
       "news": [
         {
+          "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+          "publisher": "Barchart",
+          "date": "2026-12-04",
+          "link": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking"
+        },
+        {
           "title": "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
           "publisher": "TIKR",
           "date": "2026-12-04",
@@ -17937,12 +17943,6 @@
           "publisher": "Trefis",
           "date": "2026-12-03",
           "link": "https://www.trefis.com/stock/qcom/articles/630947/is-qualcomm-s-next-big-thing-already-shipping/2026-12-03"
-        },
-        {
-          "title": "George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who\u2019s Right?",
-          "publisher": "TIKR",
-          "date": "2026-12-03",
-          "link": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-sold-digital-realty-trust-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-7j34p77c"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$10.5B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.728</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>12.9% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.6%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.0% / 8.0%</td></tr>\n<tr><td><b>WACC</b></td><td><b>12.2%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$11.3B</td><td>1.122</td><td>$10.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$12.1B</td><td>1.259</td><td>$9.6B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$12.7B</td><td>1.412</td><td>$9.0B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$13.2B</td><td>1.584</td><td>$8.3B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$13.6B</td><td>1.777</td><td>$7.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$44.7B</b> \u00b7\n   terminal value <b>$143.4B</b> \u2192\n   PV <b>$80.7B</b></p>\n<p>Enterprise value <b>$125.4B</b> \u2212 debt $15.1B\n   + cash $4.6B = equity <b>$114.9B</b><br>\n   \u00f7 1,070M shares = <b>$107.39/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 11.2%</th><th>WACC 12.2%</th><th>WACC 13.2%</th></tr><tr><td>growth 6.0%</td><td>$115</td><td>$102</td><td>$92</td></tr><tr><td>growth 8.0%</td><td>$121</td><td><b>$107</b></td><td>$96</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -22406,7 +22406,7 @@
         ],
         [
           "2022-08-23",
-          283.48
+          283.49
         ],
         [
           "2022-08-24",
@@ -23030,7 +23030,7 @@
         ],
         [
           "2023-04-06",
-          262.61
+          262.6
         ],
         [
           "2023-04-10",
@@ -55539,7 +55539,7 @@
         ],
         [
           "2024-03-25",
-          64.98
+          64.99
         ],
         [
           "2024-03-26",
@@ -63308,7 +63308,7 @@
         ],
         [
           "2023-03-30",
-          309.51
+          309.52
         ],
         [
           "2023-03-31",
@@ -64380,7 +64380,7 @@
         ],
         [
           "2024-04-24",
-          420.97
+          420.98
         ],
         [
           "2024-04-25",
@@ -70709,5 +70709,5 @@
       }
     }
   ],
-  "price_as_of": "2026-12-04 23:44Z"
+  "price_as_of": "2026-12-05 07:16Z"
 }
