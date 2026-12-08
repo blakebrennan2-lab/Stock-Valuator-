@@ -7,7 +7,7 @@
       "name": "Cisco Systems, Inc.",
       "price": 110.64,
       "intrinsic": 167.26489739960016,
-      "upside": 0.33853425482527766,
+      "upside": 0.3385342584742893,
       "confidence": "low",
       "range_low": 167.26489739960016,
       "range_high": 167.26489739960016,
@@ -8952,7 +8952,7 @@
       "name": "Accenture plc",
       "price": 247.95,
       "intrinsic": 291.78923332574954,
-      "upside": 0.1502428065150986,
+      "upside": 0.15024281697387312,
       "confidence": "low",
       "range_low": 291.78923332574954,
       "range_high": 291.78923332574954,
@@ -17835,10 +17835,10 @@
       ],
       "news": [
         {
-          "title": "Accenture terminates Americas CEO over employee relationship",
-          "publisher": "Yahoo Finance",
-          "date": "2026-12-07",
-          "link": "https://finance.yahoo.com/markets/stocks/article/accenture-terminates-americas-ceo-over-employee-relationship-150603688.html"
+          "title": "How Store Digitization Rollout At Vusion (ENXTPA:VU) Has Changed Its Investment Story",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-08",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/store-digitization-rollout-vusion-enxtpa-051448521.html"
         },
         {
           "title": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
@@ -17877,10 +17877,10 @@
           "link": "https://www.foxbusiness.com/markets/accenture-fires-top-exec-over-undisclosed-relationship-employee"
         },
         {
-          "title": "UiPath Q3 Earnings & Revenues Beat Estimates, Stock Declines 8.5%",
-          "publisher": "Zacks",
+          "title": "Accenture terminates Americas CEO over employee relationship",
+          "publisher": "Yahoo Finance",
           "date": "2026-12-07",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/uipath-q3-earnings-revenues-beat-144300117.html"
+          "link": "https://finance.yahoo.com/markets/stocks/article/accenture-terminates-americas-ceo-over-employee-relationship-150603688.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>91.6% / 8.4%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 591M shares = <b>$291.79/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$330</td><td>$279</td><td>$241</td></tr><tr><td>growth 6.9%</td><td>$345</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$354</td><td>$299</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -17892,7 +17892,7 @@
       "name": "Booking Holdings Inc.",
       "price": 148.69,
       "intrinsic": 231.12991921522305,
-      "upside": 0.3566821616826545,
+      "upside": 0.35668215111973706,
       "confidence": "medium",
       "range_low": 163.3055178516925,
       "range_high": 298.9543205787536,
@@ -23629,7 +23629,7 @@
         ],
         [
           "2023-12-14",
-          134.43
+          134.42
         ],
         [
           "2023-12-15",
@@ -23861,7 +23861,7 @@
         ],
         [
           "2024-03-11",
-          137.21
+          137.22
         ],
         [
           "2024-03-12",
@@ -25397,7 +25397,7 @@
         ],
         [
           "2025-09-22",
-          216.3
+          216.31
         ],
         [
           "2025-09-23",
@@ -48112,7 +48112,7 @@
         ],
         [
           "2025-09-23",
-          139.4
+          139.39
         ],
         [
           "2025-09-24",
@@ -55337,7 +55337,7 @@
         ],
         [
           "2024-03-25",
-          64.98
+          64.99
         ],
         [
           "2024-03-26",
@@ -56629,7 +56629,7 @@
         ],
         [
           "2025-07-10",
-          83.85
+          83.86
         ],
         [
           "2025-07-11",
@@ -65214,7 +65214,7 @@
         ],
         [
           "2025-05-19",
-          518.39
+          518.38
         ],
         [
           "2025-05-20",
@@ -70450,5 +70450,6 @@
         ]
       }
     }
-  ]
+  ],
+  "price_as_of": "2026-12-08 07:30Z"
 }
