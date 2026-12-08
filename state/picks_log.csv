@@ -414,3 +414,6 @@ run_date,rank,symbol,name,price,intrinsic,margin_of_safety,confidence,n_models
 2026-12-06,1,CSCO,"Cisco Systems, Inc.",109.46,177.87,38.5%,low,1
 2026-12-06,2,ACN,Accenture plc,256.63,291.79,12.0%,low,1
 2026-12-06,3,ETN,Eaton Corporation plc,342.78,345.45,0.8%,low,1
+2026-12-08,1,CSCO,"Cisco Systems, Inc.",110.64,167.26,33.9%,low,1
+2026-12-08,2,ACN,Accenture plc,247.95,291.79,15.0%,low,1
+2026-12-08,3,BKNG,Booking Holdings Inc.,148.69,231.13,35.7%,medium,2
