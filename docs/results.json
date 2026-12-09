@@ -7,7 +7,7 @@
       "name": "Accenture plc",
       "price": 251.95,
       "intrinsic": 291.78923332574954,
-      "upside": 0.1365342815143339,
+      "upside": 0.13653429197310843,
       "confidence": "low",
       "range_low": 291.78923332574954,
       "range_high": 291.78923332574954,
@@ -1563,7 +1563,7 @@
           ],
           [
             "2026-12-08 15:59",
-            251.99
+            252.0
           ]
         ],
         "week": [
@@ -3125,7 +3125,7 @@
           ],
           [
             "2026-12-08 15:55",
-            251.99
+            252.0
           ]
         ],
         "month": [
@@ -3351,7 +3351,7 @@
           ],
           [
             "2026-11-18 15:30",
-            227.49
+            227.46
           ],
           [
             "2026-11-19 09:30",
@@ -3699,7 +3699,7 @@
           ],
           [
             "2026-12-08 15:30",
-            251.99
+            252.0
           ]
         ]
       },
@@ -4439,7 +4439,7 @@
         ],
         [
           "2022-08-23",
-          283.48
+          283.49
         ],
         [
           "2022-08-24",
@@ -6815,7 +6815,7 @@
         ],
         [
           "2025-01-03",
-          339.11
+          339.1
         ],
         [
           "2025-01-06",
@@ -8910,6 +8910,18 @@
       ],
       "news": [
         {
+          "title": "Accenture Didn\u2019t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
+          "publisher": "The Wall Street Journal",
+          "date": "2026-12-09",
+          "link": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Dear Accenture Stock Fans, Mark Your Calendars for December 17",
+          "publisher": "Barchart",
+          "date": "2026-12-08",
+          "link": "https://www.barchart.com/story/news/9194877/dear-accenture-stock-fans-mark-your-calendars-for-december-17"
+        },
+        {
           "title": "NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco",
           "publisher": "NY Post",
           "date": "2026-12-08",
@@ -8944,18 +8956,6 @@
           "publisher": "Motley Fool",
           "date": "2026-12-07",
           "link": "https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/"
-        },
-        {
-          "title": "Here's Why Accenture (ACN) Fell More Than Broader Market",
-          "publisher": "Zacks",
-          "date": "2026-12-07",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-accenture-acn-fell-215001973.html"
-        },
-        {
-          "title": "An office romance cost Accenture\u2019s Americas CEO his job\u2014and millions in stock awards",
-          "publisher": "Fortune",
-          "date": "2026-12-07",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/office-romance-cost-accenture-americas-195954039.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>91.7% / 8.3%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 591M shares = <b>$291.79/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$330</td><td>$279</td><td>$241</td></tr><tr><td>growth 6.9%</td><td>$345</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$354</td><td>$299</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -8967,7 +8967,7 @@
       "name": "Booking Holdings Inc.",
       "price": 151.32,
       "intrinsic": 231.0413752673366,
-      "upside": 0.3450523750349542,
+      "upside": 0.34505234333405754,
       "confidence": "medium",
       "range_low": 163.12842995591964,
       "range_high": 298.9543205787536,
@@ -10523,7 +10523,7 @@
           ],
           [
             "2026-12-08 15:59",
-            151.29
+            151.31
           ]
         ],
         "week": [
@@ -12085,7 +12085,7 @@
           ],
           [
             "2026-12-08 15:55",
-            151.29
+            151.31
           ]
         ],
         "month": [
@@ -12171,7 +12171,7 @@
           ],
           [
             "2026-11-11 15:30",
-            160.26
+            160.25
           ],
           [
             "2026-11-12 09:30",
@@ -12491,7 +12491,7 @@
           ],
           [
             "2026-11-30 15:30",
-            149.81
+            149.82
           ],
           [
             "2026-12-01 09:30",
@@ -12659,7 +12659,7 @@
           ],
           [
             "2026-12-08 15:30",
-            151.29
+            151.31
           ]
         ]
       },
@@ -14952,7 +14952,7 @@
         ],
         [
           "2024-03-11",
-          137.22
+          137.21
         ],
         [
           "2024-03-12",
@@ -15352,7 +15352,7 @@
         ],
         [
           "2024-08-02",
-          130.67
+          130.68
         ],
         [
           "2024-08-05",
@@ -17923,7 +17923,7 @@
       "name": "Comcast Corporation",
       "price": 27.31,
       "intrinsic": 27.629034654427365,
-      "upside": 0.011547079310505073,
+      "upside": 0.011547098640084357,
       "confidence": "medium",
       "range_low": 23.592554036276127,
       "range_high": 31.665515272578606,
@@ -26838,6 +26838,18 @@
       ],
       "news": [
         {
+          "title": "Comcast (CMCSA) Wins Top Partner Award As Enterprise Networking Credentials Gain Recognition",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-09",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-wins-top-partner-042659827.html"
+        },
+        {
+          "title": "Netflix brings something new to the Las Vegas Strip",
+          "publisher": "TheStreet",
+          "date": "2026-12-09",
+          "link": "https://www.thestreet.com/travel/netflix-is-coming-to-the-las-vegas-strip"
+        },
+        {
           "title": "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
           "publisher": "Motley Fool",
           "date": "2026-12-08",
@@ -26872,18 +26884,6 @@
           "publisher": "24/7 Wall St.",
           "date": "2026-12-08",
           "link": "https://247wallst.com/investing/2026/12/08/comcast-pays-a-higher-dividend-yield-but-t-mobile-just-raised-its-payout-15/"
-        },
-        {
-          "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
-          "publisher": "Motley Fool",
-          "date": "2026-12-08",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
-        },
-        {
-          "title": "Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 \u201cTypically Just Not a Great Broadband Quarter\u201d",
-          "publisher": "TIKR",
-          "date": "2026-12-08",
-          "link": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter?ref=yahoofinance&tlnk=yf-261208-42xwph35"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$12.8B</b> \u00b7\n   growth applied <b>2.5%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>0.66</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.4%</td></tr>\n<tr><td>Weights (E/D)</td><td>49.5% / 50.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>2.5%</td><td>$13.1B</td><td>1.090</td><td>$12.0B</td></tr><tr><td>Y2</td><td>2.5%</td><td>$13.4B</td><td>1.188</td><td>$11.3B</td></tr><tr><td>Y3</td><td>2.5%</td><td>$13.8B</td><td>1.295</td><td>$10.6B</td></tr><tr><td>Y4</td><td>2.5%</td><td>$14.1B</td><td>1.412</td><td>$10.0B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$14.5B</td><td>1.539</td><td>$9.4B</td></tr></table>\n<p>Sum of PV (explicit): <b>$53.4B</b> \u00b7\n   terminal value <b>$228.0B</b> \u2192\n   PV <b>$148.2B</b></p>\n<p>Enterprise value <b>$201.6B</b> \u2212 debt $98.9B\n   + cash $9.5B = equity <b>$112.1B</b><br>\n   \u00f7 3,542M shares = <b>$31.67/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 0.5%</td><td>$23</td><td>$17</td><td>$13</td></tr><tr><td>growth 2.5%</td><td>$42</td><td><b>$32</b></td><td>$24</td></tr><tr><td>growth 4.5%</td><td>$45</td><td>$34</td><td>$26</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -28157,7 +28157,7 @@
         ],
         [
           "2023-03-02",
-          119.22
+          119.21
         ],
         [
           "2023-03-03",
@@ -32400,7 +32400,7 @@
           ],
           [
             "2026-12-08 11:23",
-            420.22
+            420.18
           ],
           [
             "2026-12-08 11:24",
@@ -33504,7 +33504,7 @@
           ],
           [
             "2026-12-08 15:59",
-            422.86
+            422.89
           ]
         ],
         "week": [
@@ -35066,7 +35066,7 @@
           ],
           [
             "2026-12-08 15:55",
-            422.86
+            422.89
           ]
         ],
         "month": [
@@ -35640,7 +35640,7 @@
           ],
           [
             "2026-12-08 15:30",
-            422.86
+            422.89
           ]
         ]
       }
@@ -42307,7 +42307,7 @@
           ],
           [
             "2026-12-02 10:25",
-            333.44
+            333.43
           ],
           [
             "2026-12-02 10:30",
@@ -44085,7 +44085,7 @@
           ],
           [
             "2026-11-20 11:30",
-            323.35
+            323.37
           ],
           [
             "2026-11-20 12:30",
@@ -44185,7 +44185,7 @@
           ],
           [
             "2026-11-25 15:30",
-            327.48
+            327.43
           ],
           [
             "2026-11-27 09:30",
@@ -44257,7 +44257,7 @@
           ],
           [
             "2026-12-02 09:30",
-            333.44
+            333.43
           ],
           [
             "2026-12-02 10:30",
@@ -51424,7 +51424,7 @@
           ],
           [
             "2026-12-03 11:30",
-            167.28
+            167.29
           ],
           [
             "2026-12-03 11:35",
@@ -51736,7 +51736,7 @@
           ],
           [
             "2026-12-04 11:30",
-            161.59
+            161.6
           ],
           [
             "2026-12-04 11:35",
@@ -56140,7 +56140,7 @@
         ],
         [
           "2024-11-15",
-          74.69
+          74.68
         ],
         [
           "2024-11-18",
@@ -58819,7 +58819,7 @@
           ],
           [
             "2026-12-08 12:03",
-            103.99
+            103.98
           ],
           [
             "2026-12-08 12:04",
@@ -66992,7 +66992,7 @@
           ],
           [
             "2026-12-08 09:38",
-            648.28
+            648.29
           ],
           [
             "2026-12-08 09:39",
@@ -67028,7 +67028,7 @@
           ],
           [
             "2026-12-08 09:47",
-            649.41
+            649.39
           ],
           [
             "2026-12-08 09:48",
@@ -67288,7 +67288,7 @@
           ],
           [
             "2026-12-08 10:52",
-            646.31
+            646.34
           ],
           [
             "2026-12-08 10:53",
@@ -67532,7 +67532,7 @@
           ],
           [
             "2026-12-08 11:53",
-            646.74
+            646.75
           ],
           [
             "2026-12-08 11:54",
@@ -68084,7 +68084,7 @@
           ],
           [
             "2026-12-08 14:11",
-            649.36
+            649.38
           ],
           [
             "2026-12-08 14:12",
@@ -68830,7 +68830,7 @@
           ],
           [
             "2026-12-02 15:55",
-            666.23
+            666.24
           ],
           [
             "2026-12-03 09:30",
@@ -68926,7 +68926,7 @@
           ],
           [
             "2026-12-03 11:25",
-            672.76
+            672.78
           ],
           [
             "2026-12-03 11:30",
@@ -69234,7 +69234,7 @@
           ],
           [
             "2026-12-04 11:20",
-            657.82
+            657.81
           ],
           [
             "2026-12-04 11:25",
@@ -70152,7 +70152,7 @@
           ],
           [
             "2026-11-11 12:30",
-            695.16
+            695.14
           ],
           [
             "2026-11-11 13:30",
@@ -70192,7 +70192,7 @@
           ],
           [
             "2026-11-12 15:30",
-            688.21
+            688.17
           ],
           [
             "2026-11-13 09:30",
@@ -70248,7 +70248,7 @@
           ],
           [
             "2026-11-16 15:30",
-            661.86
+            661.85
           ],
           [
             "2026-11-17 09:30",
@@ -70540,7 +70540,7 @@
           ],
           [
             "2026-12-02 15:30",
-            666.23
+            666.24
           ],
           [
             "2026-12-03 09:30",
@@ -70548,7 +70548,7 @@
           ],
           [
             "2026-12-03 10:30",
-            672.76
+            672.78
           ],
           [
             "2026-12-03 11:30",
@@ -70657,5 +70657,6 @@
         ]
       }
     }
-  ]
+  ],
+  "price_as_of": "2026-12-09 05:27Z"
 }
