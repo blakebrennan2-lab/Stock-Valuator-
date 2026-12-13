@@ -5980,7 +5980,7 @@
         ],
         [
           "2024-03-07",
-          272.05
+          272.06
         ],
         [
           "2024-03-08",
@@ -7152,7 +7152,7 @@
         ],
         [
           "2025-05-08",
-          300.09
+          300.1
         ],
         [
           "2025-05-09",
@@ -8921,6 +8921,30 @@
       ],
       "news": [
         {
+          "title": "Smaller bites, more protein: US fast food adapts to weight-loss drugs",
+          "publisher": "AFP",
+          "date": "2026-12-13",
+          "link": "https://finance.yahoo.com/healthcare/articles/smaller-bites-more-protein-us-011906392.html"
+        },
+        {
+          "title": "Why McDonald\u2019s dropped a popular menu item after almost 50 years",
+          "publisher": "TheStreet",
+          "date": "2026-12-12",
+          "link": "https://www.thestreet.com/restaurants/why-mcdonalds-dropped-a-popular-menu-item-peanuts-after-almost-50-years"
+        },
+        {
+          "title": "A 67-Year-Old Will Wait Until 70 to Claim Social Security. Here\u2019s the $450,000 Dividend Portfolio That Pays the Bills for the Three Years in Between",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-12",
+          "link": "https://247wallst.com/personal-finance/2026/12/12/a-67-year-old-will-wait-until-70-to-claim-social-security-heres-the-450000-dividend-portfolio-that-pays-the-bills-for-the-three-years-in-between/"
+        },
+        {
+          "title": "McDonald\u2019s Became a Dividend King This Year. This Consumer Stock Could Join It in 2027.",
+          "publisher": "Motley Fool",
+          "date": "2026-12-12",
+          "link": "https://www.fool.com/investing/2026/12/12/mcdonalds-became-a-dividend-king-this-year-this-consumer-stock-could-join-it-in-2027/"
+        },
+        {
           "title": "McDonald\u2019s sues operator over failed rent payments",
           "publisher": "Restaurant Dive",
           "date": "2026-12-11",
@@ -8943,30 +8967,6 @@
           "publisher": "TheStreet",
           "date": "2026-12-11",
           "link": "https://www.thestreet.com/restaurants/mcdonalds-customers-share-what-they-want-the-chain-to-change"
-        },
-        {
-          "title": "Dow Drops 1,586 Points as Rate Hike, AI Questions Abound: Stock Market Today",
-          "publisher": "Kiplinger",
-          "date": "2026-12-10",
-          "link": "https://www.kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today"
-        },
-        {
-          "title": "It\u2019s Not Just a Tech Selloff",
-          "publisher": "The Wall Street Journal",
-          "date": "2026-12-10",
-          "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/it-s-not-just-a-tech-selloff-4TxNjkhYdG08C7b96WoK?siteid=yhoof2&yptr=yahoo"
-        },
-        {
-          "title": "I'd Put $1,000 Into Each of These 2 Dividend Stocks in December and Never Sell",
-          "publisher": "Motley Fool",
-          "date": "2026-12-10",
-          "link": "https://www.fool.com/investing/2026/12/10/id-put-1000-into-each-of-these-2-dividend-stocks-in-december-and-never-sell/"
-        },
-        {
-          "title": "A Retired Nurse\u2019s $1,800 Pension and $2,100 Social Security Leave Her $1,500 Short Each Month. Here\u2019s the Dividend Portfolio That Closes the Gap",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-10",
-          "link": "https://247wallst.com/personal-finance/2026/12/10/a-retired-nurses-1800-pension-and-2100-social-security-leave-her-1500-short-each-month-heres-the-dividend-portfolio-that-closes-the-gap/"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$6.9B</b> \u00b7\n   growth applied <b>7.7%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>0.399</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>2.3%</td></tr>\n<tr><td>Weights (E/D)</td><td>78.5% / 21.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>7.7%</td><td>$7.5B</td><td>1.090</td><td>$6.8B</td></tr><tr><td>Y2</td><td>6.4%</td><td>$7.9B</td><td>1.188</td><td>$6.7B</td></tr><tr><td>Y3</td><td>5.1%</td><td>$8.3B</td><td>1.295</td><td>$6.4B</td></tr><tr><td>Y4</td><td>3.8%</td><td>$8.7B</td><td>1.412</td><td>$6.1B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$8.9B</td><td>1.539</td><td>$5.8B</td></tr></table>\n<p>Sum of PV (explicit): <b>$31.9B</b> \u00b7\n   terminal value <b>$140.0B</b> \u2192\n   PV <b>$91.0B</b></p>\n<p>Enterprise value <b>$122.9B</b> \u2212 debt $54.8B\n   + cash $774.0M = equity <b>$68.8B</b><br>\n   \u00f7 706M shares = <b>$97.55/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 5.7%</td><td>$120</td><td>$90</td><td>$68</td></tr><tr><td>growth 7.7%</td><td>$129</td><td><b>$98</b></td><td>$74</td></tr><tr><td>growth 8.0%</td><td>$131</td><td>$99</td><td>$75</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -13515,7 +13515,7 @@
         ],
         [
           "2022-09-29",
-          31.47
+          31.48
         ],
         [
           "2022-09-30",
@@ -14911,7 +14911,7 @@
         ],
         [
           "2024-02-21",
-          78.25
+          78.24
         ],
         [
           "2024-02-22",
@@ -17890,6 +17890,36 @@
       ],
       "news": [
         {
+          "title": "3 US AI Infrastructure Stocks Built for Higher Rates",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-12",
+          "link": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-231306934.html"
+        },
+        {
+          "title": "Michael Dell Bought Out His Own Shareholders in 2013. Carl Icahn Warned They Were Being \u2018Forced to Sell\u2019 Too Cheap. His Dell Shares Are Worth About $80 Billion Today",
+          "publisher": "24/7 Wall St.",
+          "date": "2026-12-12",
+          "link": "https://247wallst.com/investing/2026/12/12/michael-dell-bought-out-his-own-shareholders-in-2013-carl-icahn-warned-they-were-being-forced-to-sell-too-cheap-his-dell-shares-are-worth-about-80-billion-today/"
+        },
+        {
+          "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+          "publisher": "TIKR",
+          "date": "2026-12-12",
+          "link": "https://www.tikr.com/blog/almost-80-or-more-of-the-cuts-came-from-gpu-volumes-per-bloomberg-intelligence-nvidia-absorbs-most-of-the-downgrade?ref=yahoofinance&tlnk=yf-261212-79cww82w"
+        },
+        {
+          "title": "Opinion: Demand Goes to Oversupply \u201cWhen One More GPU Is Built Than We Need,\u201d per IBM\u2019s Gary Cohn",
+          "publisher": "TIKR",
+          "date": "2026-12-12",
+          "link": "https://www.tikr.com/blog/opinion-demand-goes-to-oversupply-when-one-more-gpu-is-built-than-we-need-per-ibms-gary-cohn?ref=yahoofinance&tlnk=yf-261212-9mmfmxqq"
+        },
+        {
+          "title": "MarketBeat Week in Review - 12/7 - 12/11",
+          "publisher": "MarketBeat",
+          "date": "2026-12-12",
+          "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        {
           "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market",
           "publisher": "Barrons.com",
           "date": "2026-12-11",
@@ -17906,36 +17936,6 @@
           "publisher": "Investor's Business Daily",
           "date": "2026-12-11",
           "link": "https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access/?src=A00220&yptr=yahoo"
-        },
-        {
-          "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-          "publisher": "Yahoo Finance",
-          "date": "2026-12-11",
-          "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html"
-        },
-        {
-          "title": "What to Know as Nvidia Sends Dell Stock Plunging by Changing Its AI Server Model",
-          "publisher": "Barchart",
-          "date": "2026-12-11",
-          "link": "https://www.barchart.com/story/news/9249254/what-to-know-as-nvidia-sends-dell-stock-plunging-by-changing-its-ai-server-model"
-        },
-        {
-          "title": "Dell Stock Is Plunging After Crushing Earnings and Raising Guidance. That May Be the Problem.",
-          "publisher": "Barchart",
-          "date": "2026-12-11",
-          "link": "https://www.barchart.com/story/news/9248004/dell-stock-is-plunging-after-crushing-earnings-and-raising-guidance-that-may-be-the-problem"
-        },
-        {
-          "title": "Sector Update: Tech Stocks Gain Friday Afternoon",
-          "publisher": "MT Newswires",
-          "date": "2026-12-11",
-          "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-gain-friday-183526096.html"
-        },
-        {
-          "title": "2 Threats That Are Dragging Dell Stock Down",
-          "publisher": "Barrons.com",
-          "date": "2026-12-11",
-          "link": "https://www.barrons.com/articles/dell-stock-price-threats-34f7f3e8?siteid=yhoof2&yptr=yahoo"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$5.7B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.509</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>11.8% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>4.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>85.6% / 14.4%</td></tr>\n<tr><td><b>WACC</b></td><td><b>10.7%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$6.2B</td><td>1.107</td><td>$5.6B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$6.6B</td><td>1.226</td><td>$5.4B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$6.9B</td><td>1.357</td><td>$5.1B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$7.2B</td><td>1.503</td><td>$4.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$7.4B</td><td>1.664</td><td>$4.4B</td></tr></table>\n<p>Sum of PV (explicit): <b>$25.2B</b> \u00b7\n   terminal value <b>$91.6B</b> \u2192\n   PV <b>$55.1B</b></p>\n<p>Enterprise value <b>$80.2B</b> \u2212 debt $31.5B\n   + cash $11.5B = equity <b>$60.3B</b><br>\n   \u00f7 306M shares = <b>$197.19/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 9.7%</th><th>WACC 10.7%</th><th>WACC 11.7%</th></tr><tr><td>growth 6.0%</td><td>$221</td><td>$186</td><td>$159</td></tr><tr><td>growth 8.0%</td><td>$234</td><td><b>$197</b></td><td>$168</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -22995,7 +22995,7 @@
         ],
         [
           "2023-04-06",
-          262.6
+          262.61
         ],
         [
           "2023-04-10",
@@ -24259,7 +24259,7 @@
         ],
         [
           "2024-07-11",
-          284.41
+          284.42
         ],
         [
           "2024-07-12",
@@ -28165,7 +28165,7 @@
         ],
         [
           "2023-03-02",
-          119.22
+          119.21
         ],
         [
           "2023-03-03",
@@ -55504,7 +55504,7 @@
         ],
         [
           "2024-03-25",
-          64.98
+          64.99
         ],
         [
           "2024-03-26",
@@ -63061,7 +63061,7 @@
         ],
         [
           "2023-01-12",
-          39.78
+          39.79
         ],
         [
           "2023-01-13",
@@ -70694,5 +70694,5 @@
       }
     }
   ],
-  "price_as_of": "2026-12-12 10:56Z"
+  "price_as_of": "2026-12-13 02:42Z"
 }
