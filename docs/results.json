@@ -7,7 +7,7 @@
       "name": "Dell Technologies Inc.",
       "price": 300.8,
       "intrinsic": 316.93386092412226,
-      "upside": 0.05090608140474105,
+      "upside": 0.050906119920762105,
       "confidence": "medium",
       "range_low": 197.1900141296438,
       "range_high": 436.67770771860074,
@@ -3884,7 +3884,7 @@
         ],
         [
           "2022-02-02",
-          53.89
+          53.88
         ],
         [
           "2022-02-03",
@@ -8919,6 +8919,12 @@
       ],
       "news": [
         {
+          "title": "\u201cMore DRAM per Server, More NAND per Server.\u201d Units May Be Down, But Micron and Sandisk Still Win",
+          "publisher": "TIKR",
+          "date": "2026-12-13",
+          "link": "https://www.tikr.com/blog/more-dram-per-server-more-nand-per-server-units-may-be-down-but-micron-and-sandisk-still-win?ref=yahoofinance&tlnk=yf-261213-rwf2gq34"
+        },
+        {
           "title": "3 US AI Infrastructure Stocks Built for Higher Rates",
           "publisher": "Simply Wall St.",
           "date": "2026-12-12",
@@ -8959,12 +8965,6 @@
           "publisher": "Motley Fool",
           "date": "2026-12-11",
           "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
-        },
-        {
-          "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-          "publisher": "Investor's Business Daily",
-          "date": "2026-12-11",
-          "link": "https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access/?src=A00220&yptr=yahoo"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$5.7B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.509</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>11.8% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>4.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>85.6% / 14.4%</td></tr>\n<tr><td><b>WACC</b></td><td><b>10.7%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$6.2B</td><td>1.107</td><td>$5.6B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$6.6B</td><td>1.226</td><td>$5.4B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$6.9B</td><td>1.357</td><td>$5.1B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$7.2B</td><td>1.503</td><td>$4.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$7.4B</td><td>1.664</td><td>$4.4B</td></tr></table>\n<p>Sum of PV (explicit): <b>$25.2B</b> \u00b7\n   terminal value <b>$91.6B</b> \u2192\n   PV <b>$55.1B</b></p>\n<p>Enterprise value <b>$80.2B</b> \u2212 debt $31.5B\n   + cash $11.5B = equity <b>$60.3B</b><br>\n   \u00f7 306M shares = <b>$197.19/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 9.7%</th><th>WACC 10.7%</th><th>WACC 11.7%</th></tr><tr><td>growth 6.0%</td><td>$221</td><td>$186</td><td>$159</td></tr><tr><td>growth 8.0%</td><td>$234</td><td><b>$197</b></td><td>$168</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -8976,7 +8976,7 @@
       "name": "Accenture plc",
       "price": 238.93,
       "intrinsic": 291.78923332574954,
-      "upside": 0.18115553039182292,
+      "upside": 0.1811555554928819,
       "confidence": "low",
       "range_low": 291.78923332574954,
       "range_high": 291.78923332574954,
@@ -13204,7 +13204,7 @@
         ],
         [
           "2022-06-13",
-          254.67
+          254.66
         ],
         [
           "2022-06-14",
@@ -14448,7 +14448,7 @@
         ],
         [
           "2023-09-08",
-          305.7
+          305.71
         ],
         [
           "2023-09-11",
@@ -17883,6 +17883,12 @@
       ],
       "news": [
         {
+          "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-13",
+          "link": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html"
+        },
+        {
           "title": "3 US Tech Stocks With Government Cybersecurity Spending Exposure",
           "publisher": "Simply Wall St.",
           "date": "2026-12-12",
@@ -17923,12 +17929,6 @@
           "publisher": "Trefis",
           "date": "2026-12-09",
           "link": "https://www.trefis.com/stock/acn/articles/632559/was-there-any-sign-accenture-stock-would-run/2026-12-09"
-        },
-        {
-          "title": "Is Accenture (ACN) Undervalued As Leadership Changes And The Share Price Jumps?",
-          "publisher": "Simply Wall St.",
-          "date": "2026-12-09",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-acn-undervalued-leadership-changes-141357284.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>91.3% / 8.7%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 591M shares = <b>$291.79/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$330</td><td>$279</td><td>$241</td></tr><tr><td>growth 6.9%</td><td>$345</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$354</td><td>$299</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -17940,7 +17940,7 @@
       "name": "Bristol-Myers Squibb Company",
       "price": 59.9,
       "intrinsic": 80.66855730775818,
-      "upside": 0.2574554200656418,
+      "upside": 0.2574554011502309,
       "confidence": "high",
       "range_low": 49.40923873877462,
       "range_high": 88.13645457717018,
@@ -56801,7 +56801,7 @@
         ],
         [
           "2025-07-10",
-          83.85
+          83.86
         ],
         [
           "2025-07-11",
@@ -70698,5 +70698,6 @@
         ]
       }
     }
-  ]
+  ],
+  "price_as_of": "2026-12-13 17:20Z"
 }
