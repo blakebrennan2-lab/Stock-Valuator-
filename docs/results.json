@@ -1547,7 +1547,7 @@
           ],
           [
             "2026-12-15 15:53",
-            299.49
+            299.47
           ],
           [
             "2026-12-15 15:54",
@@ -3343,7 +3343,7 @@
           ],
           [
             "2026-11-25 11:30",
-            283.47
+            283.49
           ],
           [
             "2026-11-25 12:30",
@@ -3539,7 +3539,7 @@
           ],
           [
             "2026-12-07 15:30",
-            333.99
+            333.95
           ],
           [
             "2026-12-08 09:30",
@@ -3872,7 +3872,7 @@
         ],
         [
           "2022-02-02",
-          53.88
+          53.89
         ],
         [
           "2022-02-03",
@@ -8911,10 +8911,28 @@
       ],
       "news": [
         {
+          "title": "Could You Have Seen Dell Stock's Run Coming?",
+          "publisher": "Trefis",
+          "date": "2026-12-16",
+          "link": "https://www.trefis.com/stock/dell/articles/635263/could-you-have-seen-dell-stock-s-run-coming/2026-12-16"
+        },
+        {
+          "title": "Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell gained the most",
+          "publisher": "Fortune",
+          "date": "2026-12-16",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-wealth-hit-record-19-085300542.html"
+        },
+        {
           "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
           "publisher": "Motley Fool",
           "date": "2026-12-16",
           "link": "https://www.fool.com/investing/2026/12/16/2-monster-ai-stocks-down-nearly-40-to-buy-in-the-market-sell-off-before-2027/"
+        },
+        {
+          "title": "U.S. stock futures tick up amid fresh recovery attempt powered by tech names",
+          "publisher": "Investing.com",
+          "date": "2026-12-16",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html"
         },
         {
           "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today\u2019s Market",
@@ -8939,24 +8957,6 @@
           "publisher": "Schaeffer's Investment Research",
           "date": "2026-12-15",
           "link": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-stock-could-rebound-195332179.html"
-        },
-        {
-          "title": "5 Best 10x Stocks to Buy Now",
-          "publisher": "Insider Monkey",
-          "date": "2026-12-15",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-10x-stocks-buy-171356951.html"
-        },
-        {
-          "title": "IREN Rises 4% on Bullish New Street Call as Oracle Says Its AI Build Is \u201cFully Funded\u201d",
-          "publisher": "TIKR",
-          "date": "2026-12-15",
-          "link": "https://www.tikr.com/blog/iren-rises-4-on-bullish-new-street-call-as-oracle-says-its-ai-build-is-fully-funded?ref=yahoofinance&tlnk=yf-261215-mp597qjc"
-        },
-        {
-          "title": "Dell Technologies (DELL): AI Server Sales Double as Full-Year Revenue Guidance Boosted by $25 Billion",
-          "publisher": "Insider Monkey",
-          "date": "2026-12-15",
-          "link": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-ai-server-162609986.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$5.7B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.509</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>11.8% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>4.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>85.5% / 14.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>10.7%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$6.2B</td><td>1.107</td><td>$5.6B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$6.6B</td><td>1.226</td><td>$5.4B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$6.9B</td><td>1.357</td><td>$5.1B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$7.2B</td><td>1.503</td><td>$4.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$7.4B</td><td>1.664</td><td>$4.4B</td></tr></table>\n<p>Sum of PV (explicit): <b>$25.2B</b> \u00b7\n   terminal value <b>$91.7B</b> \u2192\n   PV <b>$55.1B</b></p>\n<p>Enterprise value <b>$80.3B</b> \u2212 debt $31.5B\n   + cash $11.5B = equity <b>$60.3B</b><br>\n   \u00f7 306M shares = <b>$197.45/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 9.7%</th><th>WACC 10.7%</th><th>WACC 11.7%</th></tr><tr><td>growth 6.0%</td><td>$221</td><td>$186</td><td>$159</td></tr><tr><td>growth 8.0%</td><td>$234</td><td><b>$197</b></td><td>$169</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -10056,7 +10056,7 @@
           ],
           [
             "2026-12-15 14:01",
-            227.31
+            227.32
           ],
           [
             "2026-12-15 14:02",
@@ -12176,7 +12176,7 @@
           ],
           [
             "2026-11-18 15:30",
-            227.46
+            227.49
           ],
           [
             "2026-11-19 09:30",
@@ -12524,7 +12524,7 @@
           ],
           [
             "2026-12-08 15:30",
-            252.0
+            251.99
           ],
           [
             "2026-12-09 09:30",
@@ -13020,7 +13020,7 @@
         ],
         [
           "2022-04-12",
-          300.04
+          300.03
         ],
         [
           "2022-04-13",
@@ -15272,7 +15272,7 @@
         ],
         [
           "2024-07-11",
-          284.41
+          284.42
         ],
         [
           "2024-07-12",
@@ -19452,7 +19452,7 @@
           ],
           [
             "2026-12-15 15:49",
-            307.54
+            307.45
           ],
           [
             "2026-12-15 15:50",
@@ -20090,7 +20090,7 @@
           ],
           [
             "2026-12-10 15:20",
-            322.58
+            322.6
           ],
           [
             "2026-12-10 15:25",
@@ -21046,7 +21046,7 @@
           ],
           [
             "2026-12-15 15:45",
-            307.54
+            307.45
           ],
           [
             "2026-12-15 15:50",
@@ -21952,7 +21952,7 @@
         ],
         [
           "2022-03-31",
-          141.38
+          141.39
         ],
         [
           "2022-04-01",
@@ -24720,7 +24720,7 @@
         ],
         [
           "2025-01-02",
-          324.02
+          324.03
         ],
         [
           "2025-01-03",
@@ -31948,7 +31948,7 @@
           ],
           [
             "2026-12-15 09:32",
-            420.83
+            420.93
           ],
           [
             "2026-12-15 09:33",
@@ -31984,7 +31984,7 @@
           ],
           [
             "2026-12-15 09:41",
-            419.27
+            419.15
           ],
           [
             "2026-12-15 09:42",
@@ -32432,7 +32432,7 @@
           ],
           [
             "2026-12-15 11:33",
-            416.3
+            416.31
           ],
           [
             "2026-12-15 11:34",
@@ -34098,7 +34098,7 @@
           ],
           [
             "2026-12-10 15:25",
-            418.25
+            418.27
           ],
           [
             "2026-12-10 15:30",
@@ -34582,7 +34582,7 @@
           ],
           [
             "2026-12-14 12:30",
-            421.44
+            421.42
           ],
           [
             "2026-12-14 12:35",
@@ -34602,7 +34602,7 @@
           ],
           [
             "2026-12-14 12:55",
-            420.02
+            420.03
           ],
           [
             "2026-12-14 13:00",
@@ -34618,7 +34618,7 @@
           ],
           [
             "2026-12-14 13:15",
-            420.39
+            420.4
           ],
           [
             "2026-12-14 13:20",
@@ -34634,11 +34634,11 @@
           ],
           [
             "2026-12-14 13:35",
-            423.6
+            423.61
           ],
           [
             "2026-12-14 13:40",
-            424.13
+            424.14
           ],
           [
             "2026-12-14 13:45",
@@ -34746,7 +34746,7 @@
           ],
           [
             "2026-12-14 15:55",
-            414.7
+            414.73
           ],
           [
             "2026-12-15 09:30",
@@ -35492,7 +35492,7 @@
           ],
           [
             "2026-12-08 15:30",
-            422.89
+            422.86
           ],
           [
             "2026-12-09 09:30",
@@ -35544,7 +35544,7 @@
           ],
           [
             "2026-12-10 14:30",
-            418.25
+            418.27
           ],
           [
             "2026-12-10 15:30",
@@ -35604,7 +35604,7 @@
           ],
           [
             "2026-12-14 15:30",
-            414.7
+            414.73
           ],
           [
             "2026-12-15 09:30",
@@ -41577,7 +41577,7 @@
           ],
           [
             "2026-12-15 13:12",
-            341.03
+            341.04
           ],
           [
             "2026-12-15 13:13",
@@ -41765,7 +41765,7 @@
           ],
           [
             "2026-12-15 13:59",
-            340.54
+            340.53
           ],
           [
             "2026-12-15 14:00",
@@ -43711,7 +43711,7 @@
           ],
           [
             "2026-12-15 13:55",
-            340.54
+            340.53
           ],
           [
             "2026-12-15 14:00",
@@ -43933,7 +43933,7 @@
           ],
           [
             "2026-11-20 11:30",
-            323.37
+            323.35
           ],
           [
             "2026-11-20 12:30",
@@ -44033,7 +44033,7 @@
           ],
           [
             "2026-11-25 15:30",
-            327.43
+            327.48
           ],
           [
             "2026-11-27 09:30",
@@ -44105,7 +44105,7 @@
           ],
           [
             "2026-12-02 09:30",
-            333.43
+            333.44
           ],
           [
             "2026-12-02 10:30",
@@ -48199,7 +48199,7 @@
         ],
         [
           "2025-09-23",
-          139.39
+          139.4
         ],
         [
           "2025-09-24",
@@ -49562,7 +49562,7 @@
           ],
           [
             "2026-12-15 10:01",
-            153.33
+            153.36
           ],
           [
             "2026-12-15 10:02",
@@ -49618,7 +49618,7 @@
           ],
           [
             "2026-12-15 10:15",
-            152.59
+            152.58
           ],
           [
             "2026-12-15 10:16",
@@ -50790,7 +50790,7 @@
           ],
           [
             "2026-12-15 15:08",
-            153.74
+            153.72
           ],
           [
             "2026-12-15 15:09",
@@ -51304,7 +51304,7 @@
           ],
           [
             "2026-12-09 15:50",
-            159.42
+            159.43
           ],
           [
             "2026-12-09 15:55",
@@ -51472,7 +51472,7 @@
           ],
           [
             "2026-12-10 12:50",
-            156.29
+            156.28
           ],
           [
             "2026-12-10 12:55",
@@ -51560,7 +51560,7 @@
           ],
           [
             "2026-12-10 14:40",
-            155.21
+            155.23
           ],
           [
             "2026-12-10 14:45",
@@ -55448,7 +55448,7 @@
         ],
         [
           "2024-03-25",
-          64.98
+          64.99
         ],
         [
           "2024-03-26",
@@ -56104,7 +56104,7 @@
         ],
         [
           "2024-11-15",
-          74.69
+          74.68
         ],
         [
           "2024-11-18",
@@ -63665,7 +63665,7 @@
         ],
         [
           "2023-09-13",
-          41.66
+          41.67
         ],
         [
           "2023-09-14",
@@ -70633,5 +70633,6 @@
         ]
       }
     }
-  ]
+  ],
+  "price_as_of": "2026-12-16 12:16Z"
 }
