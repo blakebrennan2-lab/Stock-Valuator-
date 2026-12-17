@@ -441,3 +441,6 @@ run_date,rank,symbol,name,price,intrinsic,margin_of_safety,confidence,n_models
 2026-12-16,1,DELL,Dell Technologies Inc.,298.30,323.10,7.7%,medium,2
 2026-12-16,2,ACN,Accenture plc,227.78,291.79,21.9%,low,1
 2026-12-16,3,ETN,Eaton Corporation plc,306.34,310.03,1.2%,low,1
+2026-12-17,1,ACN,Accenture plc,214.30,282.32,24.1%,medium,2
+2026-12-17,2,BMY,Bristol-Myers Squibb Company,54.13,75.72,28.5%,high,3
+2026-12-17,3,BKNG,Booking Holdings Inc.,148.46,222.81,33.4%,medium,2
