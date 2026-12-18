@@ -5,9 +5,9 @@
     {
       "ticker": "ACN",
       "name": "Accenture plc",
-      "price": 214.29,
+      "price": 213.98,
       "intrinsic": 282.31650860057516,
-      "upside": 0.24096714299236321,
+      "upside": 0.2420563676538608,
       "confidence": "medium",
       "range_low": 272.84378387540085,
       "range_high": 291.78923332574954,
@@ -1551,7 +1551,7 @@
           ],
           [
             "2026-12-17 15:54",
-            215.26
+            215.29
           ],
           [
             "2026-12-17 15:55",
@@ -1571,7 +1571,7 @@
           ],
           [
             "2026-12-17 15:59",
-            214.29
+            214.26
           ]
         ],
         "week": [
@@ -3129,11 +3129,11 @@
           ],
           [
             "2026-12-17 15:50",
-            215.26
+            215.29
           ],
           [
             "2026-12-17 15:55",
-            214.29
+            214.26
           ]
         ],
         "month": [
@@ -3707,7 +3707,7 @@
           ],
           [
             "2026-12-17 15:30",
-            214.29
+            214.26
           ]
         ]
       },
@@ -4008,7 +4008,7 @@
         ],
         [
           "2022-03-25",
-          300.94
+          300.93
         ],
         [
           "2022-03-28",
@@ -4420,7 +4420,7 @@
         ],
         [
           "2022-08-23",
-          283.49
+          283.48
         ],
         [
           "2022-08-24",
@@ -8753,10 +8753,6 @@
         [
           "2026-12-16",
           220.9
-        ],
-        [
-          "2026-12-17",
-          214.29
         ]
       ],
       "stats": [
@@ -8920,6 +8916,30 @@
       ],
       "news": [
         {
+          "title": "Accenture (ACN) Stock Falls Despite Strong Q1 Earnings Results",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-17",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-acn-stock-falls-despite-231633061.html"
+        },
+        {
+          "title": "Accenture Earnings, Revenue, Bookings Top Wall Street Targets",
+          "publisher": "Investor's Business Daily",
+          "date": "2026-12-17",
+          "link": "https://www.investors.com/news/technology/accenture-stock-accenture-earnings-acn-news-q32026/?src=A00220&yptr=yahoo"
+        },
+        {
+          "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
+          "publisher": "Barrons.com",
+          "date": "2026-12-17",
+          "link": "https://www.barrons.com/articles/stock-movers-e5e589f8?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027",
+          "publisher": "Stocktwits",
+          "date": "2026-12-17",
+          "link": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D"
+        },
+        {
           "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
           "publisher": "Yahoo Finance",
           "date": "2026-12-17",
@@ -8942,30 +8962,6 @@
           "publisher": "Simply Wall St.",
           "date": "2026-12-17",
           "link": "https://finance.yahoo.com/technology/ai/articles/accenture-acn-completes-tokyo-cybersecurity-192239656.html"
-        },
-        {
-          "title": "Accenture (ACN) Q1 2027 Earnings Call Transcript",
-          "publisher": "Motley Fool",
-          "date": "2026-12-17",
-          "link": "https://www.fool.com/earnings/call-transcripts/2026/12/17/accenture-acn-q1-2027-earnings-call-transcript/"
-        },
-        {
-          "title": "Accenture Stocks Slide 3.56% Despite Earnings Beat as Currency Trims EPS Outlook",
-          "publisher": "GuruFocus.com",
-          "date": "2026-12-17",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-stocks-slide-3-56-185318569.html"
-        },
-        {
-          "title": "Dragos CEO on the new era of cybersecurity",
-          "publisher": "Axios",
-          "date": "2026-12-17",
-          "link": "https://www.axios.com/2026/12/17/dragos-canaan-partners-rob-lee-cybersecurity#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI"
-        },
-        {
-          "title": "Accenture plc Q1 2027 Earnings Call Summary",
-          "publisher": "Moby",
-          "date": "2026-12-17",
-          "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-accenture-plc-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>90.4% / 9.6%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 591M shares = <b>$291.79/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$330</td><td>$279</td><td>$241</td></tr><tr><td>growth 6.9%</td><td>$345</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$354</td><td>$299</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -8975,9 +8971,9 @@
     {
       "ticker": "BMY",
       "name": "Bristol-Myers Squibb Company",
-      "price": 53.96,
+      "price": 53.93,
       "intrinsic": 75.7215463522285,
-      "upside": 0.2873891027862692,
+      "upside": 0.2877852791180772,
       "confidence": "high",
       "range_low": 49.40923873877462,
       "range_high": 88.13645457717018,
@@ -10505,7 +10501,7 @@
           ],
           [
             "2026-12-17 15:50",
-            54.06
+            54.05
           ],
           [
             "2026-12-17 15:51",
@@ -17724,10 +17720,6 @@
         [
           "2026-12-16",
           53.46
-        ],
-        [
-          "2026-12-17",
-          53.96
         ]
       ],
       "stats": [
@@ -17892,6 +17884,12 @@
       ],
       "news": [
         {
+          "title": "Bristol Myers Squibb (BMY) Stock Still Trades Below Fair Value After 21% Gain",
+          "publisher": "Simply Wall St.",
+          "date": "2026-12-18",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-bmy-stock-001713598.html"
+        },
+        {
           "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
           "publisher": "Motley Fool",
           "date": "2026-12-17",
@@ -17932,12 +17930,6 @@
           "publisher": "24/7 Wall St.",
           "date": "2026-12-17",
           "link": "https://247wallst.com/investing/2026/12/17/pfizer-has-walked-off-a-patent-cliff-before-heres-what-the-stock-did-last-time/"
-        },
-        {
-          "title": "Pfizer Sinks 10% in a Week as Its CEO Sees Growth \u201cToward the End of the Decade.\u201d Time to Buy?",
-          "publisher": "TIKR",
-          "date": "2026-12-17",
-          "link": "https://www.tikr.com/blog/pfizer-sinks-10-in-a-week-as-its-ceo-sees-growth-toward-the-end-of-the-decade-time-to-buy?ref=yahoofinance&tlnk=yf-261217-p5pp2m3x"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$12.7B</b> \u00b7\n   growth applied <b>5.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>0.186</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>70.1% / 29.9%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>5.9%</td><td>$13.5B</td><td>1.090</td><td>$12.4B</td></tr><tr><td>Y2</td><td>5.0%</td><td>$14.2B</td><td>1.188</td><td>$11.9B</td></tr><tr><td>Y3</td><td>4.2%</td><td>$14.8B</td><td>1.295</td><td>$11.4B</td></tr><tr><td>Y4</td><td>3.3%</td><td>$15.3B</td><td>1.412</td><td>$10.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$15.6B</td><td>1.539</td><td>$10.2B</td></tr></table>\n<p>Sum of PV (explicit): <b>$56.7B</b> \u00b7\n   terminal value <b>$246.8B</b> \u2192\n   PV <b>$160.4B</b></p>\n<p>Enterprise value <b>$217.1B</b> \u2212 debt $47.1B\n   + cash $10.2B = equity <b>$180.2B</b><br>\n   \u00f7 2,044M shares = <b>$88.14/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 3.9%</td><td>$102</td><td>$83</td><td>$70</td></tr><tr><td>growth 5.9%</td><td>$108</td><td><b>$88</b></td><td>$74</td></tr><tr><td>growth 7.9%</td><td>$113</td><td>$93</td><td>$78</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -17949,7 +17941,7 @@
       "name": "Booking Holdings Inc.",
       "price": 148.21,
       "intrinsic": 222.81129004346104,
-      "upside": 0.33481823706079844,
+      "upside": 0.33481826719332525,
       "confidence": "medium",
       "range_low": 163.31510511112006,
       "range_high": 282.307474975802,
@@ -26695,10 +26687,6 @@
         [
           "2026-12-16",
           146.09
-        ],
-        [
-          "2026-12-17",
-          148.21
         ]
       ],
       "stats": [
@@ -26915,7 +26903,7 @@
       "name": "SPDR Gold Shares",
       "category": "Gold",
       "is_etf": true,
-      "price": 339.21,
+      "price": 339.19,
       "drawdown": -0.332175789680204,
       "thesis": "SPDR Gold Shares is down 33% from its 52-week high but is still in a long-term uptrend (3y +78%, 5y +103%) \u2014 a pullback on a quality Gold fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
       "stats": [
@@ -31956,10 +31944,6 @@
         [
           "2026-12-16",
           335.09
-        ],
-        [
-          "2026-12-17",
-          339.21
         ]
       ],
       "intraday": {
@@ -33486,7 +33470,7 @@
           ],
           [
             "2026-12-17 15:50",
-            339.17
+            339.16
           ],
           [
             "2026-12-17 15:51",
@@ -33506,11 +33490,11 @@
           ],
           [
             "2026-12-17 15:55",
-            339.3
+            339.31
           ],
           [
             "2026-12-17 15:56",
-            339.3
+            339.29
           ],
           [
             "2026-12-17 15:57",
@@ -33518,11 +33502,11 @@
           ],
           [
             "2026-12-17 15:58",
-            339.12
+            339.13
           ],
           [
             "2026-12-17 15:59",
-            339.21
+            339.15
           ]
         ],
         "week": [
@@ -35084,7 +35068,7 @@
           ],
           [
             "2026-12-17 15:55",
-            339.21
+            339.15
           ]
         ],
         "month": [
@@ -35658,7 +35642,7 @@
           ],
           [
             "2026-12-17 15:30",
-            339.21
+            339.15
           ]
         ]
       }
@@ -40709,10 +40693,6 @@
         [
           "2026-12-16",
           432.29
-        ],
-        [
-          "2026-12-17",
-          468.28
         ]
       ],
       "intraday": {
@@ -48221,7 +48201,7 @@
         ],
         [
           "2025-09-23",
-          139.4
+          139.39
         ],
         [
           "2025-09-24",
@@ -49462,10 +49442,6 @@
         [
           "2026-12-16",
           156.54
-        ],
-        [
-          "2026-12-17",
-          165.48
         ]
       ],
       "intraday": {
@@ -50988,11 +50964,11 @@
           ],
           [
             "2026-12-17 15:49",
-            164.63
+            164.62
           ],
           [
             "2026-12-17 15:50",
-            164.42
+            164.43
           ],
           [
             "2026-12-17 15:51",
@@ -51000,7 +50976,7 @@
           ],
           [
             "2026-12-17 15:52",
-            164.39
+            164.38
           ],
           [
             "2026-12-17 15:53",
@@ -51024,7 +51000,7 @@
           ],
           [
             "2026-12-17 15:58",
-            165.38
+            165.4
           ],
           [
             "2026-12-17 15:59",
@@ -52582,7 +52558,7 @@
           ],
           [
             "2026-12-17 15:45",
-            164.63
+            164.62
           ],
           [
             "2026-12-17 15:50",
@@ -53174,7 +53150,7 @@
       "name": "Vanguard Information Technology",
       "category": "Technology",
       "is_etf": true,
-      "price": 107.1,
+      "price": 107.09,
       "drawdown": -0.1829940303076687,
       "thesis": "Vanguard Information Technology is down 18% from its 52-week high but is still in a long-term uptrend (3y +79%, 5y +109%) \u2014 a pullback on a quality Technology fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
       "stats": [
@@ -58215,10 +58191,6 @@
         [
           "2026-12-16",
           101.71
-        ],
-        [
-          "2026-12-17",
-          107.1
         ]
       ],
       "intraday": {
@@ -59745,7 +59717,7 @@
           ],
           [
             "2026-12-17 15:50",
-            106.46
+            106.47
           ],
           [
             "2026-12-17 15:51",
@@ -59761,7 +59733,7 @@
           ],
           [
             "2026-12-17 15:54",
-            106.64
+            106.63
           ],
           [
             "2026-12-17 15:55",
@@ -61339,7 +61311,7 @@
           ],
           [
             "2026-12-17 15:50",
-            106.64
+            106.63
           ],
           [
             "2026-12-17 15:55",
@@ -66968,10 +66940,6 @@
         [
           "2026-12-16",
           57.19
-        ],
-        [
-          "2026-12-17",
-          58.69
         ]
       ],
       "intraday": {
@@ -68494,7 +68462,7 @@
           ],
           [
             "2026-12-17 15:49",
-            58.65
+            58.64
           ],
           [
             "2026-12-17 15:50",
@@ -68518,7 +68486,7 @@
           ],
           [
             "2026-12-17 15:55",
-            58.58
+            58.59
           ],
           [
             "2026-12-17 15:56",
@@ -68534,7 +68502,7 @@
           ],
           [
             "2026-12-17 15:59",
-            58.7
+            58.71
           ]
         ],
         "week": [
@@ -70088,7 +70056,7 @@
           ],
           [
             "2026-12-17 15:45",
-            58.65
+            58.64
           ],
           [
             "2026-12-17 15:50",
@@ -70096,7 +70064,7 @@
           ],
           [
             "2026-12-17 15:55",
-            58.7
+            58.71
           ]
         ],
         "month": [
@@ -70670,11 +70638,11 @@
           ],
           [
             "2026-12-17 15:30",
-            58.7
+            58.71
           ]
         ]
       }
     }
   ],
-  "price_as_of": "2026-12-17 21:03Z"
+  "price_as_of": "2026-12-18 01:19Z"
 }
