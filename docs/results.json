@@ -1567,7 +1567,7 @@
           ],
           [
             "2026-12-18 15:58",
-            222.54
+            222.49
           ],
           [
             "2026-12-18 15:59",
@@ -3483,7 +3483,7 @@
           ],
           [
             "2026-12-08 15:30",
-            251.99
+            252.0
           ],
           [
             "2026-12-09 09:30",
@@ -6308,7 +6308,7 @@
         ],
         [
           "2024-07-11",
-          284.42
+          284.41
         ],
         [
           "2024-07-12",
@@ -8926,6 +8926,12 @@
       ],
       "news": [
         {
+          "title": "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot",
+          "publisher": "MarketBeat",
+          "date": "2026-12-19",
+          "link": "https://www.marketbeat.com/articles/accenture-stock-slides-after-earnings-but-cash-flow-remains-a-bright-spot/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        {
           "title": "Rising Cybersecurity spending: How much does Indian IT benefit?",
           "publisher": "Investing.com",
           "date": "2026-12-19",
@@ -8966,12 +8972,6 @@
           "publisher": "MT Newswires",
           "date": "2026-12-18",
           "link": "https://finance.yahoo.com/technology/ai/articles/accenture-apos-ai-cybersecurity-spending-161504431.html"
-        },
-        {
-          "title": "Accenture Posts Solid Fiscal Q1 Results, Reiterates Fiscal 2027 Outlook Ex-FX, RBC Says",
-          "publisher": "MT Newswires",
-          "date": "2026-12-18",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-posts-solid-fiscal-q1-155203628.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>90.7% / 9.3%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 590M shares = <b>$292.26/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$331</td><td>$279</td><td>$242</td></tr><tr><td>growth 6.9%</td><td>$346</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$355</td><td>$300</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -11165,7 +11165,7 @@
           ],
           [
             "2026-12-15 15:45",
-            307.45
+            307.54
           ],
           [
             "2026-12-15 15:50",
@@ -14523,7 +14523,7 @@
         ],
         [
           "2023-10-06",
-          201.85
+          201.86
         ],
         [
           "2023-10-09",
@@ -17899,6 +17899,12 @@
       ],
       "news": [
         {
+          "title": "Caterpillar or Eaton? Here's Where I'd Invest $10,000 Today",
+          "publisher": "Motley Fool",
+          "date": "2026-12-19",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/19/caterpillar-or-eaton-here-s-where-i-d-invest-usd10-000-today/"
+        },
+        {
           "title": "Eaton Stock Jumps As Chip Stocks Rally",
           "publisher": "Trefis",
           "date": "2026-12-18",
@@ -17939,12 +17945,6 @@
           "publisher": "Zacks",
           "date": "2026-12-16",
           "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-etn-exceeds-market-returns-214503946.html"
-        },
-        {
-          "title": "Can ETN Stock Rally 40% After This Dip?",
-          "publisher": "Trefis",
-          "date": "2026-12-16",
-          "link": "https://www.trefis.com/stock/etn/articles/635200/can-etn-stock-rally-40-after-this-dip/2026-12-16"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.165</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.1% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.5% / 7.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.095</td><td>$3.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.199</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.313</td><td>$2.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.438</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.575</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$60.2B</b> \u2192\n   PV <b>$38.2B</b></p>\n<p>Enterprise value <b>$52.8B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$42.9B</b><br>\n   \u00f7 388M shares = <b>$110.46/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$126</td><td>$105</td><td>$88</td></tr><tr><td>growth 8.0%</td><td>$133</td><td><b>$110</b></td><td>$93</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -18796,7 +18796,7 @@
           ],
           [
             "2026-12-18 13:00",
-            152.54
+            152.53
           ],
           [
             "2026-12-18 13:01",
@@ -19846,7 +19846,7 @@
           ],
           [
             "2026-12-15 09:55",
-            149.34
+            149.29
           ],
           [
             "2026-12-15 10:00",
@@ -20758,7 +20758,7 @@
           ],
           [
             "2026-12-17 15:55",
-            148.28
+            148.27
           ],
           [
             "2026-12-18 09:30",
@@ -21252,7 +21252,7 @@
           ],
           [
             "2026-11-30 15:30",
-            149.81
+            149.82
           ],
           [
             "2026-12-01 09:30",
@@ -21420,7 +21420,7 @@
           ],
           [
             "2026-12-08 15:30",
-            151.29
+            151.31
           ],
           [
             "2026-12-09 09:30",
@@ -21616,7 +21616,7 @@
           ],
           [
             "2026-12-17 15:30",
-            148.28
+            148.27
           ],
           [
             "2026-12-18 09:30",
@@ -24229,7 +24229,7 @@
         ],
         [
           "2024-07-05",
-          153.88
+          153.89
         ],
         [
           "2024-07-08",
@@ -26857,6 +26857,12 @@
       ],
       "news": [
         {
+          "title": "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
+          "publisher": "TIKR",
+          "date": "2026-12-19",
+          "link": "https://www.tikr.com/blog/a-2-8-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261219-3cr6pvr8"
+        },
+        {
           "title": "What Could Lift Airbnb Stock?",
           "publisher": "Trefis",
           "date": "2026-12-18",
@@ -26897,12 +26903,6 @@
           "publisher": " TheStreet",
           "date": "2026-12-15",
           "link": "https://cdn.jwplayer.com/previews/p8dmTibG"
-        },
-        {
-          "title": "Chewy vs. Booking: Here's the Stock I'd Choose",
-          "publisher": "Motley Fool",
-          "date": "2026-12-14",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/14/chewy-vs-booking-here-s-the-stock-i-d-choose/"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$7.4B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.138</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>6.6%</td></tr>\n<tr><td>Weights (E/D)</td><td>85.5% / 14.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$8.0B</td><td>1.095</td><td>$7.3B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$8.6B</td><td>1.199</td><td>$7.2B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$9.0B</td><td>1.313</td><td>$6.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$9.4B</td><td>1.438</td><td>$6.5B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$9.6B</td><td>1.574</td><td>$6.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$34.0B</b> \u00b7\n   terminal value <b>$140.7B</b> \u2192\n   PV <b>$89.4B</b></p>\n<p>Enterprise value <b>$123.3B</b> \u2212 debt $19.3B\n   + cash $17.2B = equity <b>$121.3B</b><br>\n   \u00f7 744M shares = <b>$163.04/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$182</td><td>$156</td><td>$136</td></tr><tr><td>growth 8.0%</td><td>$191</td><td><b>$163</b></td><td>$142</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -32267,7 +32267,7 @@
           ],
           [
             "2026-12-18 10:44",
-            332.62
+            332.61
           ],
           [
             "2026-12-18 10:45",
@@ -33379,7 +33379,7 @@
           ],
           [
             "2026-12-18 15:22",
-            334.74
+            334.73
           ],
           [
             "2026-12-18 15:23",
@@ -34057,7 +34057,7 @@
           ],
           [
             "2026-12-15 13:55",
-            340.53
+            340.54
           ],
           [
             "2026-12-15 14:00",
@@ -34777,7 +34777,7 @@
           ],
           [
             "2026-12-17 15:55",
-            339.14
+            339.15
           ],
           [
             "2026-12-18 09:30",
@@ -34837,7 +34837,7 @@
           ],
           [
             "2026-12-18 10:40",
-            332.62
+            332.61
           ],
           [
             "2026-12-18 10:45",
@@ -35131,7 +35131,7 @@
           ],
           [
             "2026-11-20 11:30",
-            323.35
+            323.37
           ],
           [
             "2026-11-20 12:30",
@@ -35231,7 +35231,7 @@
           ],
           [
             "2026-11-25 15:30",
-            327.48
+            327.43
           ],
           [
             "2026-11-27 09:30",
@@ -35303,7 +35303,7 @@
           ],
           [
             "2026-12-02 09:30",
-            333.44
+            333.43
           ],
           [
             "2026-12-02 10:30",
@@ -35635,7 +35635,7 @@
           ],
           [
             "2026-12-17 15:30",
-            339.14
+            339.15
           ],
           [
             "2026-12-18 09:30",
@@ -36905,7 +36905,7 @@
         ],
         [
           "2023-03-02",
-          119.21
+          119.22
         ],
         [
           "2023-03-03",
@@ -41616,7 +41616,7 @@
           ],
           [
             "2026-12-18 13:12",
-            467.5
+            467.45
           ],
           [
             "2026-12-18 13:13",
@@ -41744,7 +41744,7 @@
           ],
           [
             "2026-12-18 13:44",
-            468.51
+            468.54
           ],
           [
             "2026-12-18 13:45",
@@ -42434,7 +42434,7 @@
           ],
           [
             "2026-12-14 12:30",
-            421.42
+            421.44
           ],
           [
             "2026-12-14 12:35",
@@ -42454,7 +42454,7 @@
           ],
           [
             "2026-12-14 12:55",
-            420.03
+            420.02
           ],
           [
             "2026-12-14 13:00",
@@ -42470,7 +42470,7 @@
           ],
           [
             "2026-12-14 13:15",
-            420.4
+            420.39
           ],
           [
             "2026-12-14 13:20",
@@ -42486,11 +42486,11 @@
           ],
           [
             "2026-12-14 13:35",
-            423.61
+            423.6
           ],
           [
             "2026-12-14 13:40",
-            424.14
+            424.13
           ],
           [
             "2026-12-14 13:45",
@@ -42598,7 +42598,7 @@
           ],
           [
             "2026-12-14 15:55",
-            414.73
+            414.7
           ],
           [
             "2026-12-15 09:30",
@@ -43738,7 +43738,7 @@
           ],
           [
             "2026-12-18 13:40",
-            468.51
+            468.54
           ],
           [
             "2026-12-18 13:45",
@@ -44196,7 +44196,7 @@
           ],
           [
             "2026-12-08 15:30",
-            422.86
+            422.89
           ],
           [
             "2026-12-09 09:30",
@@ -44248,7 +44248,7 @@
           ],
           [
             "2026-12-10 14:30",
-            418.27
+            418.25
           ],
           [
             "2026-12-10 15:30",
@@ -44308,7 +44308,7 @@
           ],
           [
             "2026-12-14 15:30",
-            414.73
+            414.7
           ],
           [
             "2026-12-15 09:30",
@@ -48230,7 +48230,7 @@
         ],
         [
           "2025-09-23",
-          139.4
+          139.39
         ],
         [
           "2025-09-24",
@@ -50025,7 +50025,7 @@
           ],
           [
             "2026-12-18 11:45",
-            167.23
+            167.25
           ],
           [
             "2026-12-18 11:46",
@@ -51017,7 +51017,7 @@
           ],
           [
             "2026-12-18 15:53",
-            167.85
+            167.86
           ],
           [
             "2026-12-18 15:54",
@@ -54811,7 +54811,7 @@
         ],
         [
           "2023-07-24",
-          55.01
+          55.0
         ],
         [
           "2023-07-25",
@@ -60456,7 +60456,7 @@
           ],
           [
             "2026-12-16 10:05",
-            101.11
+            101.12
           ],
           [
             "2026-12-16 10:10",
@@ -60676,7 +60676,7 @@
           ],
           [
             "2026-12-16 14:40",
-            101.56
+            101.55
           ],
           [
             "2026-12-16 14:45",
@@ -67319,7 +67319,7 @@
           ],
           [
             "2026-12-18 10:50",
-            59.78
+            59.79
           ],
           [
             "2026-12-18 10:51",
@@ -68003,7 +68003,7 @@
           ],
           [
             "2026-12-18 13:41",
-            59.91
+            59.9
           ],
           [
             "2026-12-18 13:42",
@@ -70697,5 +70697,5 @@
       }
     }
   ],
-  "price_as_of": "2026-12-19 10:35Z"
+  "price_as_of": "2026-12-19 15:46Z"
 }
