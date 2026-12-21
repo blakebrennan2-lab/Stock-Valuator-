@@ -453,3 +453,6 @@ run_date,rank,symbol,name,price,intrinsic,margin_of_safety,confidence,n_models
 2026-12-20,1,ACN,Accenture plc,222.15,263.35,15.6%,medium,2
 2026-12-20,2,ETN,Eaton Corporation plc,335.34,354.15,5.3%,low,1
 2026-12-20,3,BKNG,Booking Holdings Inc.,153.22,198.33,22.7%,medium,2
+2026-12-21,1,ETN,Eaton Corporation plc,337.04,355.33,5.1%,low,1
+2026-12-21,2,ACN,Accenture plc,218.71,265.21,17.5%,medium,2
+2026-12-21,3,BMY,Bristol-Myers Squibb Company,55.75,79.61,30.0%,high,3
