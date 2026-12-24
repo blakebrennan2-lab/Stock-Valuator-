@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "count": 3,
   "picks": [
     {
       "ticker": "ACN",
       "name": "Accenture plc",
-      "price": 223.2,
-      "intrinsic": 264.6948277019958,
-      "upside": 0.15677425039026166,
+      "price": 225.76,
+      "intrinsic": 266.41826935693865,
+      "upside": 0.15261066538370915,
       "confidence": "medium",
-      "range_low": 237.13133394,
+      "range_low": 240.57821724988563,
       "range_high": 292.25832146399165,
       "intraday": {
         "day": [
@@ -387,11 +387,11 @@
           ],
           [
             "2026-12-24 11:04",
-            223.35
+            223.38
           ],
           [
             "2026-12-24 11:05",
-            223.46
+            223.4
           ],
           [
             "2026-12-24 11:06",
@@ -403,7 +403,7 @@
           ],
           [
             "2026-12-24 11:08",
-            223.59
+            223.55
           ],
           [
             "2026-12-24 11:09",
@@ -435,11 +435,363 @@
           ],
           [
             "2026-12-24 11:16",
-            223.21
+            223.14
           ],
           [
             "2026-12-24 11:17",
-            223.2
+            223.29
+          ],
+          [
+            "2026-12-24 11:18",
+            223.45
+          ],
+          [
+            "2026-12-24 11:19",
+            223.7
+          ],
+          [
+            "2026-12-24 11:20",
+            223.84
+          ],
+          [
+            "2026-12-24 11:21",
+            223.82
+          ],
+          [
+            "2026-12-24 11:22",
+            223.84
+          ],
+          [
+            "2026-12-24 11:23",
+            223.83
+          ],
+          [
+            "2026-12-24 11:24",
+            224.1
+          ],
+          [
+            "2026-12-24 11:25",
+            224.07
+          ],
+          [
+            "2026-12-24 11:26",
+            224.16
+          ],
+          [
+            "2026-12-24 11:27",
+            223.82
+          ],
+          [
+            "2026-12-24 11:28",
+            223.94
+          ],
+          [
+            "2026-12-24 11:29",
+            223.69
+          ],
+          [
+            "2026-12-24 11:30",
+            223.55
+          ],
+          [
+            "2026-12-24 11:31",
+            223.5
+          ],
+          [
+            "2026-12-24 11:32",
+            223.57
+          ],
+          [
+            "2026-12-24 11:33",
+            223.58
+          ],
+          [
+            "2026-12-24 11:34",
+            223.36
+          ],
+          [
+            "2026-12-24 11:35",
+            223.43
+          ],
+          [
+            "2026-12-24 11:36",
+            223.38
+          ],
+          [
+            "2026-12-24 11:37",
+            223.55
+          ],
+          [
+            "2026-12-24 11:38",
+            223.56
+          ],
+          [
+            "2026-12-24 11:39",
+            223.56
+          ],
+          [
+            "2026-12-24 11:40",
+            223.61
+          ],
+          [
+            "2026-12-24 11:41",
+            223.56
+          ],
+          [
+            "2026-12-24 11:42",
+            223.62
+          ],
+          [
+            "2026-12-24 11:43",
+            223.65
+          ],
+          [
+            "2026-12-24 11:44",
+            223.57
+          ],
+          [
+            "2026-12-24 11:45",
+            223.45
+          ],
+          [
+            "2026-12-24 11:46",
+            223.53
+          ],
+          [
+            "2026-12-24 11:47",
+            223.84
+          ],
+          [
+            "2026-12-24 11:48",
+            223.93
+          ],
+          [
+            "2026-12-24 11:49",
+            224.01
+          ],
+          [
+            "2026-12-24 11:50",
+            224.01
+          ],
+          [
+            "2026-12-24 11:51",
+            224.0
+          ],
+          [
+            "2026-12-24 11:52",
+            223.98
+          ],
+          [
+            "2026-12-24 11:53",
+            224.02
+          ],
+          [
+            "2026-12-24 11:54",
+            224.08
+          ],
+          [
+            "2026-12-24 11:55",
+            224.15
+          ],
+          [
+            "2026-12-24 11:56",
+            224.15
+          ],
+          [
+            "2026-12-24 11:57",
+            224.19
+          ],
+          [
+            "2026-12-24 11:58",
+            224.21
+          ],
+          [
+            "2026-12-24 11:59",
+            224.24
+          ],
+          [
+            "2026-12-24 12:00",
+            224.1
+          ],
+          [
+            "2026-12-24 12:01",
+            224.12
+          ],
+          [
+            "2026-12-24 12:02",
+            224.22
+          ],
+          [
+            "2026-12-24 12:03",
+            224.26
+          ],
+          [
+            "2026-12-24 12:04",
+            224.29
+          ],
+          [
+            "2026-12-24 12:05",
+            224.26
+          ],
+          [
+            "2026-12-24 12:06",
+            224.24
+          ],
+          [
+            "2026-12-24 12:07",
+            224.42
+          ],
+          [
+            "2026-12-24 12:08",
+            224.29
+          ],
+          [
+            "2026-12-24 12:09",
+            224.29
+          ],
+          [
+            "2026-12-24 12:10",
+            224.52
+          ],
+          [
+            "2026-12-24 12:11",
+            224.65
+          ],
+          [
+            "2026-12-24 12:12",
+            224.64
+          ],
+          [
+            "2026-12-24 12:13",
+            224.72
+          ],
+          [
+            "2026-12-24 12:14",
+            224.75
+          ],
+          [
+            "2026-12-24 12:15",
+            224.75
+          ],
+          [
+            "2026-12-24 12:16",
+            224.96
+          ],
+          [
+            "2026-12-24 12:17",
+            224.85
+          ],
+          [
+            "2026-12-24 12:18",
+            224.77
+          ],
+          [
+            "2026-12-24 12:19",
+            224.72
+          ],
+          [
+            "2026-12-24 12:20",
+            224.54
+          ],
+          [
+            "2026-12-24 12:21",
+            224.74
+          ],
+          [
+            "2026-12-24 12:22",
+            224.63
+          ],
+          [
+            "2026-12-24 12:23",
+            224.45
+          ],
+          [
+            "2026-12-24 12:24",
+            224.55
+          ],
+          [
+            "2026-12-24 12:25",
+            224.49
+          ],
+          [
+            "2026-12-24 12:26",
+            224.63
+          ],
+          [
+            "2026-12-24 12:27",
+            224.57
+          ],
+          [
+            "2026-12-24 12:28",
+            224.79
+          ],
+          [
+            "2026-12-24 12:29",
+            224.6
+          ],
+          [
+            "2026-12-24 12:30",
+            224.54
+          ],
+          [
+            "2026-12-24 12:31",
+            224.32
+          ],
+          [
+            "2026-12-24 12:32",
+            224.52
+          ],
+          [
+            "2026-12-24 12:33",
+            224.58
+          ],
+          [
+            "2026-12-24 12:34",
+            224.59
+          ],
+          [
+            "2026-12-24 12:35",
+            224.7
+          ],
+          [
+            "2026-12-24 12:36",
+            224.77
+          ],
+          [
+            "2026-12-24 12:37",
+            225.03
+          ],
+          [
+            "2026-12-24 12:38",
+            224.88
+          ],
+          [
+            "2026-12-24 12:39",
+            224.98
+          ],
+          [
+            "2026-12-24 12:40",
+            225.08
+          ],
+          [
+            "2026-12-24 12:41",
+            224.98
+          ],
+          [
+            "2026-12-24 12:42",
+            224.72
+          ],
+          [
+            "2026-12-24 12:43",
+            224.51
+          ],
+          [
+            "2026-12-24 12:44",
+            224.46
+          ],
+          [
+            "2026-12-24 12:45",
+            224.72
           ]
         ],
         "week": [
@@ -1765,7 +2117,7 @@
           ],
           [
             "2026-12-24 11:00",
-            223.35
+            223.38
           ],
           [
             "2026-12-24 11:05",
@@ -1777,34 +2129,82 @@
           ],
           [
             "2026-12-24 11:15",
-            223.2
+            223.7
+          ],
+          [
+            "2026-12-24 11:20",
+            224.1
+          ],
+          [
+            "2026-12-24 11:25",
+            223.69
+          ],
+          [
+            "2026-12-24 11:30",
+            223.36
+          ],
+          [
+            "2026-12-24 11:35",
+            223.56
+          ],
+          [
+            "2026-12-24 11:40",
+            223.57
+          ],
+          [
+            "2026-12-24 11:45",
+            224.01
+          ],
+          [
+            "2026-12-24 11:50",
+            224.08
+          ],
+          [
+            "2026-12-24 11:55",
+            224.24
+          ],
+          [
+            "2026-12-24 12:00",
+            224.29
+          ],
+          [
+            "2026-12-24 12:05",
+            224.29
+          ],
+          [
+            "2026-12-24 12:10",
+            224.75
+          ],
+          [
+            "2026-12-24 12:15",
+            224.72
+          ],
+          [
+            "2026-12-24 12:20",
+            224.55
+          ],
+          [
+            "2026-12-24 12:25",
+            224.6
+          ],
+          [
+            "2026-12-24 12:30",
+            224.59
+          ],
+          [
+            "2026-12-24 12:35",
+            224.98
+          ],
+          [
+            "2026-12-24 12:40",
+            224.46
+          ],
+          [
+            "2026-12-24 12:45",
+            224.72
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            233.0
-          ],
-          [
-            "2026-11-24 11:30",
-            233.44
-          ],
-          [
-            "2026-11-24 12:30",
-            232.95
-          ],
-          [
-            "2026-11-24 13:30",
-            233.05
-          ],
-          [
-            "2026-11-24 14:30",
-            233.08
-          ],
-          [
-            "2026-11-24 15:30",
-            232.41
-          ],
           [
             "2026-11-25 09:30",
             239.45
@@ -2355,11 +2755,19 @@
           ],
           [
             "2026-12-24 10:30",
-            223.2
+            223.69
+          ],
+          [
+            "2026-12-24 11:30",
+            224.6
+          ],
+          [
+            "2026-12-24 12:30",
+            224.72
           ]
         ]
       },
-      "thesis": "ACN is down 23% from its 52-week high while earnings grew 7%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($224.79 vs $264.69, medium confidence). Valued with DCF and DDM and Comps.",
+      "thesis": "ACN is down 22% from its 52-week high while earnings grew 7%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($225.76 vs $266.42, medium confidence). Valued with DCF and DDM and Comps.",
       "methods": [
         {
           "key": "DCF",
@@ -2383,11 +2791,11 @@
       "reconciliation": {
         "values": {
           "DCF": 292.25832146399165,
-          "Comps": 237.13133394
+          "Comps": 240.57821724988563
         },
-        "spread": 0.23247449676110762,
+        "spread": 0.21481622403256292,
         "confidence": "medium",
-        "sentence": "The methods land between $237.13 and $292.26 (a 23% spread). They broadly agree on direction but differ on magnitude \u2014 medium confidence."
+        "sentence": "The methods land between $240.58 and $292.26 (a 21% spread). They broadly agree on direction but differ on magnitude \u2014 medium confidence."
       },
       "history": [
         [
@@ -4628,7 +5036,7 @@
         ],
         [
           "2024-03-19",
-          357.89
+          357.9
         ],
         [
           "2024-03-20",
@@ -7408,7 +7816,7 @@
         ],
         [
           "2026-12-24",
-          223.2
+          225.76
         ]
       ],
       "stats": [
@@ -7430,11 +7838,11 @@
         },
         {
           "label": "Market cap",
-          "value": "$132.6B"
+          "value": "$133.2B"
         },
         {
           "label": "P/E",
-          "value": "16.6  (peers 17.5)"
+          "value": "16.6  (peers 17.7)"
         },
         {
           "label": "Cash vs debt",
@@ -7516,7 +7924,7 @@
         {
           "label": "Street target",
           "value": "$244.76 (range $205.00\u2013$300.00)",
-          "src": "mean analyst target \u2014 our fair value: $264.69"
+          "src": "mean analyst target \u2014 our fair value: $266.42"
         },
         {
           "label": "Forward EPS (est.)",
@@ -7537,7 +7945,7 @@
         "Reinvestment: capex 1% of revenue (FY2026)"
       ],
       "change_mind": [
-        "Price recovers above fair value (~$264.69) \u2014 the discount that makes it a buy is gone",
+        "Price recovers above fair value (~$266.42) \u2014 the discount that makes it a buy is gone",
         "Net margin (11%) deteriorates toward the 5% quality floor",
         "Revenue growth (now +6% YoY) turns negative",
         "Free cash flow (now $11.6B) turns negative",
@@ -7551,12 +7959,12 @@
         "Industry structure and disruption risk"
       ],
       "why": [
-        "15% below intrinsic value ($224.79 vs $264.69)",
-        "medium confidence across 2 models \u2014 DCF $292.26, Comps $237.13",
+        "15% below intrinsic value ($225.76 vs $266.42)",
+        "medium confidence across 2 models \u2014 DCF $292.26, Comps $240.58",
         "Free cash flow grew +9%/yr over 4y",
         "Net margin 11% on $74.2B revenue",
         "Net debt $565.5M (0.0x EBITDA)",
-        "P/E 16.6 vs peer median 17.5"
+        "P/E 16.6 vs peer median 17.7"
       ],
       "risks": [
         "Recession sensitivity moderate [heuristic]",
@@ -7564,13 +7972,13 @@
       ],
       "profile": [
         "\u2713 not excluded: Information Technology",
-        "\u2713 long-term uptrend: 3y -32%, 5y -31%",
+        "\u2713 long-term uptrend: 3y -32%, 5y -30%",
         "\u2713 earnings intact: net income +7%/yr over 4y",
         "\u2713 healthy margins: 11% net margin",
         "\u2713 durable revenue: growth vol 3%",
-        "\u2713 recent pullback: down 23% from 52wk high",
+        "\u2713 recent pullback: down 22% from 52wk high",
         "\u2713 at/below fair value: MoS 15%",
-        "\u2713 \u2192 multiple compression: price down 23% while earnings grew +7%/yr (sentiment, not deterioration)"
+        "\u2713 \u2192 multiple compression: price down 22% while earnings grew +7%/yr (sentiment, not deterioration)"
       ],
       "news": [
         {
@@ -7622,19 +8030,19 @@
           "link": "https://247wallst.com/investing/2026/12/22/tuesdays-biggest-dividend-stock-calls-from-wall-street-accenture-johnson-johnson-verizon-and-more/"
         }
       ],
-      "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>90.8% / 9.2%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 590M shares = <b>$292.26/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$331</td><td>$279</td><td>$242</td></tr><tr><td>growth 6.9%</td><td>$346</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$355</td><td>$300</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
+      "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>90.9% / 9.1%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 590M shares = <b>$292.26/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$331</td><td>$279</td><td>$242</td></tr><tr><td>growth 6.9%</td><td>$346</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$355</td><td>$300</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
       "ddm_html": "\n<h4>DDM \u2014 dividend discount</h4>\n<p>Latest dividend <b>$4.9700</b> \u00b7 growth <b>5.4%</b>\n   \u00b7 discount rate <b>9.4%</b></p>\n<table><tr><th>Yr</th><th>Dividend</th><th>Disc</th><th>PV</th></tr><tr><td>Y1</td><td>$5.2374</td><td>1.094</td><td>$4.7881</td></tr><tr><td>Y2</td><td>$5.5193</td><td>1.197</td><td>$4.6128</td></tr><tr><td>Y3</td><td>$5.8163</td><td>1.309</td><td>$4.4440</td></tr><tr><td>Y4</td><td>$6.1293</td><td>1.432</td><td>$4.2813</td></tr><tr><td>Y5</td><td>$6.4591</td><td>1.566</td><td>$4.1246</td></tr></table>\n<p>Stage-1 PV <b>$22.25</b> \u00b7 terminal value\n   <b>$96.16</b> \u2192 PV <b>$61.40</b></p>\n<p>Two-stage value <b>$83.66/share</b>\n   (single-stage Gordon ref: $73.99)</p>\n",
-      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (2): <b>CTSH, IBM</b><br>\n   Basis: same industry & size \u2014 IT Consulting & Other Services</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ACN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.6x</b></td><td><b>10.3x</b></td><td><b>4.4x</b></td></tr><tr><td>CTSH<div class='peernm'>Cognizant Technology Solutions Corporation</div></td><td>11.1x</td><td>6.7x</td><td>1.8x</td></tr><tr><td>IBM<div class='peernm'>International Business Machines Corporation</div></td><td>23.8x</td><td>19.4x</td><td>7.4x</td></tr></table>\n<p>Median P/E: 17.5x \u2192 <b>$237.13</b><br>\n   Median EV/EBITDA: 13.0x \u2192 <b>$284.15</b><br>\n   Median P/B: 4.6x \u2192 <b>$236.28</b></p>\n<p>Implied by method: P/E $237 \u00b7 EV/EBITDA $284 \u00b7 P/B $236<br>\n   Reconciled (median): <b>$237.13/share</b></p>\n"
+      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (2): <b>CTSH, IBM</b><br>\n   Basis: same industry & size \u2014 IT Consulting & Other Services</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ACN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.6x</b></td><td><b>10.4x</b></td><td><b>4.4x</b></td></tr><tr><td>CTSH<div class='peernm'>Cognizant Technology Solutions Corporation</div></td><td>11.1x</td><td>6.6x</td><td>1.8x</td></tr><tr><td>IBM<div class='peernm'>International Business Machines Corporation</div></td><td>24.3x</td><td>19.3x</td><td>7.6x</td></tr></table>\n<p>Median P/E: 17.7x \u2192 <b>$239.63</b><br>\n   Median EV/EBITDA: 13.0x \u2192 <b>$283.36</b><br>\n   Median P/B: 4.7x \u2192 <b>$240.58</b></p>\n<p>Implied by method: P/E $240 \u00b7 EV/EBITDA $283 \u00b7 P/B $241<br>\n   Reconciled (median): <b>$240.58/share</b></p>\n"
     },
     {
       "ticker": "ETN",
       "name": "Eaton Corporation plc",
-      "price": 336.38,
-      "intrinsic": 354.5934964,
-      "upside": 0.051364426313791504,
+      "price": 335.28,
+      "intrinsic": 358.00821154999994,
+      "upside": 0.06348516826359363,
       "confidence": "low",
-      "range_low": 354.5934964,
-      "range_high": 354.5934964,
+      "range_low": 358.00821154999994,
+      "range_high": 358.00821154999994,
       "intraday": {
         "day": [
           [
@@ -8007,7 +8415,7 @@
           ],
           [
             "2026-12-24 11:02",
-            336.24
+            336.36
           ],
           [
             "2026-12-24 11:03",
@@ -8027,7 +8435,7 @@
           ],
           [
             "2026-12-24 11:07",
-            336.22
+            336.27
           ],
           [
             "2026-12-24 11:08",
@@ -8035,7 +8443,7 @@
           ],
           [
             "2026-12-24 11:09",
-            336.36
+            336.37
           ],
           [
             "2026-12-24 11:10",
@@ -8051,7 +8459,7 @@
           ],
           [
             "2026-12-24 11:13",
-            336.39
+            336.34
           ],
           [
             "2026-12-24 11:14",
@@ -8059,7 +8467,7 @@
           ],
           [
             "2026-12-24 11:15",
-            336.23
+            336.33
           ],
           [
             "2026-12-24 11:16",
@@ -8067,7 +8475,359 @@
           ],
           [
             "2026-12-24 11:17",
+            336.35
+          ],
+          [
+            "2026-12-24 11:18",
+            336.36
+          ],
+          [
+            "2026-12-24 11:19",
+            336.45
+          ],
+          [
+            "2026-12-24 11:20",
+            336.22
+          ],
+          [
+            "2026-12-24 11:21",
+            336.34
+          ],
+          [
+            "2026-12-24 11:22",
+            336.51
+          ],
+          [
+            "2026-12-24 11:23",
+            336.61
+          ],
+          [
+            "2026-12-24 11:24",
+            336.64
+          ],
+          [
+            "2026-12-24 11:25",
+            336.46
+          ],
+          [
+            "2026-12-24 11:26",
+            336.37
+          ],
+          [
+            "2026-12-24 11:27",
+            336.5
+          ],
+          [
+            "2026-12-24 11:28",
+            336.58
+          ],
+          [
+            "2026-12-24 11:29",
+            336.42
+          ],
+          [
+            "2026-12-24 11:30",
+            336.52
+          ],
+          [
+            "2026-12-24 11:31",
+            336.68
+          ],
+          [
+            "2026-12-24 11:32",
+            336.74
+          ],
+          [
+            "2026-12-24 11:33",
+            336.6
+          ],
+          [
+            "2026-12-24 11:34",
+            336.49
+          ],
+          [
+            "2026-12-24 11:35",
+            336.26
+          ],
+          [
+            "2026-12-24 11:36",
+            336.29
+          ],
+          [
+            "2026-12-24 11:37",
+            336.27
+          ],
+          [
+            "2026-12-24 11:38",
+            336.12
+          ],
+          [
+            "2026-12-24 11:39",
+            336.07
+          ],
+          [
+            "2026-12-24 11:40",
+            335.99
+          ],
+          [
+            "2026-12-24 11:41",
+            336.02
+          ],
+          [
+            "2026-12-24 11:42",
+            336.01
+          ],
+          [
+            "2026-12-24 11:43",
+            336.17
+          ],
+          [
+            "2026-12-24 11:44",
+            336.11
+          ],
+          [
+            "2026-12-24 11:45",
+            336.01
+          ],
+          [
+            "2026-12-24 11:46",
+            336.04
+          ],
+          [
+            "2026-12-24 11:47",
+            336.02
+          ],
+          [
+            "2026-12-24 11:48",
+            336.11
+          ],
+          [
+            "2026-12-24 11:49",
+            336.14
+          ],
+          [
+            "2026-12-24 11:50",
+            336.13
+          ],
+          [
+            "2026-12-24 11:51",
+            336.11
+          ],
+          [
+            "2026-12-24 11:52",
+            336.23
+          ],
+          [
+            "2026-12-24 11:53",
+            336.13
+          ],
+          [
+            "2026-12-24 11:54",
+            336.16
+          ],
+          [
+            "2026-12-24 11:55",
+            336.12
+          ],
+          [
+            "2026-12-24 11:56",
+            336.27
+          ],
+          [
+            "2026-12-24 11:57",
+            336.33
+          ],
+          [
+            "2026-12-24 11:58",
+            336.35
+          ],
+          [
+            "2026-12-24 11:59",
+            336.39
+          ],
+          [
+            "2026-12-24 12:00",
+            336.52
+          ],
+          [
+            "2026-12-24 12:01",
+            336.34
+          ],
+          [
+            "2026-12-24 12:02",
+            336.48
+          ],
+          [
+            "2026-12-24 12:03",
+            336.63
+          ],
+          [
+            "2026-12-24 12:04",
+            336.62
+          ],
+          [
+            "2026-12-24 12:05",
+            336.54
+          ],
+          [
+            "2026-12-24 12:06",
+            336.54
+          ],
+          [
+            "2026-12-24 12:07",
+            336.5
+          ],
+          [
+            "2026-12-24 12:08",
+            336.51
+          ],
+          [
+            "2026-12-24 12:09",
+            336.64
+          ],
+          [
+            "2026-12-24 12:10",
+            336.58
+          ],
+          [
+            "2026-12-24 12:11",
+            336.66
+          ],
+          [
+            "2026-12-24 12:12",
+            336.52
+          ],
+          [
+            "2026-12-24 12:13",
+            336.45
+          ],
+          [
+            "2026-12-24 12:14",
+            336.59
+          ],
+          [
+            "2026-12-24 12:15",
+            336.61
+          ],
+          [
+            "2026-12-24 12:16",
+            336.6
+          ],
+          [
+            "2026-12-24 12:17",
+            336.62
+          ],
+          [
+            "2026-12-24 12:18",
+            336.39
+          ],
+          [
+            "2026-12-24 12:19",
+            336.36
+          ],
+          [
+            "2026-12-24 12:20",
+            336.61
+          ],
+          [
+            "2026-12-24 12:21",
+            336.52
+          ],
+          [
+            "2026-12-24 12:22",
+            336.49
+          ],
+          [
+            "2026-12-24 12:23",
+            336.54
+          ],
+          [
+            "2026-12-24 12:24",
+            336.64
+          ],
+          [
+            "2026-12-24 12:25",
+            336.62
+          ],
+          [
+            "2026-12-24 12:26",
+            336.7
+          ],
+          [
+            "2026-12-24 12:27",
+            336.75
+          ],
+          [
+            "2026-12-24 12:28",
+            336.62
+          ],
+          [
+            "2026-12-24 12:29",
+            336.78
+          ],
+          [
+            "2026-12-24 12:30",
+            336.59
+          ],
+          [
+            "2026-12-24 12:31",
             336.38
+          ],
+          [
+            "2026-12-24 12:32",
+            336.57
+          ],
+          [
+            "2026-12-24 12:33",
+            336.52
+          ],
+          [
+            "2026-12-24 12:34",
+            336.47
+          ],
+          [
+            "2026-12-24 12:35",
+            336.54
+          ],
+          [
+            "2026-12-24 12:36",
+            336.51
+          ],
+          [
+            "2026-12-24 12:37",
+            336.61
+          ],
+          [
+            "2026-12-24 12:38",
+            336.39
+          ],
+          [
+            "2026-12-24 12:39",
+            336.4
+          ],
+          [
+            "2026-12-24 12:40",
+            336.22
+          ],
+          [
+            "2026-12-24 12:41",
+            335.89
+          ],
+          [
+            "2026-12-24 12:42",
+            335.75
+          ],
+          [
+            "2026-12-24 12:43",
+            335.67
+          ],
+          [
+            "2026-12-24 12:44",
+            335.73
+          ],
+          [
+            "2026-12-24 12:45",
+            335.61
           ]
         ],
         "week": [
@@ -9397,7 +10157,7 @@
           ],
           [
             "2026-12-24 11:05",
-            336.36
+            336.37
           ],
           [
             "2026-12-24 11:10",
@@ -9405,34 +10165,82 @@
           ],
           [
             "2026-12-24 11:15",
-            336.38
+            336.45
+          ],
+          [
+            "2026-12-24 11:20",
+            336.64
+          ],
+          [
+            "2026-12-24 11:25",
+            336.42
+          ],
+          [
+            "2026-12-24 11:30",
+            336.49
+          ],
+          [
+            "2026-12-24 11:35",
+            336.07
+          ],
+          [
+            "2026-12-24 11:40",
+            336.11
+          ],
+          [
+            "2026-12-24 11:45",
+            336.14
+          ],
+          [
+            "2026-12-24 11:50",
+            336.16
+          ],
+          [
+            "2026-12-24 11:55",
+            336.39
+          ],
+          [
+            "2026-12-24 12:00",
+            336.62
+          ],
+          [
+            "2026-12-24 12:05",
+            336.64
+          ],
+          [
+            "2026-12-24 12:10",
+            336.59
+          ],
+          [
+            "2026-12-24 12:15",
+            336.36
+          ],
+          [
+            "2026-12-24 12:20",
+            336.64
+          ],
+          [
+            "2026-12-24 12:25",
+            336.78
+          ],
+          [
+            "2026-12-24 12:30",
+            336.47
+          ],
+          [
+            "2026-12-24 12:35",
+            336.4
+          ],
+          [
+            "2026-12-24 12:40",
+            335.73
+          ],
+          [
+            "2026-12-24 12:45",
+            335.61
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            319.22
-          ],
-          [
-            "2026-11-24 11:30",
-            320.46
-          ],
-          [
-            "2026-11-24 12:30",
-            321.97
-          ],
-          [
-            "2026-11-24 13:30",
-            320.66
-          ],
-          [
-            "2026-11-24 14:30",
-            318.69
-          ],
-          [
-            "2026-11-24 15:30",
-            319.23
-          ],
           [
             "2026-11-25 09:30",
             303.76
@@ -9983,11 +10791,19 @@
           ],
           [
             "2026-12-24 10:30",
-            336.38
+            336.42
+          ],
+          [
+            "2026-12-24 11:30",
+            336.78
+          ],
+          [
+            "2026-12-24 12:30",
+            335.61
           ]
         ]
       },
-      "thesis": "ETN is down 30% from its 52-week high while earnings grew 18%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($333.49 vs $354.59, low confidence). Valued with DCF and Comps.",
+      "thesis": "ETN is down 30% from its 52-week high while earnings grew 18%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($335.28 vs $358.01, low confidence). Valued with DCF and Comps.",
       "methods": [
         {
           "key": "DCF",
@@ -10010,7 +10826,7 @@
       ],
       "reconciliation": {
         "values": {
-          "Comps": 354.5934964
+          "Comps": 358.00821154999994
         },
         "spread": 0.0,
         "confidence": "low",
@@ -10283,7 +11099,7 @@
         ],
         [
           "2022-03-31",
-          141.39
+          141.38
         ],
         [
           "2022-04-01",
@@ -12443,7 +13259,7 @@
         ],
         [
           "2024-05-24",
-          330.7
+          330.69
         ],
         [
           "2024-05-28",
@@ -15035,7 +15851,7 @@
         ],
         [
           "2026-12-24",
-          336.38
+          335.28
         ]
       ],
       "stats": [
@@ -15057,11 +15873,11 @@
         },
         {
           "label": "Market cap",
-          "value": "$129.6B"
+          "value": "$130.3B"
         },
         {
           "label": "P/E",
-          "value": "31.9  (peers 33.9)"
+          "value": "32.1  (peers 34.3)"
         },
         {
           "label": "Cash vs debt",
@@ -15143,7 +15959,7 @@
         {
           "label": "Street target",
           "value": "$436.46 (range $333.00\u2013$556.00)",
-          "src": "mean analyst target \u2014 our fair value: $354.59"
+          "src": "mean analyst target \u2014 our fair value: $358.01"
         },
         {
           "label": "Forward EPS (est.)",
@@ -15164,7 +15980,7 @@
         "Reinvestment: capex 3% of revenue (FY2025)"
       ],
       "change_mind": [
-        "Price recovers above fair value (~$354.59) \u2014 the discount that makes it a buy is gone",
+        "Price recovers above fair value (~$358.01) \u2014 the discount that makes it a buy is gone",
         "Net margin (15%) deteriorates toward the 5% quality floor",
         "Revenue growth (now +10% YoY) turns negative",
         "Free cash flow (now $3.6B) turns negative"
@@ -15177,19 +15993,19 @@
         "Industry structure and disruption risk"
       ],
       "why": [
-        "6% below intrinsic value ($333.49 vs $354.59)",
-        "low confidence across 1 models \u2014 Comps $354.59",
+        "6% below intrinsic value ($335.28 vs $358.01)",
+        "low confidence across 1 models \u2014 Comps $358.01",
         "Free cash flow grew +22%/yr over 4y",
         "Net margin 15% on $27.4B revenue",
         "Net debt $9.3B (1.5x EBITDA)",
-        "P/E 31.9 vs peer median 33.9"
+        "P/E 32.1 vs peer median 34.3"
       ],
       "risks": [
         "Recession sensitivity higher (cyclical sector) [heuristic]"
       ],
       "profile": [
         "\u2713 not excluded: Industrials",
-        "\u2713 long-term uptrend: 3y +44%, 5y +127%",
+        "\u2713 long-term uptrend: 3y +44%, 5y +128%",
         "\u2713 earnings intact: net income +18%/yr over 4y",
         "\u2713 healthy margins: 15% net margin",
         "\u2713 durable revenue: growth vol 2%",
@@ -15198,6 +16014,12 @@
         "\u2713 \u2192 multiple compression: price down 30% while earnings grew +18%/yr (sentiment, not deterioration)"
       ],
       "news": [
+        {
+          "title": "Own EVTR At A Loss? Weigh Selling Before January",
+          "publisher": "Trefis",
+          "date": "2026-12-24",
+          "link": "https://www.trefis.com/stock/evtr/articles/638378/own-eaton-vance-evtr-at-a-loss-what-to-weigh/2026-12-24"
+        },
         {
           "title": "Here's How Much a $1000 Investment in Eaton Made 10 Years Ago Would Be Worth Today",
           "publisher": "Zacks",
@@ -15235,28 +16057,22 @@
           "link": "https://finance.yahoo.com/energy/articles/gev-gain-growing-demand-sustainable-144100117.html"
         },
         {
-          "title": "Eaton (ETN) Falls More Steeply Than Broader Market: What Investors Need to Know",
-          "publisher": "Zacks",
-          "date": "2026-12-22",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-etn-falls-more-steeply-215005774.html"
-        },
-        {
-          "title": "Vertiv Lost 42% in Six Months Even as Sales Jumped 61%. February Is the Real Test",
-          "publisher": "TIKR",
-          "date": "2026-12-22",
-          "link": "https://www.tikr.com/blog/vertiv-lost-42-in-six-months-even-as-sales-jumped-61-february-is-the-real-test?ref=yahoofinance&tlnk=yf-261222-rfmmvw56"
+          "title": "\u2018Elon, you were right\u2019: Jim Cramer backs Musk\u2019s solar plan to power AI as the grid strains. Cash in on the next AI boom",
+          "publisher": "Moneywise",
+          "date": "2026-12-23",
+          "link": "https://finance.yahoo.com/energy/articles/elon-were-jim-cramer-backs-134500295.html"
         }
       ],
-      "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.165</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.1% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.5% / 7.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.095</td><td>$3.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.199</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.313</td><td>$2.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.438</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.575</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$60.3B</b> \u2192\n   PV <b>$38.3B</b></p>\n<p>Enterprise value <b>$52.9B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$42.9B</b><br>\n   \u00f7 388M shares = <b>$110.54/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$126</td><td>$105</td><td>$88</td></tr><tr><td>growth 8.0%</td><td>$133</td><td><b>$111</b></td><td>$93</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
+      "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.165</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.1% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.5% / 7.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.095</td><td>$3.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.199</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.313</td><td>$2.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.438</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.575</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$60.3B</b> \u2192\n   PV <b>$38.3B</b></p>\n<p>Enterprise value <b>$52.8B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$42.9B</b><br>\n   \u00f7 388M shares = <b>$110.48/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$126</td><td>$105</td><td>$88</td></tr><tr><td>growth 8.0%</td><td>$133</td><td><b>$110</b></td><td>$93</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
       "ddm_html": "<p class='na'><b>DDM:</b> Not meaningful: this is a growth-oriented company that reinvests and returns cash mainly via buybacks rather than dividends (yield 1.2%, payout 40%), so a dividend-only model understates it \u2014 DDM excluded</p>",
-      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (4): <b>AME, EMR, ROK, VRT</b><br>\n   Basis: same industry & size \u2014 Electrical Components & Equipment</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ETN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>31.9x</b></td><td><b>22.6x</b></td><td><b>6.7x</b></td></tr><tr><td>AME<div class='peernm'>AMETEK, Inc.</div></td><td>33.7x</td><td>23.3x</td><td>4.7x</td></tr><tr><td>EMR<div class='peernm'>Emerson Electric Co.</div></td><td>34.1x</td><td>16.4x</td><td>4.4x</td></tr><tr><td>ROK<div class='peernm'>Rockwell Automation, Inc.</div></td><td>32.0x</td><td>23.5x</td><td>12.4x</td></tr><tr><td>VRT<div class='peernm'>Vertiv Holdings Co</div></td><td>36.9x</td><td>21.8x</td><td>12.9x</td></tr></table>\n<p>Median P/E: 33.9x \u2192 <b>$354.59</b><br>\n   Median EV/EBITDA: 22.5x \u2192 <b>$333.09</b><br>\n   Median P/B: 8.5x \u2192 <b>$424.11</b></p>\n<p>Implied by method: P/E $355 \u00b7 EV/EBITDA $333 \u00b7 P/B $424<br>\n   Reconciled (median): <b>$354.59/share</b></p>\n"
+      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (4): <b>AME, EMR, ROK, VRT</b><br>\n   Basis: same industry & size \u2014 Electrical Components & Equipment</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ETN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>32.1x</b></td><td><b>22.7x</b></td><td><b>6.8x</b></td></tr><tr><td>AME<div class='peernm'>AMETEK, Inc.</div></td><td>34.1x</td><td>23.6x</td><td>4.7x</td></tr><tr><td>EMR<div class='peernm'>Emerson Electric Co.</div></td><td>34.5x</td><td>16.6x</td><td>4.4x</td></tr><tr><td>ROK<div class='peernm'>Rockwell Automation, Inc.</div></td><td>32.3x</td><td>23.8x</td><td>12.5x</td></tr><tr><td>VRT<div class='peernm'>Vertiv Holdings Co</div></td><td>34.7x</td><td>22.5x</td><td>13.0x</td></tr></table>\n<p>Median P/E: 34.3x \u2192 <b>$358.01</b><br>\n   Median EV/EBITDA: 23.0x \u2192 <b>$340.75</b><br>\n   Median P/B: 8.6x \u2192 <b>$428.13</b></p>\n<p>Implied by method: P/E $358 \u00b7 EV/EBITDA $341 \u00b7 P/B $428<br>\n   Reconciled (median): <b>$358.01/share</b></p>\n"
     },
     {
       "ticker": "BMY",
       "name": "Bristol-Myers Squibb Company",
-      "price": 56.07,
-      "intrinsic": 82.0053235817376,
-      "upside": 0.3162639052458921,
+      "price": 56.53,
+      "intrinsic": 82.15168485261127,
+      "upside": 0.3118826460903298,
       "confidence": "high",
       "range_low": 49.40923873877462,
       "range_high": 88.13645457717018,
@@ -15648,15 +16464,15 @@
           ],
           [
             "2026-12-24 11:06",
-            56.1
+            56.11
           ],
           [
             "2026-12-24 11:07",
-            56.12
+            56.11
           ],
           [
             "2026-12-24 11:08",
-            56.13
+            56.11
           ],
           [
             "2026-12-24 11:09",
@@ -15676,11 +16492,11 @@
           ],
           [
             "2026-12-24 11:13",
-            56.08
+            56.09
           ],
           [
             "2026-12-24 11:14",
-            56.07
+            56.08
           ],
           [
             "2026-12-24 11:15",
@@ -15692,7 +16508,359 @@
           ],
           [
             "2026-12-24 11:17",
-            56.07
+            56.06
+          ],
+          [
+            "2026-12-24 11:18",
+            56.05
+          ],
+          [
+            "2026-12-24 11:19",
+            56.03
+          ],
+          [
+            "2026-12-24 11:20",
+            56.05
+          ],
+          [
+            "2026-12-24 11:21",
+            56.03
+          ],
+          [
+            "2026-12-24 11:22",
+            56.05
+          ],
+          [
+            "2026-12-24 11:23",
+            56.05
+          ],
+          [
+            "2026-12-24 11:24",
+            56.08
+          ],
+          [
+            "2026-12-24 11:25",
+            56.12
+          ],
+          [
+            "2026-12-24 11:26",
+            56.15
+          ],
+          [
+            "2026-12-24 11:27",
+            56.14
+          ],
+          [
+            "2026-12-24 11:28",
+            56.15
+          ],
+          [
+            "2026-12-24 11:29",
+            56.2
+          ],
+          [
+            "2026-12-24 11:30",
+            56.18
+          ],
+          [
+            "2026-12-24 11:31",
+            56.18
+          ],
+          [
+            "2026-12-24 11:32",
+            56.19
+          ],
+          [
+            "2026-12-24 11:33",
+            56.21
+          ],
+          [
+            "2026-12-24 11:34",
+            56.22
+          ],
+          [
+            "2026-12-24 11:35",
+            56.22
+          ],
+          [
+            "2026-12-24 11:36",
+            56.24
+          ],
+          [
+            "2026-12-24 11:37",
+            56.22
+          ],
+          [
+            "2026-12-24 11:38",
+            56.22
+          ],
+          [
+            "2026-12-24 11:39",
+            56.19
+          ],
+          [
+            "2026-12-24 11:40",
+            56.19
+          ],
+          [
+            "2026-12-24 11:41",
+            56.2
+          ],
+          [
+            "2026-12-24 11:42",
+            56.2
+          ],
+          [
+            "2026-12-24 11:43",
+            56.21
+          ],
+          [
+            "2026-12-24 11:44",
+            56.21
+          ],
+          [
+            "2026-12-24 11:45",
+            56.2
+          ],
+          [
+            "2026-12-24 11:46",
+            56.18
+          ],
+          [
+            "2026-12-24 11:47",
+            56.19
+          ],
+          [
+            "2026-12-24 11:48",
+            56.17
+          ],
+          [
+            "2026-12-24 11:49",
+            56.19
+          ],
+          [
+            "2026-12-24 11:50",
+            56.19
+          ],
+          [
+            "2026-12-24 11:51",
+            56.18
+          ],
+          [
+            "2026-12-24 11:52",
+            56.17
+          ],
+          [
+            "2026-12-24 11:53",
+            56.18
+          ],
+          [
+            "2026-12-24 11:54",
+            56.19
+          ],
+          [
+            "2026-12-24 11:55",
+            56.19
+          ],
+          [
+            "2026-12-24 11:56",
+            56.21
+          ],
+          [
+            "2026-12-24 11:57",
+            56.24
+          ],
+          [
+            "2026-12-24 11:58",
+            56.24
+          ],
+          [
+            "2026-12-24 11:59",
+            56.26
+          ],
+          [
+            "2026-12-24 12:00",
+            56.28
+          ],
+          [
+            "2026-12-24 12:01",
+            56.28
+          ],
+          [
+            "2026-12-24 12:02",
+            56.29
+          ],
+          [
+            "2026-12-24 12:03",
+            56.3
+          ],
+          [
+            "2026-12-24 12:04",
+            56.29
+          ],
+          [
+            "2026-12-24 12:05",
+            56.31
+          ],
+          [
+            "2026-12-24 12:06",
+            56.25
+          ],
+          [
+            "2026-12-24 12:07",
+            56.26
+          ],
+          [
+            "2026-12-24 12:08",
+            56.26
+          ],
+          [
+            "2026-12-24 12:09",
+            56.26
+          ],
+          [
+            "2026-12-24 12:10",
+            56.26
+          ],
+          [
+            "2026-12-24 12:11",
+            56.28
+          ],
+          [
+            "2026-12-24 12:12",
+            56.26
+          ],
+          [
+            "2026-12-24 12:13",
+            56.26
+          ],
+          [
+            "2026-12-24 12:14",
+            56.25
+          ],
+          [
+            "2026-12-24 12:15",
+            56.25
+          ],
+          [
+            "2026-12-24 12:16",
+            56.26
+          ],
+          [
+            "2026-12-24 12:17",
+            56.28
+          ],
+          [
+            "2026-12-24 12:18",
+            56.29
+          ],
+          [
+            "2026-12-24 12:19",
+            56.22
+          ],
+          [
+            "2026-12-24 12:20",
+            56.23
+          ],
+          [
+            "2026-12-24 12:21",
+            56.22
+          ],
+          [
+            "2026-12-24 12:22",
+            56.28
+          ],
+          [
+            "2026-12-24 12:23",
+            56.3
+          ],
+          [
+            "2026-12-24 12:24",
+            56.34
+          ],
+          [
+            "2026-12-24 12:25",
+            56.36
+          ],
+          [
+            "2026-12-24 12:26",
+            56.37
+          ],
+          [
+            "2026-12-24 12:27",
+            56.37
+          ],
+          [
+            "2026-12-24 12:28",
+            56.37
+          ],
+          [
+            "2026-12-24 12:29",
+            56.38
+          ],
+          [
+            "2026-12-24 12:30",
+            56.39
+          ],
+          [
+            "2026-12-24 12:31",
+            56.35
+          ],
+          [
+            "2026-12-24 12:32",
+            56.35
+          ],
+          [
+            "2026-12-24 12:33",
+            56.34
+          ],
+          [
+            "2026-12-24 12:34",
+            56.28
+          ],
+          [
+            "2026-12-24 12:35",
+            56.31
+          ],
+          [
+            "2026-12-24 12:36",
+            56.31
+          ],
+          [
+            "2026-12-24 12:37",
+            56.32
+          ],
+          [
+            "2026-12-24 12:38",
+            56.33
+          ],
+          [
+            "2026-12-24 12:39",
+            56.35
+          ],
+          [
+            "2026-12-24 12:40",
+            56.38
+          ],
+          [
+            "2026-12-24 12:41",
+            56.38
+          ],
+          [
+            "2026-12-24 12:42",
+            56.38
+          ],
+          [
+            "2026-12-24 12:43",
+            56.4
+          ],
+          [
+            "2026-12-24 12:44",
+            56.4
+          ],
+          [
+            "2026-12-24 12:45",
+            56.45
           ]
         ],
         "week": [
@@ -17026,38 +18194,86 @@
           ],
           [
             "2026-12-24 11:10",
-            56.07
+            56.08
           ],
           [
             "2026-12-24 11:15",
-            56.07
+            56.03
+          ],
+          [
+            "2026-12-24 11:20",
+            56.08
+          ],
+          [
+            "2026-12-24 11:25",
+            56.2
+          ],
+          [
+            "2026-12-24 11:30",
+            56.22
+          ],
+          [
+            "2026-12-24 11:35",
+            56.19
+          ],
+          [
+            "2026-12-24 11:40",
+            56.21
+          ],
+          [
+            "2026-12-24 11:45",
+            56.19
+          ],
+          [
+            "2026-12-24 11:50",
+            56.19
+          ],
+          [
+            "2026-12-24 11:55",
+            56.26
+          ],
+          [
+            "2026-12-24 12:00",
+            56.29
+          ],
+          [
+            "2026-12-24 12:05",
+            56.26
+          ],
+          [
+            "2026-12-24 12:10",
+            56.25
+          ],
+          [
+            "2026-12-24 12:15",
+            56.22
+          ],
+          [
+            "2026-12-24 12:20",
+            56.34
+          ],
+          [
+            "2026-12-24 12:25",
+            56.38
+          ],
+          [
+            "2026-12-24 12:30",
+            56.28
+          ],
+          [
+            "2026-12-24 12:35",
+            56.35
+          ],
+          [
+            "2026-12-24 12:40",
+            56.4
+          ],
+          [
+            "2026-12-24 12:45",
+            56.45
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            61.46
-          ],
-          [
-            "2026-11-24 11:30",
-            61.54
-          ],
-          [
-            "2026-11-24 12:30",
-            61.79
-          ],
-          [
-            "2026-11-24 13:30",
-            61.99
-          ],
-          [
-            "2026-11-24 14:30",
-            61.79
-          ],
-          [
-            "2026-11-24 15:30",
-            62.03
-          ],
           [
             "2026-11-25 09:30",
             61.57
@@ -17608,11 +18824,19 @@
           ],
           [
             "2026-12-24 10:30",
-            56.07
+            56.2
+          ],
+          [
+            "2026-12-24 11:30",
+            56.38
+          ],
+          [
+            "2026-12-24 12:30",
+            56.45
           ]
         ]
       },
-      "thesis": "BMY is down 18% from its 52-week high while earnings grew 4%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($56.19 vs $82.01, high confidence). Valued with DCF and DDM and Comps.",
+      "thesis": "BMY is down 18% from its 52-week high while earnings grew 4%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($56.53 vs $82.15, high confidence). Valued with DCF and DDM and Comps.",
       "methods": [
         {
           "key": "DCF",
@@ -17637,7 +18861,7 @@
         "values": {
           "DCF": 88.13645457717018,
           "DDM": 49.40923873877462,
-          "Comps": 82.0053235817376
+          "Comps": 82.15168485261127
         },
         "spread": 0.7838051511610079,
         "confidence": "high",
@@ -22662,7 +23886,7 @@
         ],
         [
           "2026-12-24",
-          56.07
+          56.53
         ]
       ],
       "stats": [
@@ -22684,11 +23908,11 @@
         },
         {
           "label": "Market cap",
-          "value": "$114.8B"
+          "value": "$115.6B"
         },
         {
           "label": "P/E",
-          "value": "16.2  (peers 25.9)"
+          "value": "16.3  (peers 26.5)"
         },
         {
           "label": "Cash vs debt",
@@ -22770,7 +23994,7 @@
         {
           "label": "Street target",
           "value": "$64.12 (range $40.00\u2013$80.00)",
-          "src": "mean analyst target \u2014 our fair value: $82.01"
+          "src": "mean analyst target \u2014 our fair value: $82.15"
         },
         {
           "label": "Forward EPS (est.)",
@@ -22791,7 +24015,7 @@
         "Reinvestment: capex 3% of revenue (FY2025)"
       ],
       "change_mind": [
-        "Price recovers above fair value (~$82.01) \u2014 the discount that makes it a buy is gone",
+        "Price recovers above fair value (~$82.15) \u2014 the discount that makes it a buy is gone",
         "Net margin (15%) deteriorates toward the 5% quality floor",
         "Revenue growth (now -0% YoY) turns negative",
         "Free cash flow (now $12.8B) turns negative"
@@ -22804,12 +24028,12 @@
         "Industry structure and disruption risk"
       ],
       "why": [
-        "31% below intrinsic value ($56.19 vs $82.01)",
-        "high confidence across 3 models \u2014 DCF $88.14, DDM $49.41, Comps $82.01",
+        "31% below intrinsic value ($56.53 vs $82.15)",
+        "high confidence across 3 models \u2014 DCF $88.14, DDM $49.41, Comps $82.15",
         "Free cash flow grew +2%/yr over 4y",
         "Net margin 15% on $48.2B revenue",
         "Net debt $34.9B (1.7x EBITDA)",
-        "P/E 16.2 vs peer median 25.9"
+        "P/E 16.3 vs peer median 26.5"
       ],
       "risks": [
         "Leverage: debt/equity 2.6x",
@@ -22819,7 +24043,7 @@
       ],
       "profile": [
         "\u2713 not excluded: Health Care",
-        "\u2713 long-term uptrend: 3y +26%, 5y +6%",
+        "\u2713 long-term uptrend: 3y +27%, 5y +6%",
         "\u2713 earnings intact: net income +4%/yr over 4y",
         "\u2713 healthy margins: 15% net margin",
         "\u2713 durable revenue: growth vol 4%",
@@ -22877,9 +24101,9 @@
           "link": "https://www.trefis.com/stock/pfe/articles/637534/where-could-pfizer-s-next-growth-come-from/2026-12-22"
         }
       ],
-      "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$12.7B</b> \u00b7\n   growth applied <b>5.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>0.186</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>70.9% / 29.1%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>5.9%</td><td>$13.5B</td><td>1.090</td><td>$12.4B</td></tr><tr><td>Y2</td><td>5.0%</td><td>$14.2B</td><td>1.188</td><td>$11.9B</td></tr><tr><td>Y3</td><td>4.2%</td><td>$14.8B</td><td>1.295</td><td>$11.4B</td></tr><tr><td>Y4</td><td>3.3%</td><td>$15.3B</td><td>1.412</td><td>$10.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$15.6B</td><td>1.539</td><td>$10.2B</td></tr></table>\n<p>Sum of PV (explicit): <b>$56.7B</b> \u00b7\n   terminal value <b>$246.8B</b> \u2192\n   PV <b>$160.4B</b></p>\n<p>Enterprise value <b>$217.1B</b> \u2212 debt $47.1B\n   + cash $10.2B = equity <b>$180.2B</b><br>\n   \u00f7 2,044M shares = <b>$88.14/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 3.9%</td><td>$102</td><td>$83</td><td>$70</td></tr><tr><td>growth 5.9%</td><td>$108</td><td><b>$88</b></td><td>$74</td></tr><tr><td>growth 7.9%</td><td>$113</td><td>$93</td><td>$78</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
+      "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$12.7B</b> \u00b7\n   growth applied <b>5.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>0.186</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>71.0% / 29.0%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>5.9%</td><td>$13.5B</td><td>1.090</td><td>$12.4B</td></tr><tr><td>Y2</td><td>5.0%</td><td>$14.2B</td><td>1.188</td><td>$11.9B</td></tr><tr><td>Y3</td><td>4.2%</td><td>$14.8B</td><td>1.295</td><td>$11.4B</td></tr><tr><td>Y4</td><td>3.3%</td><td>$15.3B</td><td>1.412</td><td>$10.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$15.6B</td><td>1.539</td><td>$10.2B</td></tr></table>\n<p>Sum of PV (explicit): <b>$56.7B</b> \u00b7\n   terminal value <b>$246.8B</b> \u2192\n   PV <b>$160.4B</b></p>\n<p>Enterprise value <b>$217.1B</b> \u2212 debt $47.1B\n   + cash $10.2B = equity <b>$180.2B</b><br>\n   \u00f7 2,044M shares = <b>$88.14/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 3.9%</td><td>$102</td><td>$83</td><td>$70</td></tr><tr><td>growth 5.9%</td><td>$108</td><td><b>$88</b></td><td>$74</td></tr><tr><td>growth 7.9%</td><td>$113</td><td>$93</td><td>$78</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
       "ddm_html": "\n<h4>DDM \u2014 dividend discount</h4>\n<p>Latest dividend <b>$2.4800</b> \u00b7 growth <b>8.0%</b>\n   \u00b7 discount rate <b>9.0%</b></p>\n<table><tr><th>Yr</th><th>Dividend</th><th>Disc</th><th>PV</th></tr><tr><td>Y1</td><td>$2.6784</td><td>1.090</td><td>$2.4572</td></tr><tr><td>Y2</td><td>$2.8927</td><td>1.188</td><td>$2.4347</td></tr><tr><td>Y3</td><td>$3.1241</td><td>1.295</td><td>$2.4124</td></tr><tr><td>Y4</td><td>$3.3740</td><td>1.412</td><td>$2.3902</td></tr><tr><td>Y5</td><td>$3.6439</td><td>1.539</td><td>$2.3683</td></tr></table>\n<p>Stage-1 PV <b>$12.06</b> \u00b7 terminal value\n   <b>$57.46</b> \u2192 PV <b>$37.35</b></p>\n<p>Two-stage value <b>$49.41/share</b>\n   (single-stage Gordon ref: $39.11)</p>\n",
-      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (3): <b>MRK, PFE, ZTS</b><br>\n   Basis: same industry & size \u2014 Pharmaceuticals</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>BMY<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.2x</b></td><td><b>7.6x</b></td><td><b>6.2x</b></td></tr><tr><td>MRK<div class='peernm'>Merck & Co., Inc.</div></td><td>139.3x</td><td>12.9x</td><td>7.6x</td></tr><tr><td>PFE<div class='peernm'>Pfizer Inc.</div></td><td>37.8x</td><td>8.0x</td><td>1.7x</td></tr><tr><td>ZTS<div class='peernm'>Zoetis Inc.</div></td><td>14.1x</td><td>10.3x</td><td>10.2x</td></tr></table>\n<p>Median P/E: 25.9x \u2192 <b>$89.67</b><br>\n   Median EV/EBITDA: 10.3x \u2192 <b>$82.01</b><br>\n   Median P/B: 7.6x \u2192 <b>$68.68</b></p>\n<p>Implied by method: P/E $90 \u00b7 EV/EBITDA $82 \u00b7 P/B $69<br>\n   Reconciled (median): <b>$82.01/share</b></p>\n"
+      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (3): <b>MRK, PFE, ZTS</b><br>\n   Basis: same industry & size \u2014 Pharmaceuticals</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>BMY<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.3x</b></td><td><b>7.6x</b></td><td><b>6.2x</b></td></tr><tr><td>MRK<div class='peernm'>Merck & Co., Inc.</div></td><td>138.9x</td><td>13.0x</td><td>7.6x</td></tr><tr><td>PFE<div class='peernm'>Pfizer Inc.</div></td><td>38.7x</td><td>8.0x</td><td>1.7x</td></tr><tr><td>ZTS<div class='peernm'>Zoetis Inc.</div></td><td>14.3x</td><td>10.3x</td><td>10.4x</td></tr></table>\n<p>Median P/E: 26.5x \u2192 <b>$91.79</b><br>\n   Median EV/EBITDA: 10.3x \u2192 <b>$82.15</b><br>\n   Median P/B: 7.6x \u2192 <b>$69.13</b></p>\n<p>Implied by method: P/E $92 \u00b7 EV/EBITDA $82 \u00b7 P/B $69<br>\n   Reconciled (median): <b>$82.15/share</b></p>\n"
     }
   ],
   "etfs": [
@@ -22888,9 +24112,9 @@
       "name": "SPDR Gold Shares",
       "category": "Gold",
       "is_etf": true,
-      "price": 332.87,
-      "drawdown": -0.352168138120463,
-      "thesis": "SPDR Gold Shares is down 35% from its 52-week high but is still in a long-term uptrend (3y +73%, 5y +96%) \u2014 a pullback on a quality Gold fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
+      "price": 332.44,
+      "drawdown": -0.34777319992152245,
+      "thesis": "SPDR Gold Shares is down 35% from its 52-week high but is still in a long-term uptrend (3y +74%, 5y +98%) \u2014 a pullback on a quality Gold fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
       "stats": [
         {
           "label": "Down from high",
@@ -22902,11 +24126,11 @@
         },
         {
           "label": "3-yr return",
-          "value": "+73%"
+          "value": "+74%"
         },
         {
           "label": "5-yr return",
-          "value": "+96%"
+          "value": "+98%"
         },
         {
           "label": "Category",
@@ -27936,7 +29160,7 @@
         ],
         [
           "2026-12-24",
-          332.87
+          332.44
         ]
       ],
       "intraday": {
@@ -28331,7 +29555,7 @@
           ],
           [
             "2026-12-24 11:07",
-            332.78
+            332.75
           ],
           [
             "2026-12-24 11:08",
@@ -28339,15 +29563,15 @@
           ],
           [
             "2026-12-24 11:09",
-            332.88
+            332.86
           ],
           [
             "2026-12-24 11:10",
-            332.77
+            332.79
           ],
           [
             "2026-12-24 11:11",
-            332.81
+            332.8
           ],
           [
             "2026-12-24 11:12",
@@ -28371,7 +29595,359 @@
           ],
           [
             "2026-12-24 11:17",
-            332.87
+            332.85
+          ],
+          [
+            "2026-12-24 11:18",
+            332.84
+          ],
+          [
+            "2026-12-24 11:19",
+            332.92
+          ],
+          [
+            "2026-12-24 11:20",
+            332.83
+          ],
+          [
+            "2026-12-24 11:21",
+            332.85
+          ],
+          [
+            "2026-12-24 11:22",
+            332.82
+          ],
+          [
+            "2026-12-24 11:23",
+            332.81
+          ],
+          [
+            "2026-12-24 11:24",
+            332.7
+          ],
+          [
+            "2026-12-24 11:25",
+            332.67
+          ],
+          [
+            "2026-12-24 11:26",
+            332.73
+          ],
+          [
+            "2026-12-24 11:27",
+            332.74
+          ],
+          [
+            "2026-12-24 11:28",
+            332.77
+          ],
+          [
+            "2026-12-24 11:29",
+            332.77
+          ],
+          [
+            "2026-12-24 11:30",
+            332.99
+          ],
+          [
+            "2026-12-24 11:31",
+            332.9
+          ],
+          [
+            "2026-12-24 11:32",
+            332.95
+          ],
+          [
+            "2026-12-24 11:33",
+            332.8
+          ],
+          [
+            "2026-12-24 11:34",
+            332.79
+          ],
+          [
+            "2026-12-24 11:35",
+            332.86
+          ],
+          [
+            "2026-12-24 11:36",
+            332.64
+          ],
+          [
+            "2026-12-24 11:37",
+            332.62
+          ],
+          [
+            "2026-12-24 11:38",
+            332.6
+          ],
+          [
+            "2026-12-24 11:39",
+            332.56
+          ],
+          [
+            "2026-12-24 11:40",
+            332.38
+          ],
+          [
+            "2026-12-24 11:41",
+            332.37
+          ],
+          [
+            "2026-12-24 11:42",
+            332.42
+          ],
+          [
+            "2026-12-24 11:43",
+            332.48
+          ],
+          [
+            "2026-12-24 11:44",
+            332.32
+          ],
+          [
+            "2026-12-24 11:45",
+            332.33
+          ],
+          [
+            "2026-12-24 11:46",
+            332.43
+          ],
+          [
+            "2026-12-24 11:47",
+            332.38
+          ],
+          [
+            "2026-12-24 11:48",
+            332.42
+          ],
+          [
+            "2026-12-24 11:49",
+            332.47
+          ],
+          [
+            "2026-12-24 11:50",
+            332.37
+          ],
+          [
+            "2026-12-24 11:51",
+            332.46
+          ],
+          [
+            "2026-12-24 11:52",
+            332.45
+          ],
+          [
+            "2026-12-24 11:53",
+            332.45
+          ],
+          [
+            "2026-12-24 11:54",
+            332.44
+          ],
+          [
+            "2026-12-24 11:55",
+            332.52
+          ],
+          [
+            "2026-12-24 11:56",
+            332.57
+          ],
+          [
+            "2026-12-24 11:57",
+            332.53
+          ],
+          [
+            "2026-12-24 11:58",
+            332.55
+          ],
+          [
+            "2026-12-24 11:59",
+            332.63
+          ],
+          [
+            "2026-12-24 12:00",
+            332.67
+          ],
+          [
+            "2026-12-24 12:01",
+            332.64
+          ],
+          [
+            "2026-12-24 12:02",
+            332.56
+          ],
+          [
+            "2026-12-24 12:03",
+            332.63
+          ],
+          [
+            "2026-12-24 12:04",
+            332.61
+          ],
+          [
+            "2026-12-24 12:05",
+            332.68
+          ],
+          [
+            "2026-12-24 12:06",
+            332.57
+          ],
+          [
+            "2026-12-24 12:07",
+            332.55
+          ],
+          [
+            "2026-12-24 12:08",
+            332.6
+          ],
+          [
+            "2026-12-24 12:09",
+            332.61
+          ],
+          [
+            "2026-12-24 12:10",
+            332.62
+          ],
+          [
+            "2026-12-24 12:11",
+            332.53
+          ],
+          [
+            "2026-12-24 12:12",
+            332.56
+          ],
+          [
+            "2026-12-24 12:13",
+            332.6
+          ],
+          [
+            "2026-12-24 12:14",
+            332.74
+          ],
+          [
+            "2026-12-24 12:15",
+            332.74
+          ],
+          [
+            "2026-12-24 12:16",
+            332.68
+          ],
+          [
+            "2026-12-24 12:17",
+            332.74
+          ],
+          [
+            "2026-12-24 12:18",
+            332.76
+          ],
+          [
+            "2026-12-24 12:19",
+            332.78
+          ],
+          [
+            "2026-12-24 12:20",
+            332.82
+          ],
+          [
+            "2026-12-24 12:21",
+            332.8
+          ],
+          [
+            "2026-12-24 12:22",
+            332.82
+          ],
+          [
+            "2026-12-24 12:23",
+            332.76
+          ],
+          [
+            "2026-12-24 12:24",
+            332.72
+          ],
+          [
+            "2026-12-24 12:25",
+            332.45
+          ],
+          [
+            "2026-12-24 12:26",
+            332.58
+          ],
+          [
+            "2026-12-24 12:27",
+            332.67
+          ],
+          [
+            "2026-12-24 12:28",
+            332.63
+          ],
+          [
+            "2026-12-24 12:29",
+            332.52
+          ],
+          [
+            "2026-12-24 12:30",
+            332.51
+          ],
+          [
+            "2026-12-24 12:31",
+            332.46
+          ],
+          [
+            "2026-12-24 12:32",
+            332.56
+          ],
+          [
+            "2026-12-24 12:33",
+            332.64
+          ],
+          [
+            "2026-12-24 12:34",
+            332.65
+          ],
+          [
+            "2026-12-24 12:35",
+            332.66
+          ],
+          [
+            "2026-12-24 12:36",
+            332.59
+          ],
+          [
+            "2026-12-24 12:37",
+            332.57
+          ],
+          [
+            "2026-12-24 12:38",
+            332.66
+          ],
+          [
+            "2026-12-24 12:39",
+            332.65
+          ],
+          [
+            "2026-12-24 12:40",
+            332.74
+          ],
+          [
+            "2026-12-24 12:41",
+            332.65
+          ],
+          [
+            "2026-12-24 12:42",
+            332.72
+          ],
+          [
+            "2026-12-24 12:43",
+            332.61
+          ],
+          [
+            "2026-12-24 12:44",
+            332.72
+          ],
+          [
+            "2026-12-24 12:45",
+            332.6
           ]
         ],
         "week": [
@@ -29701,7 +31277,7 @@
           ],
           [
             "2026-12-24 11:05",
-            332.88
+            332.86
           ],
           [
             "2026-12-24 11:10",
@@ -29709,34 +31285,82 @@
           ],
           [
             "2026-12-24 11:15",
-            332.87
+            332.92
+          ],
+          [
+            "2026-12-24 11:20",
+            332.7
+          ],
+          [
+            "2026-12-24 11:25",
+            332.77
+          ],
+          [
+            "2026-12-24 11:30",
+            332.79
+          ],
+          [
+            "2026-12-24 11:35",
+            332.56
+          ],
+          [
+            "2026-12-24 11:40",
+            332.32
+          ],
+          [
+            "2026-12-24 11:45",
+            332.47
+          ],
+          [
+            "2026-12-24 11:50",
+            332.44
+          ],
+          [
+            "2026-12-24 11:55",
+            332.63
+          ],
+          [
+            "2026-12-24 12:00",
+            332.61
+          ],
+          [
+            "2026-12-24 12:05",
+            332.61
+          ],
+          [
+            "2026-12-24 12:10",
+            332.74
+          ],
+          [
+            "2026-12-24 12:15",
+            332.78
+          ],
+          [
+            "2026-12-24 12:20",
+            332.72
+          ],
+          [
+            "2026-12-24 12:25",
+            332.52
+          ],
+          [
+            "2026-12-24 12:30",
+            332.65
+          ],
+          [
+            "2026-12-24 12:35",
+            332.65
+          ],
+          [
+            "2026-12-24 12:40",
+            332.72
+          ],
+          [
+            "2026-12-24 12:45",
+            332.6
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            326.71
-          ],
-          [
-            "2026-11-24 11:30",
-            326.49
-          ],
-          [
-            "2026-11-24 12:30",
-            326.36
-          ],
-          [
-            "2026-11-24 13:30",
-            325.76
-          ],
-          [
-            "2026-11-24 14:30",
-            325.32
-          ],
-          [
-            "2026-11-24 15:30",
-            325.48
-          ],
           [
             "2026-11-25 09:30",
             314.79
@@ -30287,7 +31911,15 @@
           ],
           [
             "2026-12-24 10:30",
-            332.87
+            332.77
+          ],
+          [
+            "2026-12-24 11:30",
+            332.52
+          ],
+          [
+            "2026-12-24 12:30",
+            332.6
           ]
         ]
       }
@@ -30297,13 +31929,13 @@
       "name": "VanEck Semiconductor",
       "category": "Semiconductors",
       "is_etf": true,
-      "price": 453.32,
-      "drawdown": -0.335112305196255,
-      "thesis": "VanEck Semiconductor is down 34% from its 52-week high but is still in a long-term uptrend (3y +158%, 5y +233%) \u2014 a pullback on a quality Semiconductors fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
+      "price": 448.65,
+      "drawdown": -0.3321971332033402,
+      "thesis": "VanEck Semiconductor is down 33% from its 52-week high but is still in a long-term uptrend (3y +159%, 5y +235%) \u2014 a pullback on a quality Semiconductors fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
       "stats": [
         {
           "label": "Down from high",
-          "value": "-34%"
+          "value": "-33%"
         },
         {
           "label": "52-wk high",
@@ -30311,11 +31943,11 @@
         },
         {
           "label": "3-yr return",
-          "value": "+158%"
+          "value": "+159%"
         },
         {
           "label": "5-yr return",
-          "value": "+233%"
+          "value": "+235%"
         },
         {
           "label": "Category",
@@ -34001,7 +35633,7 @@
         ],
         [
           "2025-08-25",
-          292.24
+          292.23
         ],
         [
           "2025-08-26",
@@ -35345,7 +36977,7 @@
         ],
         [
           "2026-12-24",
-          453.32
+          448.65
         ]
       ],
       "intraday": {
@@ -35780,7 +37412,415 @@
           ],
           [
             "2026-12-24 11:17",
-            453.29
+            453.4
+          ],
+          [
+            "2026-12-24 11:18",
+            453.26
+          ],
+          [
+            "2026-12-24 11:19",
+            453.13
+          ],
+          [
+            "2026-12-24 11:20",
+            453.08
+          ],
+          [
+            "2026-12-24 11:21",
+            452.89
+          ],
+          [
+            "2026-12-24 11:22",
+            453.03
+          ],
+          [
+            "2026-12-24 11:23",
+            453.09
+          ],
+          [
+            "2026-12-24 11:24",
+            452.83
+          ],
+          [
+            "2026-12-24 11:25",
+            452.92
+          ],
+          [
+            "2026-12-24 11:26",
+            452.72
+          ],
+          [
+            "2026-12-24 11:27",
+            452.93
+          ],
+          [
+            "2026-12-24 11:28",
+            452.96
+          ],
+          [
+            "2026-12-24 11:29",
+            452.93
+          ],
+          [
+            "2026-12-24 11:30",
+            453.04
+          ],
+          [
+            "2026-12-24 11:31",
+            453.14
+          ],
+          [
+            "2026-12-24 11:32",
+            453.24
+          ],
+          [
+            "2026-12-24 11:33",
+            452.93
+          ],
+          [
+            "2026-12-24 11:34",
+            453.06
+          ],
+          [
+            "2026-12-24 11:35",
+            452.87
+          ],
+          [
+            "2026-12-24 11:36",
+            452.17
+          ],
+          [
+            "2026-12-24 11:37",
+            452.2
+          ],
+          [
+            "2026-12-24 11:38",
+            451.85
+          ],
+          [
+            "2026-12-24 11:39",
+            451.6
+          ],
+          [
+            "2026-12-24 11:40",
+            451.56
+          ],
+          [
+            "2026-12-24 11:41",
+            451.73
+          ],
+          [
+            "2026-12-24 11:42",
+            451.79
+          ],
+          [
+            "2026-12-24 11:43",
+            451.96
+          ],
+          [
+            "2026-12-24 11:44",
+            451.91
+          ],
+          [
+            "2026-12-24 11:45",
+            451.71
+          ],
+          [
+            "2026-12-24 11:46",
+            451.98
+          ],
+          [
+            "2026-12-24 11:47",
+            452.16
+          ],
+          [
+            "2026-12-24 11:48",
+            452.11
+          ],
+          [
+            "2026-12-24 11:49",
+            452.04
+          ],
+          [
+            "2026-12-24 11:50",
+            451.89
+          ],
+          [
+            "2026-12-24 11:51",
+            451.84
+          ],
+          [
+            "2026-12-24 11:52",
+            452.04
+          ],
+          [
+            "2026-12-24 11:53",
+            451.89
+          ],
+          [
+            "2026-12-24 11:54",
+            451.98
+          ],
+          [
+            "2026-12-24 11:55",
+            451.71
+          ],
+          [
+            "2026-12-24 11:56",
+            451.85
+          ],
+          [
+            "2026-12-24 11:57",
+            451.87
+          ],
+          [
+            "2026-12-24 11:58",
+            451.96
+          ],
+          [
+            "2026-12-24 11:59",
+            451.92
+          ],
+          [
+            "2026-12-24 12:00",
+            452.1
+          ],
+          [
+            "2026-12-24 12:01",
+            452.2
+          ],
+          [
+            "2026-12-24 12:02",
+            452.56
+          ],
+          [
+            "2026-12-24 12:03",
+            452.61
+          ],
+          [
+            "2026-12-24 12:04",
+            452.64
+          ],
+          [
+            "2026-12-24 12:05",
+            452.68
+          ],
+          [
+            "2026-12-24 12:06",
+            452.51
+          ],
+          [
+            "2026-12-24 12:07",
+            452.57
+          ],
+          [
+            "2026-12-24 12:08",
+            452.62
+          ],
+          [
+            "2026-12-24 12:09",
+            452.59
+          ],
+          [
+            "2026-12-24 12:10",
+            452.4
+          ],
+          [
+            "2026-12-24 12:11",
+            451.94
+          ],
+          [
+            "2026-12-24 12:12",
+            451.78
+          ],
+          [
+            "2026-12-24 12:13",
+            451.68
+          ],
+          [
+            "2026-12-24 12:14",
+            451.77
+          ],
+          [
+            "2026-12-24 12:15",
+            451.98
+          ],
+          [
+            "2026-12-24 12:16",
+            451.88
+          ],
+          [
+            "2026-12-24 12:17",
+            451.88
+          ],
+          [
+            "2026-12-24 12:18",
+            451.68
+          ],
+          [
+            "2026-12-24 12:19",
+            451.77
+          ],
+          [
+            "2026-12-24 12:20",
+            452.08
+          ],
+          [
+            "2026-12-24 12:21",
+            452.05
+          ],
+          [
+            "2026-12-24 12:22",
+            451.95
+          ],
+          [
+            "2026-12-24 12:23",
+            451.78
+          ],
+          [
+            "2026-12-24 12:24",
+            452.05
+          ],
+          [
+            "2026-12-24 12:25",
+            451.85
+          ],
+          [
+            "2026-12-24 12:26",
+            451.95
+          ],
+          [
+            "2026-12-24 12:27",
+            452.07
+          ],
+          [
+            "2026-12-24 12:28",
+            451.99
+          ],
+          [
+            "2026-12-24 12:29",
+            452.1
+          ],
+          [
+            "2026-12-24 12:30",
+            451.61
+          ],
+          [
+            "2026-12-24 12:31",
+            451.08
+          ],
+          [
+            "2026-12-24 12:32",
+            451.27
+          ],
+          [
+            "2026-12-24 12:33",
+            451.28
+          ],
+          [
+            "2026-12-24 12:34",
+            451.27
+          ],
+          [
+            "2026-12-24 12:35",
+            451.21
+          ],
+          [
+            "2026-12-24 12:36",
+            451.27
+          ],
+          [
+            "2026-12-24 12:37",
+            451.47
+          ],
+          [
+            "2026-12-24 12:38",
+            450.88
+          ],
+          [
+            "2026-12-24 12:39",
+            450.83
+          ],
+          [
+            "2026-12-24 12:40",
+            450.27
+          ],
+          [
+            "2026-12-24 12:41",
+            449.38
+          ],
+          [
+            "2026-12-24 12:42",
+            449.22
+          ],
+          [
+            "2026-12-24 12:43",
+            449.21
+          ],
+          [
+            "2026-12-24 12:44",
+            449.34
+          ],
+          [
+            "2026-12-24 12:45",
+            449.33
+          ],
+          [
+            "2026-12-24 12:46",
+            449.47
+          ],
+          [
+            "2026-12-24 12:47",
+            449.44
+          ],
+          [
+            "2026-12-24 12:48",
+            449.27
+          ],
+          [
+            "2026-12-24 12:49",
+            449.23
+          ],
+          [
+            "2026-12-24 12:50",
+            449.06
+          ],
+          [
+            "2026-12-24 12:51",
+            448.66
+          ],
+          [
+            "2026-12-24 12:52",
+            448.81
+          ],
+          [
+            "2026-12-24 12:53",
+            448.26
+          ],
+          [
+            "2026-12-24 12:54",
+            448.14
+          ],
+          [
+            "2026-12-24 12:55",
+            446.53
+          ],
+          [
+            "2026-12-24 12:56",
+            446.61
+          ],
+          [
+            "2026-12-24 12:57",
+            447.45
+          ],
+          [
+            "2026-12-24 12:58",
+            448.2
+          ],
+          [
+            "2026-12-24 12:59",
+            448.66
           ]
         ],
         "week": [
@@ -37118,34 +39158,90 @@
           ],
           [
             "2026-12-24 11:15",
-            453.32
+            453.13
+          ],
+          [
+            "2026-12-24 11:20",
+            452.83
+          ],
+          [
+            "2026-12-24 11:25",
+            452.93
+          ],
+          [
+            "2026-12-24 11:30",
+            453.06
+          ],
+          [
+            "2026-12-24 11:35",
+            451.6
+          ],
+          [
+            "2026-12-24 11:40",
+            451.91
+          ],
+          [
+            "2026-12-24 11:45",
+            452.04
+          ],
+          [
+            "2026-12-24 11:50",
+            451.98
+          ],
+          [
+            "2026-12-24 11:55",
+            451.92
+          ],
+          [
+            "2026-12-24 12:00",
+            452.64
+          ],
+          [
+            "2026-12-24 12:05",
+            452.59
+          ],
+          [
+            "2026-12-24 12:10",
+            451.77
+          ],
+          [
+            "2026-12-24 12:15",
+            451.77
+          ],
+          [
+            "2026-12-24 12:20",
+            452.05
+          ],
+          [
+            "2026-12-24 12:25",
+            452.1
+          ],
+          [
+            "2026-12-24 12:30",
+            451.27
+          ],
+          [
+            "2026-12-24 12:35",
+            450.83
+          ],
+          [
+            "2026-12-24 12:40",
+            449.34
+          ],
+          [
+            "2026-12-24 12:45",
+            449.23
+          ],
+          [
+            "2026-12-24 12:50",
+            448.14
+          ],
+          [
+            "2026-12-24 12:55",
+            448.66
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            420.94
-          ],
-          [
-            "2026-11-24 11:30",
-            427.7
-          ],
-          [
-            "2026-11-24 12:30",
-            428.92
-          ],
-          [
-            "2026-11-24 13:30",
-            429.46
-          ],
-          [
-            "2026-11-24 14:30",
-            425.02
-          ],
-          [
-            "2026-11-24 15:30",
-            427.58
-          ],
           [
             "2026-11-25 09:30",
             397.91
@@ -37696,7 +39792,15 @@
           ],
           [
             "2026-12-24 10:30",
-            453.32
+            452.93
+          ],
+          [
+            "2026-12-24 11:30",
+            452.1
+          ],
+          [
+            "2026-12-24 12:30",
+            448.66
           ]
         ]
       }
@@ -37706,9 +39810,9 @@
       "name": "Technology Select Sector SPDR",
       "category": "Technology",
       "is_etf": true,
-      "price": 168.09,
-      "drawdown": -0.18364354243542436,
-      "thesis": "Technology Select Sector SPDR is down 18% from its 52-week high but is still in a long-term uptrend (3y +76%, 5y +113%) \u2014 a pullback on a quality Technology fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
+      "price": 167.56,
+      "drawdown": -0.17559655596555968,
+      "thesis": "Technology Select Sector SPDR is down 18% from its 52-week high but is still in a long-term uptrend (3y +77%, 5y +115%) \u2014 a pullback on a quality Technology fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
       "stats": [
         {
           "label": "Down from high",
@@ -37720,11 +39824,11 @@
         },
         {
           "label": "3-yr return",
-          "value": "+76%"
+          "value": "+77%"
         },
         {
           "label": "5-yr return",
-          "value": "+113%"
+          "value": "+115%"
         },
         {
           "label": "Category",
@@ -38894,7 +40998,7 @@
         ],
         [
           "2023-02-21",
-          66.44
+          66.45
         ],
         [
           "2023-02-22",
@@ -42754,7 +44858,7 @@
         ],
         [
           "2026-12-24",
-          168.09
+          167.56
         ]
       ],
       "intraday": {
@@ -43129,7 +45233,7 @@
           ],
           [
             "2026-12-24 11:02",
-            167.98
+            167.99
           ],
           [
             "2026-12-24 11:03",
@@ -43161,7 +45265,7 @@
           ],
           [
             "2026-12-24 11:10",
-            168.03
+            168.04
           ],
           [
             "2026-12-24 11:11",
@@ -43181,7 +45285,7 @@
           ],
           [
             "2026-12-24 11:15",
-            168.15
+            168.13
           ],
           [
             "2026-12-24 11:16",
@@ -43189,7 +45293,359 @@
           ],
           [
             "2026-12-24 11:17",
+            168.1
+          ],
+          [
+            "2026-12-24 11:18",
+            168.07
+          ],
+          [
+            "2026-12-24 11:19",
+            168.05
+          ],
+          [
+            "2026-12-24 11:20",
+            168.02
+          ],
+          [
+            "2026-12-24 11:21",
+            168.0
+          ],
+          [
+            "2026-12-24 11:22",
+            168.04
+          ],
+          [
+            "2026-12-24 11:23",
             168.09
+          ],
+          [
+            "2026-12-24 11:24",
+            168.07
+          ],
+          [
+            "2026-12-24 11:25",
+            168.1
+          ],
+          [
+            "2026-12-24 11:26",
+            168.04
+          ],
+          [
+            "2026-12-24 11:27",
+            168.08
+          ],
+          [
+            "2026-12-24 11:28",
+            168.1
+          ],
+          [
+            "2026-12-24 11:29",
+            168.07
+          ],
+          [
+            "2026-12-24 11:30",
+            168.1
+          ],
+          [
+            "2026-12-24 11:31",
+            168.11
+          ],
+          [
+            "2026-12-24 11:32",
+            168.13
+          ],
+          [
+            "2026-12-24 11:33",
+            168.08
+          ],
+          [
+            "2026-12-24 11:34",
+            168.1
+          ],
+          [
+            "2026-12-24 11:35",
+            168.04
+          ],
+          [
+            "2026-12-24 11:36",
+            167.89
+          ],
+          [
+            "2026-12-24 11:37",
+            167.91
+          ],
+          [
+            "2026-12-24 11:38",
+            167.83
+          ],
+          [
+            "2026-12-24 11:39",
+            167.81
+          ],
+          [
+            "2026-12-24 11:40",
+            167.77
+          ],
+          [
+            "2026-12-24 11:41",
+            167.82
+          ],
+          [
+            "2026-12-24 11:42",
+            167.83
+          ],
+          [
+            "2026-12-24 11:43",
+            167.86
+          ],
+          [
+            "2026-12-24 11:44",
+            167.85
+          ],
+          [
+            "2026-12-24 11:45",
+            167.77
+          ],
+          [
+            "2026-12-24 11:46",
+            167.83
+          ],
+          [
+            "2026-12-24 11:47",
+            167.89
+          ],
+          [
+            "2026-12-24 11:48",
+            167.88
+          ],
+          [
+            "2026-12-24 11:49",
+            167.85
+          ],
+          [
+            "2026-12-24 11:50",
+            167.84
+          ],
+          [
+            "2026-12-24 11:51",
+            167.84
+          ],
+          [
+            "2026-12-24 11:52",
+            167.87
+          ],
+          [
+            "2026-12-24 11:53",
+            167.85
+          ],
+          [
+            "2026-12-24 11:54",
+            167.89
+          ],
+          [
+            "2026-12-24 11:55",
+            167.84
+          ],
+          [
+            "2026-12-24 11:56",
+            167.87
+          ],
+          [
+            "2026-12-24 11:57",
+            167.88
+          ],
+          [
+            "2026-12-24 11:58",
+            167.89
+          ],
+          [
+            "2026-12-24 11:59",
+            167.88
+          ],
+          [
+            "2026-12-24 12:00",
+            167.9
+          ],
+          [
+            "2026-12-24 12:01",
+            167.93
+          ],
+          [
+            "2026-12-24 12:02",
+            168.03
+          ],
+          [
+            "2026-12-24 12:03",
+            168.05
+          ],
+          [
+            "2026-12-24 12:04",
+            168.07
+          ],
+          [
+            "2026-12-24 12:05",
+            168.04
+          ],
+          [
+            "2026-12-24 12:06",
+            168.0
+          ],
+          [
+            "2026-12-24 12:07",
+            168.01
+          ],
+          [
+            "2026-12-24 12:08",
+            168.05
+          ],
+          [
+            "2026-12-24 12:09",
+            168.06
+          ],
+          [
+            "2026-12-24 12:10",
+            168.03
+          ],
+          [
+            "2026-12-24 12:11",
+            167.91
+          ],
+          [
+            "2026-12-24 12:12",
+            167.87
+          ],
+          [
+            "2026-12-24 12:13",
+            167.81
+          ],
+          [
+            "2026-12-24 12:14",
+            167.84
+          ],
+          [
+            "2026-12-24 12:15",
+            167.9
+          ],
+          [
+            "2026-12-24 12:16",
+            167.88
+          ],
+          [
+            "2026-12-24 12:17",
+            167.87
+          ],
+          [
+            "2026-12-24 12:18",
+            167.85
+          ],
+          [
+            "2026-12-24 12:19",
+            167.85
+          ],
+          [
+            "2026-12-24 12:20",
+            167.94
+          ],
+          [
+            "2026-12-24 12:21",
+            167.91
+          ],
+          [
+            "2026-12-24 12:22",
+            167.89
+          ],
+          [
+            "2026-12-24 12:23",
+            167.82
+          ],
+          [
+            "2026-12-24 12:24",
+            167.9
+          ],
+          [
+            "2026-12-24 12:25",
+            167.86
+          ],
+          [
+            "2026-12-24 12:26",
+            167.88
+          ],
+          [
+            "2026-12-24 12:27",
+            167.93
+          ],
+          [
+            "2026-12-24 12:28",
+            167.91
+          ],
+          [
+            "2026-12-24 12:29",
+            167.93
+          ],
+          [
+            "2026-12-24 12:30",
+            167.83
+          ],
+          [
+            "2026-12-24 12:31",
+            167.67
+          ],
+          [
+            "2026-12-24 12:32",
+            167.73
+          ],
+          [
+            "2026-12-24 12:33",
+            167.75
+          ],
+          [
+            "2026-12-24 12:34",
+            167.72
+          ],
+          [
+            "2026-12-24 12:35",
+            167.71
+          ],
+          [
+            "2026-12-24 12:36",
+            167.71
+          ],
+          [
+            "2026-12-24 12:37",
+            167.72
+          ],
+          [
+            "2026-12-24 12:38",
+            167.59
+          ],
+          [
+            "2026-12-24 12:39",
+            167.58
+          ],
+          [
+            "2026-12-24 12:40",
+            167.53
+          ],
+          [
+            "2026-12-24 12:41",
+            167.3
+          ],
+          [
+            "2026-12-24 12:42",
+            167.28
+          ],
+          [
+            "2026-12-24 12:43",
+            167.3
+          ],
+          [
+            "2026-12-24 12:44",
+            167.34
+          ],
+          [
+            "2026-12-24 12:45",
+            167.34
           ]
         ],
         "week": [
@@ -44527,34 +46983,82 @@
           ],
           [
             "2026-12-24 11:15",
-            168.09
+            168.05
+          ],
+          [
+            "2026-12-24 11:20",
+            168.07
+          ],
+          [
+            "2026-12-24 11:25",
+            168.07
+          ],
+          [
+            "2026-12-24 11:30",
+            168.1
+          ],
+          [
+            "2026-12-24 11:35",
+            167.81
+          ],
+          [
+            "2026-12-24 11:40",
+            167.85
+          ],
+          [
+            "2026-12-24 11:45",
+            167.85
+          ],
+          [
+            "2026-12-24 11:50",
+            167.89
+          ],
+          [
+            "2026-12-24 11:55",
+            167.88
+          ],
+          [
+            "2026-12-24 12:00",
+            168.07
+          ],
+          [
+            "2026-12-24 12:05",
+            168.06
+          ],
+          [
+            "2026-12-24 12:10",
+            167.84
+          ],
+          [
+            "2026-12-24 12:15",
+            167.85
+          ],
+          [
+            "2026-12-24 12:20",
+            167.9
+          ],
+          [
+            "2026-12-24 12:25",
+            167.93
+          ],
+          [
+            "2026-12-24 12:30",
+            167.72
+          ],
+          [
+            "2026-12-24 12:35",
+            167.58
+          ],
+          [
+            "2026-12-24 12:40",
+            167.34
+          ],
+          [
+            "2026-12-24 12:45",
+            167.34
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            155.58
-          ],
-          [
-            "2026-11-24 11:30",
-            157.26
-          ],
-          [
-            "2026-11-24 12:30",
-            157.24
-          ],
-          [
-            "2026-11-24 13:30",
-            157.11
-          ],
-          [
-            "2026-11-24 14:30",
-            156.05
-          ],
-          [
-            "2026-11-24 15:30",
-            157.07
-          ],
           [
             "2026-11-25 09:30",
             149.12
@@ -45105,7 +47609,15 @@
           ],
           [
             "2026-12-24 10:30",
-            168.09
+            168.07
+          ],
+          [
+            "2026-12-24 11:30",
+            167.93
+          ],
+          [
+            "2026-12-24 12:30",
+            167.34
           ]
         ]
       }
@@ -45115,9 +47627,9 @@
       "name": "Vanguard Information Technology",
       "category": "Technology",
       "is_etf": true,
-      "price": 109.25,
-      "drawdown": -0.1744994642583806,
-      "thesis": "Vanguard Information Technology is down 17% from its 52-week high but is still in a long-term uptrend (3y +81%, 5y +111%) \u2014 a pullback on a quality Technology fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
+      "price": 108.91,
+      "drawdown": -0.1664625746211541,
+      "thesis": "Vanguard Information Technology is down 17% from its 52-week high but is still in a long-term uptrend (3y +83%, 5y +113%) \u2014 a pullback on a quality Technology fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
       "stats": [
         {
           "label": "Down from high",
@@ -45129,11 +47641,11 @@
         },
         {
           "label": "3-yr return",
-          "value": "+81%"
+          "value": "+83%"
         },
         {
           "label": "5-yr return",
-          "value": "+111%"
+          "value": "+113%"
         },
         {
           "label": "Category",
@@ -50163,7 +52675,7 @@
         ],
         [
           "2026-12-24",
-          109.25
+          108.91
         ]
       ],
       "intraday": {
@@ -50542,7 +53054,7 @@
           ],
           [
             "2026-12-24 11:03",
-            109.19
+            109.2
           ],
           [
             "2026-12-24 11:04",
@@ -50598,7 +53110,359 @@
           ],
           [
             "2026-12-24 11:17",
+            109.26
+          ],
+          [
+            "2026-12-24 11:18",
             109.25
+          ],
+          [
+            "2026-12-24 11:19",
+            109.24
+          ],
+          [
+            "2026-12-24 11:20",
+            109.2
+          ],
+          [
+            "2026-12-24 11:21",
+            109.21
+          ],
+          [
+            "2026-12-24 11:22",
+            109.24
+          ],
+          [
+            "2026-12-24 11:23",
+            109.25
+          ],
+          [
+            "2026-12-24 11:24",
+            109.26
+          ],
+          [
+            "2026-12-24 11:25",
+            109.27
+          ],
+          [
+            "2026-12-24 11:26",
+            109.25
+          ],
+          [
+            "2026-12-24 11:27",
+            109.27
+          ],
+          [
+            "2026-12-24 11:28",
+            109.29
+          ],
+          [
+            "2026-12-24 11:29",
+            109.26
+          ],
+          [
+            "2026-12-24 11:30",
+            109.28
+          ],
+          [
+            "2026-12-24 11:31",
+            109.28
+          ],
+          [
+            "2026-12-24 11:32",
+            109.31
+          ],
+          [
+            "2026-12-24 11:33",
+            109.27
+          ],
+          [
+            "2026-12-24 11:34",
+            109.28
+          ],
+          [
+            "2026-12-24 11:35",
+            109.25
+          ],
+          [
+            "2026-12-24 11:36",
+            109.15
+          ],
+          [
+            "2026-12-24 11:37",
+            109.17
+          ],
+          [
+            "2026-12-24 11:38",
+            109.1
+          ],
+          [
+            "2026-12-24 11:39",
+            109.1
+          ],
+          [
+            "2026-12-24 11:40",
+            109.09
+          ],
+          [
+            "2026-12-24 11:41",
+            109.12
+          ],
+          [
+            "2026-12-24 11:42",
+            109.11
+          ],
+          [
+            "2026-12-24 11:43",
+            109.12
+          ],
+          [
+            "2026-12-24 11:44",
+            109.11
+          ],
+          [
+            "2026-12-24 11:45",
+            109.06
+          ],
+          [
+            "2026-12-24 11:46",
+            109.1
+          ],
+          [
+            "2026-12-24 11:47",
+            109.14
+          ],
+          [
+            "2026-12-24 11:48",
+            109.14
+          ],
+          [
+            "2026-12-24 11:49",
+            109.12
+          ],
+          [
+            "2026-12-24 11:50",
+            109.11
+          ],
+          [
+            "2026-12-24 11:51",
+            109.12
+          ],
+          [
+            "2026-12-24 11:52",
+            109.16
+          ],
+          [
+            "2026-12-24 11:53",
+            109.12
+          ],
+          [
+            "2026-12-24 11:54",
+            109.15
+          ],
+          [
+            "2026-12-24 11:55",
+            109.12
+          ],
+          [
+            "2026-12-24 11:56",
+            109.14
+          ],
+          [
+            "2026-12-24 11:57",
+            109.15
+          ],
+          [
+            "2026-12-24 11:58",
+            109.15
+          ],
+          [
+            "2026-12-24 11:59",
+            109.14
+          ],
+          [
+            "2026-12-24 12:00",
+            109.15
+          ],
+          [
+            "2026-12-24 12:01",
+            109.17
+          ],
+          [
+            "2026-12-24 12:02",
+            109.23
+          ],
+          [
+            "2026-12-24 12:03",
+            109.25
+          ],
+          [
+            "2026-12-24 12:04",
+            109.24
+          ],
+          [
+            "2026-12-24 12:05",
+            109.25
+          ],
+          [
+            "2026-12-24 12:06",
+            109.21
+          ],
+          [
+            "2026-12-24 12:07",
+            109.21
+          ],
+          [
+            "2026-12-24 12:08",
+            109.25
+          ],
+          [
+            "2026-12-24 12:09",
+            109.27
+          ],
+          [
+            "2026-12-24 12:10",
+            109.23
+          ],
+          [
+            "2026-12-24 12:11",
+            109.17
+          ],
+          [
+            "2026-12-24 12:12",
+            109.12
+          ],
+          [
+            "2026-12-24 12:13",
+            109.1
+          ],
+          [
+            "2026-12-24 12:14",
+            109.11
+          ],
+          [
+            "2026-12-24 12:15",
+            109.14
+          ],
+          [
+            "2026-12-24 12:16",
+            109.12
+          ],
+          [
+            "2026-12-24 12:17",
+            109.14
+          ],
+          [
+            "2026-12-24 12:18",
+            109.11
+          ],
+          [
+            "2026-12-24 12:19",
+            109.11
+          ],
+          [
+            "2026-12-24 12:20",
+            109.17
+          ],
+          [
+            "2026-12-24 12:21",
+            109.15
+          ],
+          [
+            "2026-12-24 12:22",
+            109.14
+          ],
+          [
+            "2026-12-24 12:23",
+            109.1
+          ],
+          [
+            "2026-12-24 12:24",
+            109.13
+          ],
+          [
+            "2026-12-24 12:25",
+            109.1
+          ],
+          [
+            "2026-12-24 12:26",
+            109.13
+          ],
+          [
+            "2026-12-24 12:27",
+            109.17
+          ],
+          [
+            "2026-12-24 12:28",
+            109.14
+          ],
+          [
+            "2026-12-24 12:29",
+            109.16
+          ],
+          [
+            "2026-12-24 12:30",
+            109.1
+          ],
+          [
+            "2026-12-24 12:31",
+            109.01
+          ],
+          [
+            "2026-12-24 12:32",
+            109.04
+          ],
+          [
+            "2026-12-24 12:33",
+            109.04
+          ],
+          [
+            "2026-12-24 12:34",
+            109.03
+          ],
+          [
+            "2026-12-24 12:35",
+            109.02
+          ],
+          [
+            "2026-12-24 12:36",
+            109.02
+          ],
+          [
+            "2026-12-24 12:37",
+            109.04
+          ],
+          [
+            "2026-12-24 12:38",
+            108.94
+          ],
+          [
+            "2026-12-24 12:39",
+            108.95
+          ],
+          [
+            "2026-12-24 12:40",
+            108.93
+          ],
+          [
+            "2026-12-24 12:41",
+            108.78
+          ],
+          [
+            "2026-12-24 12:42",
+            108.77
+          ],
+          [
+            "2026-12-24 12:43",
+            108.76
+          ],
+          [
+            "2026-12-24 12:44",
+            108.8
+          ],
+          [
+            "2026-12-24 12:45",
+            108.81
           ]
         ],
         "week": [
@@ -51936,34 +54800,82 @@
           ],
           [
             "2026-12-24 11:15",
-            109.25
+            109.24
+          ],
+          [
+            "2026-12-24 11:20",
+            109.26
+          ],
+          [
+            "2026-12-24 11:25",
+            109.26
+          ],
+          [
+            "2026-12-24 11:30",
+            109.28
+          ],
+          [
+            "2026-12-24 11:35",
+            109.1
+          ],
+          [
+            "2026-12-24 11:40",
+            109.11
+          ],
+          [
+            "2026-12-24 11:45",
+            109.12
+          ],
+          [
+            "2026-12-24 11:50",
+            109.15
+          ],
+          [
+            "2026-12-24 11:55",
+            109.14
+          ],
+          [
+            "2026-12-24 12:00",
+            109.24
+          ],
+          [
+            "2026-12-24 12:05",
+            109.27
+          ],
+          [
+            "2026-12-24 12:10",
+            109.11
+          ],
+          [
+            "2026-12-24 12:15",
+            109.11
+          ],
+          [
+            "2026-12-24 12:20",
+            109.13
+          ],
+          [
+            "2026-12-24 12:25",
+            109.16
+          ],
+          [
+            "2026-12-24 12:30",
+            109.03
+          ],
+          [
+            "2026-12-24 12:35",
+            108.95
+          ],
+          [
+            "2026-12-24 12:40",
+            108.8
+          ],
+          [
+            "2026-12-24 12:45",
+            108.81
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            102.43
-          ],
-          [
-            "2026-11-24 11:30",
-            103.47
-          ],
-          [
-            "2026-11-24 12:30",
-            103.42
-          ],
-          [
-            "2026-11-24 13:30",
-            103.32
-          ],
-          [
-            "2026-11-24 14:30",
-            102.66
-          ],
-          [
-            "2026-11-24 15:30",
-            103.33
-          ],
           [
             "2026-11-25 09:30",
             98.34
@@ -52514,7 +55426,15 @@
           ],
           [
             "2026-12-24 10:30",
-            109.25
+            109.26
+          ],
+          [
+            "2026-12-24 11:30",
+            109.16
+          ],
+          [
+            "2026-12-24 12:30",
+            108.81
           ]
         ]
       }
@@ -52524,9 +55444,9 @@
       "name": "Vanguard FTSE Emerging Markets",
       "category": "Emerging markets",
       "is_etf": true,
-      "price": 52.62,
-      "drawdown": -0.15266493337666553,
-      "thesis": "Vanguard FTSE Emerging Markets is down 15% from its 52-week high but is still in a long-term uptrend (3y +35%, 5y +21%) \u2014 a pullback on a quality Emerging markets fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
+      "price": 52.53,
+      "drawdown": -0.14640883977900554,
+      "thesis": "Vanguard FTSE Emerging Markets is down 15% from its 52-week high but is still in a long-term uptrend (3y +36%, 5y +21%) \u2014 a pullback on a quality Emerging markets fund, not a breakdown. (Funds are screened on trend + dip, not DCF \u2014 an ETF has no earnings.)",
       "stats": [
         {
           "label": "Down from high",
@@ -52538,7 +55458,7 @@
         },
         {
           "label": "3-yr return",
-          "value": "+35%"
+          "value": "+36%"
         },
         {
           "label": "5-yr return",
@@ -57572,7 +60492,7 @@
         ],
         [
           "2026-12-24",
-          52.62
+          52.53
         ]
       ],
       "intraday": {
@@ -57951,7 +60871,7 @@
           ],
           [
             "2026-12-24 11:03",
-            52.59
+            52.6
           ],
           [
             "2026-12-24 11:04",
@@ -58007,7 +60927,359 @@
           ],
           [
             "2026-12-24 11:17",
+            52.63
+          ],
+          [
+            "2026-12-24 11:18",
             52.62
+          ],
+          [
+            "2026-12-24 11:19",
+            52.63
+          ],
+          [
+            "2026-12-24 11:20",
+            52.62
+          ],
+          [
+            "2026-12-24 11:21",
+            52.62
+          ],
+          [
+            "2026-12-24 11:22",
+            52.63
+          ],
+          [
+            "2026-12-24 11:23",
+            52.63
+          ],
+          [
+            "2026-12-24 11:24",
+            52.63
+          ],
+          [
+            "2026-12-24 11:25",
+            52.63
+          ],
+          [
+            "2026-12-24 11:26",
+            52.64
+          ],
+          [
+            "2026-12-24 11:27",
+            52.63
+          ],
+          [
+            "2026-12-24 11:28",
+            52.63
+          ],
+          [
+            "2026-12-24 11:29",
+            52.62
+          ],
+          [
+            "2026-12-24 11:30",
+            52.63
+          ],
+          [
+            "2026-12-24 11:31",
+            52.63
+          ],
+          [
+            "2026-12-24 11:32",
+            52.63
+          ],
+          [
+            "2026-12-24 11:33",
+            52.64
+          ],
+          [
+            "2026-12-24 11:34",
+            52.63
+          ],
+          [
+            "2026-12-24 11:35",
+            52.62
+          ],
+          [
+            "2026-12-24 11:36",
+            52.6
+          ],
+          [
+            "2026-12-24 11:37",
+            52.59
+          ],
+          [
+            "2026-12-24 11:38",
+            52.58
+          ],
+          [
+            "2026-12-24 11:39",
+            52.58
+          ],
+          [
+            "2026-12-24 11:40",
+            52.57
+          ],
+          [
+            "2026-12-24 11:41",
+            52.58
+          ],
+          [
+            "2026-12-24 11:42",
+            52.58
+          ],
+          [
+            "2026-12-24 11:43",
+            52.58
+          ],
+          [
+            "2026-12-24 11:44",
+            52.58
+          ],
+          [
+            "2026-12-24 11:45",
+            52.58
+          ],
+          [
+            "2026-12-24 11:46",
+            52.58
+          ],
+          [
+            "2026-12-24 11:47",
+            52.6
+          ],
+          [
+            "2026-12-24 11:48",
+            52.6
+          ],
+          [
+            "2026-12-24 11:49",
+            52.6
+          ],
+          [
+            "2026-12-24 11:50",
+            52.59
+          ],
+          [
+            "2026-12-24 11:51",
+            52.6
+          ],
+          [
+            "2026-12-24 11:52",
+            52.6
+          ],
+          [
+            "2026-12-24 11:53",
+            52.6
+          ],
+          [
+            "2026-12-24 11:54",
+            52.6
+          ],
+          [
+            "2026-12-24 11:55",
+            52.6
+          ],
+          [
+            "2026-12-24 11:56",
+            52.6
+          ],
+          [
+            "2026-12-24 11:57",
+            52.6
+          ],
+          [
+            "2026-12-24 11:58",
+            52.6
+          ],
+          [
+            "2026-12-24 11:59",
+            52.62
+          ],
+          [
+            "2026-12-24 12:00",
+            52.62
+          ],
+          [
+            "2026-12-24 12:01",
+            52.63
+          ],
+          [
+            "2026-12-24 12:02",
+            52.63
+          ],
+          [
+            "2026-12-24 12:03",
+            52.63
+          ],
+          [
+            "2026-12-24 12:04",
+            52.63
+          ],
+          [
+            "2026-12-24 12:05",
+            52.63
+          ],
+          [
+            "2026-12-24 12:06",
+            52.63
+          ],
+          [
+            "2026-12-24 12:07",
+            52.63
+          ],
+          [
+            "2026-12-24 12:08",
+            52.63
+          ],
+          [
+            "2026-12-24 12:09",
+            52.63
+          ],
+          [
+            "2026-12-24 12:10",
+            52.63
+          ],
+          [
+            "2026-12-24 12:11",
+            52.62
+          ],
+          [
+            "2026-12-24 12:12",
+            52.6
+          ],
+          [
+            "2026-12-24 12:13",
+            52.59
+          ],
+          [
+            "2026-12-24 12:14",
+            52.6
+          ],
+          [
+            "2026-12-24 12:15",
+            52.6
+          ],
+          [
+            "2026-12-24 12:16",
+            52.6
+          ],
+          [
+            "2026-12-24 12:17",
+            52.62
+          ],
+          [
+            "2026-12-24 12:18",
+            52.61
+          ],
+          [
+            "2026-12-24 12:19",
+            52.61
+          ],
+          [
+            "2026-12-24 12:20",
+            52.63
+          ],
+          [
+            "2026-12-24 12:21",
+            52.62
+          ],
+          [
+            "2026-12-24 12:22",
+            52.62
+          ],
+          [
+            "2026-12-24 12:23",
+            52.62
+          ],
+          [
+            "2026-12-24 12:24",
+            52.62
+          ],
+          [
+            "2026-12-24 12:25",
+            52.62
+          ],
+          [
+            "2026-12-24 12:26",
+            52.62
+          ],
+          [
+            "2026-12-24 12:27",
+            52.65
+          ],
+          [
+            "2026-12-24 12:28",
+            52.63
+          ],
+          [
+            "2026-12-24 12:29",
+            52.63
+          ],
+          [
+            "2026-12-24 12:30",
+            52.63
+          ],
+          [
+            "2026-12-24 12:31",
+            52.6
+          ],
+          [
+            "2026-12-24 12:32",
+            52.6
+          ],
+          [
+            "2026-12-24 12:33",
+            52.62
+          ],
+          [
+            "2026-12-24 12:34",
+            52.6
+          ],
+          [
+            "2026-12-24 12:35",
+            52.61
+          ],
+          [
+            "2026-12-24 12:36",
+            52.6
+          ],
+          [
+            "2026-12-24 12:37",
+            52.6
+          ],
+          [
+            "2026-12-24 12:38",
+            52.56
+          ],
+          [
+            "2026-12-24 12:39",
+            52.56
+          ],
+          [
+            "2026-12-24 12:40",
+            52.55
+          ],
+          [
+            "2026-12-24 12:41",
+            52.53
+          ],
+          [
+            "2026-12-24 12:42",
+            52.53
+          ],
+          [
+            "2026-12-24 12:43",
+            52.51
+          ],
+          [
+            "2026-12-24 12:44",
+            52.51
+          ],
+          [
+            "2026-12-24 12:45",
+            52.52
           ]
         ],
         "week": [
@@ -59345,34 +62617,82 @@
           ],
           [
             "2026-12-24 11:15",
+            52.63
+          ],
+          [
+            "2026-12-24 11:20",
+            52.63
+          ],
+          [
+            "2026-12-24 11:25",
             52.62
+          ],
+          [
+            "2026-12-24 11:30",
+            52.63
+          ],
+          [
+            "2026-12-24 11:35",
+            52.58
+          ],
+          [
+            "2026-12-24 11:40",
+            52.58
+          ],
+          [
+            "2026-12-24 11:45",
+            52.6
+          ],
+          [
+            "2026-12-24 11:50",
+            52.6
+          ],
+          [
+            "2026-12-24 11:55",
+            52.62
+          ],
+          [
+            "2026-12-24 12:00",
+            52.63
+          ],
+          [
+            "2026-12-24 12:05",
+            52.63
+          ],
+          [
+            "2026-12-24 12:10",
+            52.6
+          ],
+          [
+            "2026-12-24 12:15",
+            52.61
+          ],
+          [
+            "2026-12-24 12:20",
+            52.62
+          ],
+          [
+            "2026-12-24 12:25",
+            52.63
+          ],
+          [
+            "2026-12-24 12:30",
+            52.6
+          ],
+          [
+            "2026-12-24 12:35",
+            52.56
+          ],
+          [
+            "2026-12-24 12:40",
+            52.51
+          ],
+          [
+            "2026-12-24 12:45",
+            52.52
           ]
         ],
         "month": [
-          [
-            "2026-11-24 10:30",
-            52.59
-          ],
-          [
-            "2026-11-24 11:30",
-            52.74
-          ],
-          [
-            "2026-11-24 12:30",
-            52.83
-          ],
-          [
-            "2026-11-24 13:30",
-            52.87
-          ],
-          [
-            "2026-11-24 14:30",
-            52.73
-          ],
-          [
-            "2026-11-24 15:30",
-            52.87
-          ],
           [
             "2026-11-25 09:30",
             51.26
@@ -59924,10 +63244,17 @@
           [
             "2026-12-24 10:30",
             52.62
+          ],
+          [
+            "2026-12-24 11:30",
+            52.63
+          ],
+          [
+            "2026-12-24 12:30",
+            52.52
           ]
         ]
       }
     }
-  ],
-  "price_as_of": "2026-12-24 16:17Z"
+  ]
 }
