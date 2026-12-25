@@ -1413,7 +1413,7 @@
           ],
           [
             "2026-12-21 15:50",
-            219.47
+            219.46
           ],
           [
             "2026-12-21 15:55",
@@ -2439,7 +2439,7 @@
           ],
           [
             "2026-12-08 15:30",
-            252.0
+            251.99
           ],
           [
             "2026-12-09 09:30",
@@ -7978,6 +7978,12 @@
       ],
       "news": [
         {
+          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "publisher": "Motley Fool",
+          "date": "2026-12-25",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/"
+        },
+        {
           "title": "Accenture Stock And Other IT Services Names In Focus As Cybersecurity Spending Grows",
           "publisher": "Simply Wall St.",
           "date": "2026-12-24",
@@ -8018,12 +8024,6 @@
           "publisher": "Barchart",
           "date": "2026-12-22",
           "link": "https://www.barchart.com/story/news/9395982/dear-cybersecurity-industry-meet-your-new-12-billion-challenger"
-        },
-        {
-          "title": "Tuesday\u2019s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",
-          "publisher": "24/7 Wall St.",
-          "date": "2026-12-22",
-          "link": "https://247wallst.com/investing/2026/12/22/tuesdays-biggest-dividend-stock-calls-from-wall-street-accenture-johnson-johnson-verizon-and-more/"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>90.9% / 9.1%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 590M shares = <b>$292.26/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$331</td><td>$279</td><td>$242</td></tr><tr><td>growth 6.9%</td><td>$346</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$355</td><td>$300</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -14607,7 +14607,7 @@
         ],
         [
           "2025-10-02",
-          371.46
+          371.47
         ],
         [
           "2025-10-03",
@@ -16049,10 +16049,10 @@
           "link": "https://finance.yahoo.com/energy/articles/gev-gain-growing-demand-sustainable-144100117.html"
         },
         {
-          "title": "Eaton (ETN) Falls More Steeply Than Broader Market: What Investors Need to Know",
-          "publisher": "Zacks",
-          "date": "2026-12-22",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-etn-falls-more-steeply-215005774.html"
+          "title": "\u2018Elon, you were right\u2019: Jim Cramer backs Musk\u2019s solar plan to power AI as the grid strains. Cash in on the next AI boom",
+          "publisher": "Moneywise",
+          "date": "2026-12-23",
+          "link": "https://finance.yahoo.com/energy/articles/elon-were-jim-cramer-backs-134500295.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.165</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.1% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.5% / 7.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.095</td><td>$3.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.199</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.313</td><td>$2.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.438</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.575</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$60.3B</b> \u2192\n   PV <b>$38.3B</b></p>\n<p>Enterprise value <b>$52.8B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$42.9B</b><br>\n   \u00f7 388M shares = <b>$110.48/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$126</td><td>$105</td><td>$88</td></tr><tr><td>growth 8.0%</td><td>$133</td><td><b>$110</b></td><td>$93</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -18416,7 +18416,7 @@
           ],
           [
             "2026-12-03 15:30",
-            63.12
+            63.11
           ],
           [
             "2026-12-04 09:30",
@@ -24041,6 +24041,12 @@
       ],
       "news": [
         {
+          "title": "The FDA Gives Moderna\u2019s Cancer Vaccine Priority Review. After the S&P 500\u2019s Best Run of 2026, Is It Priced In?",
+          "publisher": "TIKR",
+          "date": "2026-12-25",
+          "link": "https://www.tikr.com/blog/the-fda-gives-modernas-cancer-vaccine-priority-review-after-the-sp-500s-best-run-of-2026-is-it-priced-in?ref=yahoofinance&tlnk=yf-261225-m847qfmj"
+        },
+        {
           "title": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways.",
           "publisher": "Barchart",
           "date": "2026-12-24",
@@ -24081,12 +24087,6 @@
           "publisher": "TIKR",
           "date": "2026-12-23",
           "link": "https://www.tikr.com/blog/moderna-soars-14-in-a-week-on-cancer-vaccine-wins-its-valuation-is-hard-to-justify-per-rbc?ref=yahoofinance&tlnk=yf-261223-5w76h7h3"
-        },
-        {
-          "title": "Where Could Pfizer's Next Growth Come From?",
-          "publisher": "Trefis",
-          "date": "2026-12-22",
-          "link": "https://www.trefis.com/stock/pfe/articles/637534/where-could-pfizer-s-next-growth-come-from/2026-12-22"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$12.7B</b> \u00b7\n   growth applied <b>5.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>0.186</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>71.0% / 29.0%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>5.9%</td><td>$13.5B</td><td>1.090</td><td>$12.4B</td></tr><tr><td>Y2</td><td>5.0%</td><td>$14.2B</td><td>1.188</td><td>$11.9B</td></tr><tr><td>Y3</td><td>4.2%</td><td>$14.8B</td><td>1.295</td><td>$11.4B</td></tr><tr><td>Y4</td><td>3.3%</td><td>$15.3B</td><td>1.412</td><td>$10.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$15.6B</td><td>1.539</td><td>$10.2B</td></tr></table>\n<p>Sum of PV (explicit): <b>$56.7B</b> \u00b7\n   terminal value <b>$246.8B</b> \u2192\n   PV <b>$160.4B</b></p>\n<p>Enterprise value <b>$217.1B</b> \u2212 debt $47.1B\n   + cash $10.2B = equity <b>$180.2B</b><br>\n   \u00f7 2,044M shares = <b>$88.14/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 3.9%</td><td>$102</td><td>$83</td><td>$70</td></tr><tr><td>growth 5.9%</td><td>$108</td><td><b>$88</b></td><td>$74</td></tr><tr><td>growth 7.9%</td><td>$113</td><td>$93</td><td>$78</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -29997,7 +29997,7 @@
           ],
           [
             "2026-12-18 10:40",
-            332.61
+            332.62
           ],
           [
             "2026-12-18 10:45",
@@ -30753,7 +30753,7 @@
           ],
           [
             "2026-12-22 13:25",
-            328.77
+            328.76
           ],
           [
             "2026-12-22 13:30",
@@ -31185,7 +31185,7 @@
           ],
           [
             "2026-12-23 15:55",
-            331.29
+            331.28
           ],
           [
             "2026-12-24 09:30",
@@ -31375,7 +31375,7 @@
           ],
           [
             "2026-11-25 15:30",
-            327.43
+            327.48
           ],
           [
             "2026-11-27 09:30",
@@ -31447,7 +31447,7 @@
           ],
           [
             "2026-12-02 09:30",
-            333.43
+            333.44
           ],
           [
             "2026-12-02 10:30",
@@ -31779,7 +31779,7 @@
           ],
           [
             "2026-12-17 15:30",
-            339.15
+            339.14
           ],
           [
             "2026-12-18 09:30",
@@ -31851,7 +31851,7 @@
           ],
           [
             "2026-12-22 12:30",
-            328.77
+            328.76
           ],
           [
             "2026-12-22 13:30",
@@ -31891,7 +31891,7 @@
           ],
           [
             "2026-12-23 15:30",
-            331.29
+            331.28
           ],
           [
             "2026-12-24 09:30",
@@ -33721,7 +33721,7 @@
         ],
         [
           "2023-10-03",
-          140.69
+          140.68
         ],
         [
           "2023-10-04",
@@ -38010,7 +38010,7 @@
           ],
           [
             "2026-12-18 13:40",
-            468.54
+            468.51
           ],
           [
             "2026-12-18 13:45",
@@ -38170,7 +38170,7 @@
           ],
           [
             "2026-12-21 10:30",
-            462.05
+            462.06
           ],
           [
             "2026-12-21 10:35",
@@ -38246,7 +38246,7 @@
           ],
           [
             "2026-12-21 12:05",
-            460.17
+            460.18
           ],
           [
             "2026-12-21 12:10",
@@ -38754,7 +38754,7 @@
           ],
           [
             "2026-12-23 09:40",
-            443.66
+            443.7
           ],
           [
             "2026-12-23 09:45",
@@ -39460,7 +39460,7 @@
           ],
           [
             "2026-12-08 15:30",
-            422.89
+            422.86
           ],
           [
             "2026-12-09 09:30",
@@ -39512,7 +39512,7 @@
           ],
           [
             "2026-12-10 14:30",
-            418.25
+            418.27
           ],
           [
             "2026-12-10 15:30",
@@ -39572,7 +39572,7 @@
           ],
           [
             "2026-12-14 15:30",
-            414.7
+            414.73
           ],
           [
             "2026-12-15 09:30",
@@ -63225,5 +63225,5 @@
       }
     }
   ],
-  "price_as_of": "2026-12-25 10:08Z"
+  "price_as_of": "2026-12-25 17:34Z"
 }
