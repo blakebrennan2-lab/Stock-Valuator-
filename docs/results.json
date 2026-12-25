@@ -7,7 +7,7 @@
       "name": "Accenture plc",
       "price": 225.76,
       "intrinsic": 266.41826935693865,
-      "upside": 0.15261066538370915,
+      "upside": 0.15261068600228037,
       "confidence": "medium",
       "range_low": 240.57821724988563,
       "range_high": 292.25832146399165,
@@ -3044,7 +3044,7 @@
         ],
         [
           "2022-03-25",
-          300.93
+          300.94
         ],
         [
           "2022-03-28",
@@ -4080,7 +4080,7 @@
         ],
         [
           "2023-04-06",
-          262.61
+          262.6
         ],
         [
           "2023-04-10",
@@ -5032,7 +5032,7 @@
         ],
         [
           "2024-03-19",
-          357.89
+          357.9
         ],
         [
           "2024-03-20",
@@ -7809,6 +7809,10 @@
         [
           "2026-12-23",
           223.89
+        ],
+        [
+          "2026-12-24",
+          225.76
         ]
       ],
       "stats": [
@@ -8031,7 +8035,7 @@
       "name": "Eaton Corporation plc",
       "price": 335.28,
       "intrinsic": 358.00821154999994,
-      "upside": 0.06348516826359363,
+      "upside": 0.0634851716733006,
       "confidence": "low",
       "range_low": 358.00821154999994,
       "range_high": 358.00821154999994,
@@ -11087,7 +11091,7 @@
         ],
         [
           "2022-03-31",
-          141.39
+          141.38
         ],
         [
           "2022-04-01",
@@ -15836,6 +15840,10 @@
         [
           "2026-12-23",
           335.89
+        ],
+        [
+          "2026-12-24",
+          335.28
         ]
       ],
       "stats": [
@@ -16041,10 +16049,10 @@
           "link": "https://finance.yahoo.com/energy/articles/gev-gain-growing-demand-sustainable-144100117.html"
         },
         {
-          "title": "\u2018Elon, you were right\u2019: Jim Cramer backs Musk\u2019s solar plan to power AI as the grid strains. Cash in on the next AI boom",
-          "publisher": "Moneywise",
-          "date": "2026-12-23",
-          "link": "https://finance.yahoo.com/energy/articles/elon-were-jim-cramer-backs-134500295.html"
+          "title": "Eaton (ETN) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "publisher": "Zacks",
+          "date": "2026-12-22",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-etn-falls-more-steeply-215005774.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.165</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.1% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.5% / 7.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.095</td><td>$3.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.199</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.313</td><td>$2.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.438</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.575</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$60.3B</b> \u2192\n   PV <b>$38.3B</b></p>\n<p>Enterprise value <b>$52.8B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$42.9B</b><br>\n   \u00f7 388M shares = <b>$110.48/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$126</td><td>$105</td><td>$88</td></tr><tr><td>growth 8.0%</td><td>$133</td><td><b>$110</b></td><td>$93</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -16056,7 +16064,7 @@
       "name": "Bristol-Myers Squibb Company",
       "price": 56.53,
       "intrinsic": 82.15168485261127,
-      "upside": 0.3118826460903298,
+      "upside": 0.31188266094946665,
       "confidence": "high",
       "range_low": 49.40923873877462,
       "range_high": 88.13645457717018,
@@ -23863,6 +23871,10 @@
         [
           "2026-12-23",
           56.1
+        ],
+        [
+          "2026-12-24",
+          56.53
         ]
       ],
       "stats": [
@@ -29133,6 +29145,10 @@
         [
           "2026-12-23",
           331.31
+        ],
+        [
+          "2026-12-24",
+          332.44
         ]
       ],
       "intraday": {
@@ -33705,7 +33721,7 @@
         ],
         [
           "2023-10-03",
-          140.68
+          140.69
         ],
         [
           "2023-10-04",
@@ -36942,6 +36958,10 @@
         [
           "2026-12-23",
           451.68
+        ],
+        [
+          "2026-12-24",
+          448.65
         ]
       ],
       "intraday": {
@@ -44815,6 +44835,10 @@
         [
           "2026-12-23",
           166.81
+        ],
+        [
+          "2026-12-24",
+          167.56
         ]
       ],
       "intraday": {
@@ -52624,6 +52648,10 @@
         [
           "2026-12-23",
           108.37
+        ],
+        [
+          "2026-12-24",
+          108.91
         ]
       ],
       "intraday": {
@@ -55744,7 +55772,7 @@
         ],
         [
           "2022-04-22",
-          38.05
+          38.04
         ],
         [
           "2022-04-25",
@@ -60433,6 +60461,10 @@
         [
           "2026-12-23",
           52.36
+        ],
+        [
+          "2026-12-24",
+          52.53
         ]
       ],
       "intraday": {
@@ -63193,5 +63225,5 @@
       }
     }
   ],
-  "price_as_of": "2026-12-25 02:20Z"
+  "price_as_of": "2026-12-25 10:08Z"
 }
