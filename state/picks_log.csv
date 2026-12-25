@@ -465,3 +465,6 @@ run_date,rank,symbol,name,price,intrinsic,margin_of_safety,confidence,n_models
 2026-12-24,1,ACN,Accenture plc,225.76,266.42,15.3%,medium,2
 2026-12-24,2,ETN,Eaton Corporation plc,335.28,358.01,6.3%,low,1
 2026-12-24,3,BMY,Bristol-Myers Squibb Company,56.53,82.15,31.2%,high,3
+2026-12-25,1,ACN,Accenture plc,225.76,266.42,15.3%,medium,2
+2026-12-25,2,ETN,Eaton Corporation plc,335.28,357.26,6.2%,low,1
+2026-12-25,3,BMY,Bristol-Myers Squibb Company,56.53,83.57,32.4%,high,3

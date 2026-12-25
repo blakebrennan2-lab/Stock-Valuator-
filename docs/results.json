@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "count": 3,
   "picks": [
     {
@@ -7,7 +7,7 @@
       "name": "Accenture plc",
       "price": 225.76,
       "intrinsic": 266.41826935693865,
-      "upside": 0.15261068600228037,
+      "upside": 0.15261066538370915,
       "confidence": "medium",
       "range_low": 240.57821724988563,
       "range_high": 292.25832146399165,
@@ -1413,7 +1413,7 @@
           ],
           [
             "2026-12-21 15:50",
-            219.46
+            219.47
           ],
           [
             "2026-12-21 15:55",
@@ -2439,7 +2439,7 @@
           ],
           [
             "2026-12-08 15:30",
-            251.99
+            252.0
           ],
           [
             "2026-12-09 09:30",
@@ -3044,7 +3044,7 @@
         ],
         [
           "2022-03-25",
-          300.94
+          300.93
         ],
         [
           "2022-03-28",
@@ -3456,7 +3456,7 @@
         ],
         [
           "2022-08-23",
-          283.48
+          283.49
         ],
         [
           "2022-08-24",
@@ -7892,7 +7892,7 @@
         },
         {
           "label": "Short interest",
-          "value": "3.8%",
+          "value": "3.6%",
           "src": "% of float sold short"
         }
       ],
@@ -8028,17 +8028,17 @@
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$9.9B</b> \u00b7\n   growth applied <b>6.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.017</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.4% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.7%</td></tr>\n<tr><td>Weights (E/D)</td><td>90.9% / 9.1%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>6.9%</td><td>$10.6B</td><td>1.090</td><td>$9.7B</td></tr><tr><td>Y2</td><td>5.8%</td><td>$11.2B</td><td>1.188</td><td>$9.5B</td></tr><tr><td>Y3</td><td>4.7%</td><td>$11.8B</td><td>1.295</td><td>$9.1B</td></tr><tr><td>Y4</td><td>3.6%</td><td>$12.2B</td><td>1.412</td><td>$8.6B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$12.5B</td><td>1.539</td><td>$8.1B</td></tr></table>\n<p>Sum of PV (explicit): <b>$45.0B</b> \u00b7\n   terminal value <b>$196.8B</b> \u2192\n   PV <b>$127.9B</b></p>\n<p>Enterprise value <b>$172.9B</b> \u2212 debt $13.4B\n   + cash $12.8B = equity <b>$172.4B</b><br>\n   \u00f7 590M shares = <b>$292.26/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 4.9%</td><td>$331</td><td>$279</td><td>$242</td></tr><tr><td>growth 6.9%</td><td>$346</td><td><b>$292</b></td><td>$253</td></tr><tr><td>growth 8.0%</td><td>$355</td><td>$300</td><td>$259</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
       "ddm_html": "\n<h4>DDM \u2014 dividend discount</h4>\n<p>Latest dividend <b>$4.9700</b> \u00b7 growth <b>5.4%</b>\n   \u00b7 discount rate <b>9.4%</b></p>\n<table><tr><th>Yr</th><th>Dividend</th><th>Disc</th><th>PV</th></tr><tr><td>Y1</td><td>$5.2374</td><td>1.094</td><td>$4.7881</td></tr><tr><td>Y2</td><td>$5.5193</td><td>1.197</td><td>$4.6128</td></tr><tr><td>Y3</td><td>$5.8163</td><td>1.309</td><td>$4.4440</td></tr><tr><td>Y4</td><td>$6.1293</td><td>1.432</td><td>$4.2813</td></tr><tr><td>Y5</td><td>$6.4591</td><td>1.566</td><td>$4.1246</td></tr></table>\n<p>Stage-1 PV <b>$22.25</b> \u00b7 terminal value\n   <b>$96.16</b> \u2192 PV <b>$61.40</b></p>\n<p>Two-stage value <b>$83.66/share</b>\n   (single-stage Gordon ref: $73.99)</p>\n",
-      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (2): <b>CTSH, IBM</b><br>\n   Basis: same industry & size \u2014 IT Consulting & Other Services</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ACN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.6x</b></td><td><b>10.4x</b></td><td><b>4.4x</b></td></tr><tr><td>CTSH<div class='peernm'>Cognizant Technology Solutions Corporation</div></td><td>11.1x</td><td>6.6x</td><td>1.8x</td></tr><tr><td>IBM<div class='peernm'>International Business Machines Corporation</div></td><td>24.3x</td><td>19.3x</td><td>7.6x</td></tr></table>\n<p>Median P/E: 17.7x \u2192 <b>$239.63</b><br>\n   Median EV/EBITDA: 13.0x \u2192 <b>$283.36</b><br>\n   Median P/B: 4.7x \u2192 <b>$240.58</b></p>\n<p>Implied by method: P/E $240 \u00b7 EV/EBITDA $283 \u00b7 P/B $241<br>\n   Reconciled (median): <b>$240.58/share</b></p>\n"
+      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (2): <b>CTSH, IBM</b><br>\n   Basis: same industry & size \u2014 IT Consulting & Other Services</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ACN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.6x</b></td><td><b>10.4x</b></td><td><b>4.4x</b></td></tr><tr><td>CTSH<div class='peernm'>Cognizant Technology Solutions Corporation</div></td><td>11.1x</td><td>6.7x</td><td>1.8x</td></tr><tr><td>IBM<div class='peernm'>International Business Machines Corporation</div></td><td>24.3x</td><td>19.6x</td><td>7.6x</td></tr></table>\n<p>Median P/E: 17.7x \u2192 <b>$239.90</b><br>\n   Median EV/EBITDA: 13.2x \u2192 <b>$287.21</b><br>\n   Median P/B: 4.7x \u2192 <b>$240.58</b></p>\n<p>Implied by method: P/E $240 \u00b7 EV/EBITDA $287 \u00b7 P/B $241<br>\n   Reconciled (median): <b>$240.58/share</b></p>\n"
     },
     {
       "ticker": "ETN",
       "name": "Eaton Corporation plc",
       "price": 335.28,
-      "intrinsic": 358.00821154999994,
-      "upside": 0.0634851716733006,
+      "intrinsic": 357.2563444999999,
+      "upside": 0.06151421755926278,
       "confidence": "low",
-      "range_low": 358.00821154999994,
-      "range_high": 358.00821154999994,
+      "range_low": 357.2563444999999,
+      "range_high": 357.2563444999999,
       "intraday": {
         "day": [
           [
@@ -10795,7 +10795,7 @@
           ]
         ]
       },
-      "thesis": "ETN is down 30% from its 52-week high while earnings grew 18%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($335.28 vs $358.01, low confidence). Valued with DCF and Comps.",
+      "thesis": "ETN is down 30% from its 52-week high while earnings grew 18%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($335.28 vs $357.26, low confidence). Valued with DCF and Comps.",
       "methods": [
         {
           "key": "DCF",
@@ -10818,7 +10818,7 @@
       ],
       "reconciliation": {
         "values": {
-          "Comps": 358.00821154999994
+          "Comps": 357.2563444999999
         },
         "spread": 0.0,
         "confidence": "low",
@@ -14607,7 +14607,7 @@
         ],
         [
           "2025-10-02",
-          371.47
+          371.46
         ],
         [
           "2025-10-03",
@@ -15869,7 +15869,7 @@
         },
         {
           "label": "P/E",
-          "value": "32.1  (peers 34.3)"
+          "value": "32.1  (peers 34.2)"
         },
         {
           "label": "Cash vs debt",
@@ -15951,7 +15951,7 @@
         {
           "label": "Street target",
           "value": "$436.46 (range $333.00\u2013$556.00)",
-          "src": "mean analyst target \u2014 our fair value: $358.01"
+          "src": "mean analyst target \u2014 our fair value: $357.26"
         },
         {
           "label": "Forward EPS (est.)",
@@ -15972,7 +15972,7 @@
         "Reinvestment: capex 3% of revenue (FY2025)"
       ],
       "change_mind": [
-        "Price recovers above fair value (~$358.01) \u2014 the discount that makes it a buy is gone",
+        "Price recovers above fair value (~$357.26) \u2014 the discount that makes it a buy is gone",
         "Net margin (15%) deteriorates toward the 5% quality floor",
         "Revenue growth (now +10% YoY) turns negative",
         "Free cash flow (now $3.6B) turns negative"
@@ -15985,12 +15985,12 @@
         "Industry structure and disruption risk"
       ],
       "why": [
-        "6% below intrinsic value ($335.28 vs $358.01)",
-        "low confidence across 1 models \u2014 Comps $358.01",
+        "6% below intrinsic value ($335.28 vs $357.26)",
+        "low confidence across 1 models \u2014 Comps $357.26",
         "Free cash flow grew +22%/yr over 4y",
         "Net margin 15% on $27.4B revenue",
         "Net debt $9.3B (1.5x EBITDA)",
-        "P/E 32.1 vs peer median 34.3"
+        "P/E 32.1 vs peer median 34.2"
       ],
       "risks": [
         "Recession sensitivity higher (cyclical sector) [heuristic]"
@@ -16057,14 +16057,14 @@
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.165</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.1% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.5% / 7.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.095</td><td>$3.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.199</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.313</td><td>$2.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.438</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.575</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$60.3B</b> \u2192\n   PV <b>$38.3B</b></p>\n<p>Enterprise value <b>$52.8B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$42.9B</b><br>\n   \u00f7 388M shares = <b>$110.48/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$126</td><td>$105</td><td>$88</td></tr><tr><td>growth 8.0%</td><td>$133</td><td><b>$110</b></td><td>$93</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
       "ddm_html": "<p class='na'><b>DDM:</b> Not meaningful: this is a growth-oriented company that reinvests and returns cash mainly via buybacks rather than dividends (yield 1.2%, payout 40%), so a dividend-only model understates it \u2014 DDM excluded</p>",
-      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (4): <b>AME, EMR, ROK, VRT</b><br>\n   Basis: same industry & size \u2014 Electrical Components & Equipment</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ETN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>32.1x</b></td><td><b>22.7x</b></td><td><b>6.8x</b></td></tr><tr><td>AME<div class='peernm'>AMETEK, Inc.</div></td><td>34.1x</td><td>23.6x</td><td>4.7x</td></tr><tr><td>EMR<div class='peernm'>Emerson Electric Co.</div></td><td>34.5x</td><td>16.6x</td><td>4.4x</td></tr><tr><td>ROK<div class='peernm'>Rockwell Automation, Inc.</div></td><td>32.3x</td><td>23.8x</td><td>12.5x</td></tr><tr><td>VRT<div class='peernm'>Vertiv Holdings Co</div></td><td>34.7x</td><td>22.5x</td><td>13.0x</td></tr></table>\n<p>Median P/E: 34.3x \u2192 <b>$358.01</b><br>\n   Median EV/EBITDA: 23.0x \u2192 <b>$340.75</b><br>\n   Median P/B: 8.6x \u2192 <b>$428.13</b></p>\n<p>Implied by method: P/E $358 \u00b7 EV/EBITDA $341 \u00b7 P/B $428<br>\n   Reconciled (median): <b>$358.01/share</b></p>\n"
+      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (4): <b>AME, EMR, ROK, VRT</b><br>\n   Basis: same industry & size \u2014 Electrical Components & Equipment</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>ETN<div class='peernm'>this company \u2014 at today's price</div></td><td><b>32.1x</b></td><td><b>22.7x</b></td><td><b>6.8x</b></td></tr><tr><td>AME<div class='peernm'>AMETEK, Inc.</div></td><td>34.1x</td><td>23.6x</td><td>4.7x</td></tr><tr><td>EMR<div class='peernm'>Emerson Electric Co.</div></td><td>34.3x</td><td>16.6x</td><td>4.4x</td></tr><tr><td>ROK<div class='peernm'>Rockwell Automation, Inc.</div></td><td>32.2x</td><td>23.8x</td><td>12.5x</td></tr><tr><td>VRT<div class='peernm'>Vertiv Holdings Co</div></td><td>37.3x</td><td>22.3x</td><td>13.0x</td></tr></table>\n<p>Median P/E: 34.2x \u2192 <b>$357.26</b><br>\n   Median EV/EBITDA: 23.0x \u2192 <b>$339.66</b><br>\n   Median P/B: 8.6x \u2192 <b>$428.13</b></p>\n<p>Implied by method: P/E $357 \u00b7 EV/EBITDA $340 \u00b7 P/B $428<br>\n   Reconciled (median): <b>$357.26/share</b></p>\n"
     },
     {
       "ticker": "BMY",
       "name": "Bristol-Myers Squibb Company",
       "price": 56.53,
-      "intrinsic": 82.15168485261127,
-      "upside": 0.31188266094946665,
+      "intrinsic": 83.56651047105663,
+      "upside": 0.3235328401132743,
       "confidence": "high",
       "range_low": 49.40923873877462,
       "range_high": 88.13645457717018,
@@ -18416,7 +18416,7 @@
           ],
           [
             "2026-12-03 15:30",
-            63.11
+            63.12
           ],
           [
             "2026-12-04 09:30",
@@ -18824,7 +18824,7 @@
           ]
         ]
       },
-      "thesis": "BMY is down 18% from its 52-week high while earnings grew 4%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($56.53 vs $82.15, high confidence). Valued with DCF and DDM and Comps.",
+      "thesis": "BMY is down 18% from its 52-week high while earnings grew 4%/yr \u2014 a sentiment-driven pullback, not fundamental deterioration. Quality looks intact (healthy margins, durable revenue, long-term uptrend), and it's now at or below fair value ($56.53 vs $83.57, high confidence). Valued with DCF and DDM and Comps.",
       "methods": [
         {
           "key": "DCF",
@@ -18849,7 +18849,7 @@
         "values": {
           "DCF": 88.13645457717018,
           "DDM": 49.40923873877462,
-          "Comps": 82.15168485261127
+          "Comps": 83.56651047105663
         },
         "spread": 0.7838051511610079,
         "confidence": "high",
@@ -23900,7 +23900,7 @@
         },
         {
           "label": "P/E",
-          "value": "16.3  (peers 26.5)"
+          "value": "16.3  (peers 26.3)"
         },
         {
           "label": "Cash vs debt",
@@ -23954,7 +23954,7 @@
         },
         {
           "label": "Short interest",
-          "value": "2.3%",
+          "value": "2.6%",
           "src": "% of float sold short"
         }
       ],
@@ -23982,7 +23982,7 @@
         {
           "label": "Street target",
           "value": "$64.12 (range $40.00\u2013$80.00)",
-          "src": "mean analyst target \u2014 our fair value: $82.15"
+          "src": "mean analyst target \u2014 our fair value: $83.57"
         },
         {
           "label": "Forward EPS (est.)",
@@ -24003,7 +24003,7 @@
         "Reinvestment: capex 3% of revenue (FY2025)"
       ],
       "change_mind": [
-        "Price recovers above fair value (~$82.15) \u2014 the discount that makes it a buy is gone",
+        "Price recovers above fair value (~$83.57) \u2014 the discount that makes it a buy is gone",
         "Net margin (15%) deteriorates toward the 5% quality floor",
         "Revenue growth (now -0% YoY) turns negative",
         "Free cash flow (now $12.8B) turns negative"
@@ -24016,12 +24016,12 @@
         "Industry structure and disruption risk"
       ],
       "why": [
-        "31% below intrinsic value ($56.53 vs $82.15)",
-        "high confidence across 3 models \u2014 DCF $88.14, DDM $49.41, Comps $82.15",
+        "32% below intrinsic value ($56.53 vs $83.57)",
+        "high confidence across 3 models \u2014 DCF $88.14, DDM $49.41, Comps $83.57",
         "Free cash flow grew +2%/yr over 4y",
         "Net margin 15% on $48.2B revenue",
         "Net debt $34.9B (1.7x EBITDA)",
-        "P/E 16.3 vs peer median 26.5"
+        "P/E 16.3 vs peer median 26.3"
       ],
       "risks": [
         "Leverage: debt/equity 2.6x",
@@ -24036,7 +24036,7 @@
         "\u2713 healthy margins: 15% net margin",
         "\u2713 durable revenue: growth vol 4%",
         "\u2713 recent pullback: down 18% from 52wk high",
-        "\u2713 at/below fair value: MoS 31%",
+        "\u2713 at/below fair value: MoS 32%",
         "\u2713 \u2192 multiple compression: price down 18% while earnings grew +4%/yr (sentiment, not deterioration)"
       ],
       "news": [
@@ -24091,7 +24091,7 @@
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$12.7B</b> \u00b7\n   growth applied <b>5.9%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>0.186</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>9.0% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>3.0%</td></tr>\n<tr><td>Weights (E/D)</td><td>71.0% / 29.0%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.0%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>5.9%</td><td>$13.5B</td><td>1.090</td><td>$12.4B</td></tr><tr><td>Y2</td><td>5.0%</td><td>$14.2B</td><td>1.188</td><td>$11.9B</td></tr><tr><td>Y3</td><td>4.2%</td><td>$14.8B</td><td>1.295</td><td>$11.4B</td></tr><tr><td>Y4</td><td>3.3%</td><td>$15.3B</td><td>1.412</td><td>$10.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$15.6B</td><td>1.539</td><td>$10.2B</td></tr></table>\n<p>Sum of PV (explicit): <b>$56.7B</b> \u00b7\n   terminal value <b>$246.8B</b> \u2192\n   PV <b>$160.4B</b></p>\n<p>Enterprise value <b>$217.1B</b> \u2212 debt $47.1B\n   + cash $10.2B = equity <b>$180.2B</b><br>\n   \u00f7 2,044M shares = <b>$88.14/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.0%</th><th>WACC 9.0%</th><th>WACC 10.0%</th></tr><tr><td>growth 3.9%</td><td>$102</td><td>$83</td><td>$70</td></tr><tr><td>growth 5.9%</td><td>$108</td><td><b>$88</b></td><td>$74</td></tr><tr><td>growth 7.9%</td><td>$113</td><td>$93</td><td>$78</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
       "ddm_html": "\n<h4>DDM \u2014 dividend discount</h4>\n<p>Latest dividend <b>$2.4800</b> \u00b7 growth <b>8.0%</b>\n   \u00b7 discount rate <b>9.0%</b></p>\n<table><tr><th>Yr</th><th>Dividend</th><th>Disc</th><th>PV</th></tr><tr><td>Y1</td><td>$2.6784</td><td>1.090</td><td>$2.4572</td></tr><tr><td>Y2</td><td>$2.8927</td><td>1.188</td><td>$2.4347</td></tr><tr><td>Y3</td><td>$3.1241</td><td>1.295</td><td>$2.4124</td></tr><tr><td>Y4</td><td>$3.3740</td><td>1.412</td><td>$2.3902</td></tr><tr><td>Y5</td><td>$3.6439</td><td>1.539</td><td>$2.3683</td></tr></table>\n<p>Stage-1 PV <b>$12.06</b> \u00b7 terminal value\n   <b>$57.46</b> \u2192 PV <b>$37.35</b></p>\n<p>Two-stage value <b>$49.41/share</b>\n   (single-stage Gordon ref: $39.11)</p>\n",
-      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (3): <b>MRK, PFE, ZTS</b><br>\n   Basis: same industry & size \u2014 Pharmaceuticals</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>BMY<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.3x</b></td><td><b>7.6x</b></td><td><b>6.2x</b></td></tr><tr><td>MRK<div class='peernm'>Merck & Co., Inc.</div></td><td>138.9x</td><td>13.0x</td><td>7.6x</td></tr><tr><td>PFE<div class='peernm'>Pfizer Inc.</div></td><td>38.7x</td><td>8.0x</td><td>1.7x</td></tr><tr><td>ZTS<div class='peernm'>Zoetis Inc.</div></td><td>14.3x</td><td>10.3x</td><td>10.4x</td></tr></table>\n<p>Median P/E: 26.5x \u2192 <b>$91.79</b><br>\n   Median EV/EBITDA: 10.3x \u2192 <b>$82.15</b><br>\n   Median P/B: 7.6x \u2192 <b>$69.13</b></p>\n<p>Implied by method: P/E $92 \u00b7 EV/EBITDA $82 \u00b7 P/B $69<br>\n   Reconciled (median): <b>$82.15/share</b></p>\n"
+      "comps_html": "\n<h4>Comps \u2014 peer multiples</h4>\n<p>Peers used (3): <b>MRK, PFE, ZTS</b><br>\n   Basis: same industry & size \u2014 Pharmaceuticals</p>\n<table><tr><th>Peer</th><th>P/E</th><th>EV/EBITDA</th><th>P/B</th></tr><tr class='self'><td>BMY<div class='peernm'>this company \u2014 at today's price</div></td><td><b>16.3x</b></td><td><b>7.6x</b></td><td><b>6.2x</b></td></tr><tr><td>MRK<div class='peernm'>Merck & Co., Inc.</div></td><td>140.3x</td><td>13.1x</td><td>7.6x</td></tr><tr><td>PFE<div class='peernm'>Pfizer Inc.</div></td><td>38.2x</td><td>8.1x</td><td>1.7x</td></tr><tr><td>ZTS<div class='peernm'>Zoetis Inc.</div></td><td>14.3x</td><td>10.4x</td><td>10.4x</td></tr></table>\n<p>Median P/E: 26.3x \u2192 <b>$90.83</b><br>\n   Median EV/EBITDA: 10.4x \u2192 <b>$83.57</b><br>\n   Median P/B: 7.6x \u2192 <b>$69.13</b></p>\n<p>Implied by method: P/E $91 \u00b7 EV/EBITDA $84 \u00b7 P/B $69<br>\n   Reconciled (median): <b>$83.57/share</b></p>\n"
     }
   ],
   "etfs": [
@@ -29997,7 +29997,7 @@
           ],
           [
             "2026-12-18 10:40",
-            332.62
+            332.61
           ],
           [
             "2026-12-18 10:45",
@@ -30753,7 +30753,7 @@
           ],
           [
             "2026-12-22 13:25",
-            328.76
+            328.77
           ],
           [
             "2026-12-22 13:30",
@@ -31185,7 +31185,7 @@
           ],
           [
             "2026-12-23 15:55",
-            331.28
+            331.29
           ],
           [
             "2026-12-24 09:30",
@@ -31375,7 +31375,7 @@
           ],
           [
             "2026-11-25 15:30",
-            327.48
+            327.43
           ],
           [
             "2026-11-27 09:30",
@@ -31447,7 +31447,7 @@
           ],
           [
             "2026-12-02 09:30",
-            333.44
+            333.43
           ],
           [
             "2026-12-02 10:30",
@@ -31779,7 +31779,7 @@
           ],
           [
             "2026-12-17 15:30",
-            339.14
+            339.15
           ],
           [
             "2026-12-18 09:30",
@@ -31851,7 +31851,7 @@
           ],
           [
             "2026-12-22 12:30",
-            328.76
+            328.77
           ],
           [
             "2026-12-22 13:30",
@@ -31891,7 +31891,7 @@
           ],
           [
             "2026-12-23 15:30",
-            331.28
+            331.29
           ],
           [
             "2026-12-24 09:30",
@@ -33721,7 +33721,7 @@
         ],
         [
           "2023-10-03",
-          140.68
+          140.69
         ],
         [
           "2023-10-04",
@@ -38010,7 +38010,7 @@
           ],
           [
             "2026-12-18 13:40",
-            468.51
+            468.54
           ],
           [
             "2026-12-18 13:45",
@@ -38170,7 +38170,7 @@
           ],
           [
             "2026-12-21 10:30",
-            462.06
+            462.05
           ],
           [
             "2026-12-21 10:35",
@@ -38246,7 +38246,7 @@
           ],
           [
             "2026-12-21 12:05",
-            460.18
+            460.17
           ],
           [
             "2026-12-21 12:10",
@@ -38754,7 +38754,7 @@
           ],
           [
             "2026-12-23 09:40",
-            443.7
+            443.66
           ],
           [
             "2026-12-23 09:45",
@@ -39460,7 +39460,7 @@
           ],
           [
             "2026-12-08 15:30",
-            422.86
+            422.89
           ],
           [
             "2026-12-09 09:30",
@@ -39512,7 +39512,7 @@
           ],
           [
             "2026-12-10 14:30",
-            418.27
+            418.25
           ],
           [
             "2026-12-10 15:30",
@@ -39572,7 +39572,7 @@
           ],
           [
             "2026-12-14 15:30",
-            414.73
+            414.7
           ],
           [
             "2026-12-15 09:30",
@@ -40978,7 +40978,7 @@
         ],
         [
           "2023-02-21",
-          66.45
+          66.44
         ],
         [
           "2023-02-22",
@@ -63224,6 +63224,5 @@
         ]
       }
     }
-  ],
-  "price_as_of": "2026-12-25 17:34Z"
+  ]
 }
