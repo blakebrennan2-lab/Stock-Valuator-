@@ -3456,7 +3456,7 @@
         ],
         [
           "2022-08-23",
-          283.49
+          283.48
         ],
         [
           "2022-08-24",
@@ -5032,7 +5032,7 @@
         ],
         [
           "2024-03-19",
-          357.89
+          357.9
         ],
         [
           "2024-03-20",
@@ -5832,7 +5832,7 @@
         ],
         [
           "2025-01-03",
-          339.11
+          339.1
         ],
         [
           "2025-01-06",
@@ -13859,7 +13859,7 @@
         ],
         [
           "2025-01-02",
-          324.03
+          324.02
         ],
         [
           "2025-01-03",
@@ -14379,7 +14379,7 @@
         ],
         [
           "2025-07-14",
-          354.2
+          354.19
         ],
         [
           "2025-07-15",
@@ -16007,6 +16007,12 @@
       ],
       "news": [
         {
+          "title": "Vertiv Holdings Co Is 16% of a $3.2 Billion Fund\u2019s Stock Portfolio. It\u2019s Fallen 23% Since Sept. 30",
+          "publisher": "TIKR",
+          "date": "2026-12-26",
+          "link": "https://www.tikr.com/blog/vertiv-holdings-co-is-16-of-a-3-2-billion-funds-stock-portfolio-its-fallen-19-since-sept-30?ref=yahoofinance&tlnk=yf-261226-x6r7q8vr"
+        },
+        {
           "title": "Eaton (ETN) Stock May Trade Near Fair Value As Cash Flow Grows",
           "publisher": "Simply Wall St.",
           "date": "2026-12-26",
@@ -16047,12 +16053,6 @@
           "publisher": "Insider Monkey",
           "date": "2026-12-23",
           "link": "https://finance.yahoo.com/markets/stocks/articles/eaton-corporation-plc-etn-positioned-174236507.html"
-        },
-        {
-          "title": "Can GEV Gain From the Growing Demand for Sustainable Grid Technology?",
-          "publisher": "Zacks",
-          "date": "2026-12-23",
-          "link": "https://finance.yahoo.com/energy/articles/gev-gain-growing-demand-sustainable-144100117.html"
         }
       ],
       "dcf_html": "\n<h4>DCF \u2014 discounted free cash flow</h4>\n<p>Base FCF (median of history): <b>$3.2B</b> \u00b7\n   growth applied <b>8.0%</b> (fades to terminal)</p>\n<table><tr><th>WACC build</th><th></th></tr>\n<tr><td>Beta</td><td>1.165</td></tr>\n<tr><td>Risk-free + \u03b2\u00b7ERP</td><td>10.1% cost of equity</td></tr>\n<tr><td>After-tax cost of debt</td><td>1.9%</td></tr>\n<tr><td>Weights (E/D)</td><td>92.5% / 7.5%</td></tr>\n<tr><td><b>WACC</b></td><td><b>9.5%</b></td></tr></table>\n<table><tr><th>Yr</th><th>Growth</th><th>Proj FCF</th><th>Disc</th><th>PV</th></tr>\n<tr><td>Y1</td><td>8.0%</td><td>$3.4B</td><td>1.095</td><td>$3.1B</td></tr><tr><td>Y2</td><td>6.6%</td><td>$3.7B</td><td>1.199</td><td>$3.1B</td></tr><tr><td>Y3</td><td>5.3%</td><td>$3.9B</td><td>1.313</td><td>$2.9B</td></tr><tr><td>Y4</td><td>3.9%</td><td>$4.0B</td><td>1.438</td><td>$2.8B</td></tr><tr><td>Y5</td><td>2.5%</td><td>$4.1B</td><td>1.575</td><td>$2.6B</td></tr></table>\n<p>Sum of PV (explicit): <b>$14.6B</b> \u00b7\n   terminal value <b>$60.3B</b> \u2192\n   PV <b>$38.3B</b></p>\n<p>Enterprise value <b>$52.8B</b> \u2212 debt $10.5B\n   + cash $622.0M = equity <b>$42.9B</b><br>\n   \u00f7 388M shares = <b>$110.48/share</b></p>\n<h4>Sensitivity \u2014 fair value/share</h4><table><tr><th></th><th>WACC 8.5%</th><th>WACC 9.5%</th><th>WACC 10.5%</th></tr><tr><td>growth 6.0%</td><td>$126</td><td>$105</td><td>$88</td></tr><tr><td>growth 8.0%</td><td>$133</td><td><b>$110</b></td><td>$93</td></tr></table><p class='na'>Bold = base case. If the buy only works in the bottom-left corner, it isn't robust.</p>\n",
@@ -35617,7 +35617,7 @@
         ],
         [
           "2025-08-25",
-          292.23
+          292.24
         ],
         [
           "2025-08-26",
@@ -40978,7 +40978,7 @@
         ],
         [
           "2023-02-21",
-          66.45
+          66.44
         ],
         [
           "2023-02-22",
@@ -63225,5 +63225,5 @@
       }
     }
   ],
-  "price_as_of": "2026-12-26 09:40Z"
+  "price_as_of": "2026-12-26 16:10Z"
 }
