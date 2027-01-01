@@ -486,3 +486,6 @@ run_date,rank,symbol,name,price,intrinsic,margin_of_safety,confidence,n_models
 2026-12-31,1,QCOM,QUALCOMM Incorporated,157.61,163.23,3.4%,medium,2
 2026-12-31,2,ACN,Accenture plc,233.77,292.26,20.0%,low,1
 2026-12-31,3,ETN,Eaton Corporation plc,324.65,346.37,6.3%,low,1
+2027-01-01,1,QCOM,QUALCOMM Incorporated,158.28,161.91,2.2%,medium,2
+2027-01-01,2,ACN,Accenture plc,234.04,292.26,19.9%,low,1
+2027-01-01,3,ETN,Eaton Corporation plc,324.49,345.35,6.0%,low,1
